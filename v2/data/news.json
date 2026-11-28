@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-11-28T13:29:41.704Z",
+ "generatedAt": "2026-11-28T21:14:02.925Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 44,
-  "fetched": 933,
-  "relevant": 732,
-  "stories": 630,
-  "duplicatesMerged": 102
+  "fetched": 932,
+  "relevant": 718,
+  "stories": 618,
+  "duplicatesMerged": 100
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 811
+   "ms": 1062
   },
   {
    "id": "aiact-newsletter",
@@ -27,7 +27,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 84
+   "ms": 158
   },
   {
    "id": "fli",
@@ -36,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 572
+   "ms": 534
   },
   {
    "id": "algorithmwatch",
@@ -45,16 +45,16 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 864
+   "ms": 851
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 1,
-   "kept": 1,
-   "ms": 105
+   "items": 0,
+   "kept": 0,
+   "ms": 442
   },
   {
    "id": "euractiv",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 902
+   "ms": 579
   },
   {
    "id": "edpb",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1215
+   "ms": 1880
   },
   {
    "id": "europarl",
@@ -81,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 201
+   "ms": 188
   },
   {
    "id": "cnil",
@@ -90,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 595
+   "ms": 543
   },
   {
    "id": "nist",
@@ -99,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 234
+   "ms": 105
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 76
+   "ms": 90
   },
   {
    "id": "cisa",
@@ -117,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 95
+   "ms": 174
   },
   {
    "id": "fedscoop",
@@ -126,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 52
+   "ms": 68
   },
   {
    "id": "nextgov",
@@ -135,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 415
+   "ms": 432
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 37
+   "ms": 53
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 50
+   "ms": 53
   },
   {
    "id": "verge-ai",
@@ -161,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 32
+   "ms": 35
   },
   {
    "id": "ars-ai",
@@ -170,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 320
+   "ms": 350
   },
   {
    "id": "wired-ai",
@@ -179,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 54
+   "ms": 42
   },
   {
    "id": "guardian-ai",
@@ -196,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 46
+   "ms": 49
   },
   {
    "id": "register-ai",
@@ -204,8 +204,8 @@
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
    "ok": true,
    "items": 40,
-   "kept": 5,
-   "ms": 480
+   "kept": 4,
+   "ms": 470
   },
   {
    "id": "biometric",
@@ -214,7 +214,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 836
+   "ms": 815
   },
   {
    "id": "krebs",
@@ -223,7 +223,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 74
+   "ms": 113
   },
   {
    "id": "securityweek",
@@ -232,7 +232,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 63
+   "ms": 61
   },
   {
    "id": "wired-security",
@@ -241,7 +241,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 20
+   "ms": 25
   },
   {
    "id": "csoonline",
@@ -250,7 +250,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 57
+   "ms": 58
   },
   {
    "id": "infosecmag",
@@ -259,7 +259,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 193
+   "ms": 211
   },
   {
    "id": "helpnet",
@@ -268,7 +268,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 47
+   "ms": 42
   },
   {
    "id": "therecord",
@@ -277,7 +277,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 132
+   "ms": 135
   },
   {
    "id": "thehackernews",
@@ -286,7 +286,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 200
+   "ms": 166
   },
   {
    "id": "bleeping",
@@ -295,7 +295,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 40
+   "ms": 47
   },
   {
    "id": "darkreading",
@@ -304,7 +304,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 580
+   "ms": 629
   },
   {
    "id": "schneier",
@@ -313,7 +313,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 36
+   "ms": 41
   },
   {
    "id": "google-security",
@@ -322,7 +322,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 485
+   "ms": 420
   },
   {
    "id": "msft-security",
@@ -331,7 +331,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3120
+   "ms": 1298
   },
   {
    "id": "aws-security",
@@ -340,7 +340,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 78
+   "ms": 94
   },
   {
    "id": "unit42",
@@ -348,8 +348,8 @@
    "url": "https://unit42.paloaltonetworks.com/feed/",
    "ok": true,
    "items": 15,
-   "kept": 12,
-   "ms": 79
+   "kept": 11,
+   "ms": 128
   },
   {
    "id": "trailofbits",
@@ -358,7 +358,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 244
+   "ms": 318
   },
   {
    "id": "embracethered",
@@ -367,7 +367,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 150
+   "ms": 111
   },
   {
    "id": "owasp-genai",
@@ -376,7 +376,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 159
+   "ms": 82
   },
   {
    "id": "willison-pi",
@@ -385,7 +385,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 64
+   "ms": 582
   },
   {
    "id": "csa",
@@ -394,7 +394,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 247
+   "ms": 248
   },
   {
    "id": "openai",
@@ -403,7 +403,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 95
+   "ms": 113
   },
   {
    "id": "deepmind",
@@ -412,7 +412,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 348
+   "ms": 142
   },
   {
    "id": "huggingface",
@@ -420,8 +420,8 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 29,
-   "ms": 185
+   "kept": 28,
+   "ms": 155
   }
  ],
  "items": [
@@ -1066,6 +1066,23 @@
    "also": []
   },
   {
+   "id": "c8fb326c1b48",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-11-25T14:06:06.000Z",
+   "firstSeen": 1795900442925,
+   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "1d0fa2c6be52",
    "title": "Enforce AI nudifier ban, MEPs warn",
    "url": "https://www.rapporteur.com/news/enforce-ai-nudifier-ban-meps-warn/",
@@ -1246,6 +1263,25 @@
    "tags": [],
    "score": 11,
    "action": true,
+   "also": []
+  },
+  {
+   "id": "1e7f81724f69",
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-11-24T23:30:19.000Z",
+   "firstSeen": 1795900442925,
+   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 2,
+   "action": false,
    "also": []
   },
   {
@@ -12840,298 +12876,6 @@
    "score": 10,
    "action": false,
    "also": []
-  },
-  {
-   "id": "33e2a52a32d1",
-   "title": "Rethinking Cybersecurity Awareness in the AI Era",
-   "url": "https://www.darkreading.com/cyber-risk/rethinking-cybersecurity-awareness-ai-era",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-10-29T20:15:37.000Z",
-   "firstSeen": 1793319088374,
-   "summary": "This installment of the Reporters' Notebook video series discusses some of the trends and topics from Cybersecurity Awareness Month, from using AI for better training to educating next-generation workforces on modern risks and emerging threats.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "49089a58b980",
-   "title": "Why CTF Competitions May Be More Important Than Ever",
-   "url": "https://www.darkreading.com/cybersecurity-operations/why-ctf-more-important-than-ever",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-10-29T19:56:44.000Z",
-   "firstSeen": 1793366730251,
-   "summary": "As artificial intelligence squeezes early-career learning opportunities, capture-the-flag contests could be one way to help pick up the slack.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 0,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "855d81ac0375",
-   "title": "Trump declares robot imports a national security threat",
-   "url": "https://arstechnica.com/gadgets/2026/10/trump-declares-robot-imports-a-national-security-threat/",
-   "source": "Ars Technica AI",
-   "sourceId": "ars-ai",
-   "published": "2026-10-29T19:07:53.000Z",
-   "firstSeen": 1793305777295,
-   "summary": "President orders trade talks on foreign-made factory robots, threatens tariffs.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7677eb2ef1c2",
-   "title": "FIDO testing experts address deepfake threat and biometrics certification changes",
-   "url": "https://www.biometricupdate.com/202610/fido-testing-experts-address-deepfake-threat-and-biometrics-certification-changes",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-10-29T18:16:24.000Z",
-   "firstSeen": 1793305777295,
-   "summary": "AI has upended cybersecurity and deepfakes are the form the technology most often takes in attacks on biometric processes. Reports from Biometric Update and Goode Intelligence forecast market growth of 42 and 99 percent CAGR from 2026 to 2028, respectively, for deepfake fraud detection and injection attack detection…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Deepfakes",
-    "Biometrics"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1bb2b56f4c27",
-   "title": "Claude Model Builds Exploits Across Major Browsers & OSes",
-   "url": "https://www.darkreading.com/application-security/claude-model-exploits-major-browsers-oses",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-10-29T18:15:59.000Z",
-   "firstSeen": 1793305777295,
-   "summary": "An unreleased version of the AI model has found and chained multiple vulnerabilities in Chrome, Safari, Android, Windows, and Linux, Anthropic says.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Anthropic"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "d7f271ef9bb5",
-   "title": "Tracking AI adoption in North Korean threat actor tradecraft",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-10-29T16:00:00.000Z",
-   "firstSeen": 1793305777295,
-   "summary": "As Microsoft Threat Intelligence continues to track how threat actors operationalize AI to increase the speed and efficiency of attacks, we’ve identified North Korean threat actors expanding their use of AI with varying levels of adoption. This blog breaks down how North Korean threat actors are utilizing AI across…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7dfe68c35a37",
-   "title": "Linux Kernel TCP Flaw With 9.8 CVSS Score Affects Ubuntu, Red Hat and Other Distributions",
-   "url": "https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-10-29T15:57:05.000Z",
-   "firstSeen": 1793305777295,
-   "summary": "A flaw in the Linux kernel's TCP code, tracked as CVE-2026-98432, affects Ubuntu, Red Hat Enterprise Linux (RHEL), and other Linux distributions. The kernel's own CVE team rates it 9.8 out of 10 on the CVSS scale. Anthropic said on October 27 that its AI model wrote an exploit that uses the flaw to let a remote…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Anthropic"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4a9c6d41c2f5",
-   "title": "How Secure Are US Elections? Voting Machine Risks and the Growing Threat of AI",
-   "url": "https://www.securityweek.com/how-secure-are-us-elections-voting-machine-risks-and-the-growing-threat-of-ai/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-10-29T15:00:00.000Z",
-   "firstSeen": 1793287735893,
-   "summary": "Unpatched voting machines, unverifiable QR-coded ballots, and AI-driven influence campaigns leave US elections short of secure.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1ffa42eed2e3",
-   "title": "NIK C2 Malware Can Use Victims’ OpenAI Keys for AI Queries",
-   "url": "https://www.infosecurity-magazine.com/news/nik-c2-malware-victims-openai-keys/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-10-29T15:00:00.000Z",
-   "firstSeen": 1793287735893,
-   "summary": "NIK C2 malware can fall back on victims’ OpenAI API keys to run AI queries",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6ff98ab29e84",
-   "title": "Yoba malware hides in fake desktop versions of ChatGPT and Claude",
-   "url": "https://www.helpnetsecurity.com/2026/10/29/fake-chatgpt-claude-apps-github-yoba-malware-cryptominer/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-10-29T14:49:11.000Z",
-   "firstSeen": 1793287735893,
-   "summary": "Fake GitHub projects posing as desktop versions of ChatGPT and Claude have been used to spread a malware chain that ends with a cryptocurrency miner, Check Point has found. The researchers have been tracking the campaign, dubbed Yoba, for the past two months. Its operator set up repositories and GitHub.io pages for…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "score": 13,
-   "action": false,
-   "also": [
-    {
-     "id": "6449f82ff32d",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "Fake ChatGPT and Claude Apps Abuse Signed Executables to Deploy Crypto Miners",
-     "url": "https://thehackernews.com/2026/10/fake-chatgpt-and-claude-apps-abuse.html",
-     "published": "2026-10-29T15:20:29.000Z",
-     "firstSeen": 1793305777295,
-     "summary": "Threat actors are delivering malicious loaders and cryptocurrency miners under the guise of artificial intelligence (AI) desktop applications for Anthropic Claude and OpenAI ChatGPT as part of a campaign dubbed Yoba. The activity involves creating fake GitHub projects that claim to be desktop applications like GPT-5.6…"
-    }
-   ]
-  },
-  {
-   "id": "cb9ae743fb0a",
-   "title": "Cisco Open Sources Quarry to Catch AI Agent Attacks Hidden in Harmless Steps",
-   "url": "https://www.securityweek.com/cisco-open-sources-quarry-to-catch-ai-agent-attacks-hidden-in-harmless-steps/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-10-29T14:18:03.000Z",
-   "firstSeen": 1793287735893,
-   "summary": "Cisco open sourced Project Quarry, a rule language for detecting AI agent attacks that only emerge across sequences of benign actions.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b22de62dcf69",
-   "title": "Researchers broke the browsers built into VS Code, Cursor, Copilot, Codex and Claude Desktop",
-   "url": "https://www.helpnetsecurity.com/2026/10/29/research-ai-assistant-browser-vulnerabilities/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-10-29T14:10:49.000Z",
-   "firstSeen": 1793287735893,
-   "summary": "Forever Security found ways out of the built-in browsers in five AI coding assistants: Cursor, GitHub Copilot, OpenAI’s Codex, Microsoft’s VS Code and Anthropic’s Claude Desktop. In all five, a web page or a local file reached the computer behind the browser. Cursor ran attacker code, Copilot showed a fake address…",
-   "topics": [
-    "research"
-   ],
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "Microsoft"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b21fa7dc241a",
-   "title": "3 Ways AI Agents Already Operate in Your Browser",
-   "url": "https://www.bleepingcomputer.com/news/security/3-ways-ai-agents-already-operate-in-your-browser/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-10-29T14:00:10.000Z",
-   "firstSeen": 1793287735893,
-   "summary": "AI agents can control authenticated browsers, interact with corporate applications, and access sensitive data while appearing to act as legitimate employees. Keep Aware examines three ways agents operate inside browsers and why traditional security tools may struggle to distinguish their activity from human users.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e6d88146a747",
-   "title": "Google's Gemini 4 Carbon Leads Benchmarks for Finding, Exploiting, and Patching Vulnerabilities",
-   "url": "https://thehackernews.com/2026/10/googles-gemini-4-carbon-leads.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-10-29T13:42:40.000Z",
-   "firstSeen": 1793287735893,
-   "summary": "Google on Wednesday took the wraps off Gemini 4 Carbon, its latest frontier model with state-of-the-art cybersecurity and long-horizon capabilities. \"It shows significant gains across coding and agentic tasks as well as across key capabilities critical for cybersecurity defense, landing a firm lead in SEC-bench Pro…",
-   "topics": [
-    "security",
-    "research"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability",
-    "Google"
-   ],
-   "score": 20,
-   "action": false,
-   "also": [
-    {
-     "id": "d26f1ae59354",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "Google Touts Powerful Cybersecurity Capabilities in Gemini 4 Carbon Model",
-     "url": "https://www.securityweek.com/google-says-gemini-4-carbon-leads-in-finding-exploiting-and-fixing-vulnerabilities/",
-     "published": "2026-10-29T15:01:00.000Z",
-     "firstSeen": 1793287735893,
-     "summary": "Google’s new frontier model scored 88.2% on SEC-bench Pro and is rolling out first to vetted cyber defenders via its Fairwind Program."
-    }
-   ]
   },
   {
    "id": "0064ddc1b10c",
