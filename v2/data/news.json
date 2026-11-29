@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-11-28T21:14:02.925Z",
+ "generatedAt": "2026-11-29T02:33:37.213Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 44,
-  "fetched": 932,
-  "relevant": 718,
-  "stories": 618,
+  "sourcesOk": 43,
+  "fetched": 912,
+  "relevant": 715,
+  "stories": 615,
   "duplicatesMerged": 100
  },
  "sources": [
@@ -18,16 +18,15 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1062
+   "ms": 818
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "kept": 4,
-   "ms": 158
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 56
   },
   {
    "id": "fli",
@@ -36,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 534
+   "ms": 617
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 851
+   "ms": 888
   },
   {
    "id": "lawfare",
@@ -54,7 +53,7 @@
    "ok": true,
    "items": 0,
    "kept": 0,
-   "ms": 442
+   "ms": 263
   },
   {
    "id": "euractiv",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 579
+   "ms": 804
   },
   {
    "id": "edpb",
@@ -72,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1880
+   "ms": 1834
   },
   {
    "id": "europarl",
@@ -81,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 188
+   "ms": 507
   },
   {
    "id": "cnil",
@@ -90,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 543
+   "ms": 827
   },
   {
    "id": "nist",
@@ -99,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 105
+   "ms": 418
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 90
+   "ms": 119
   },
   {
    "id": "cisa",
@@ -117,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 174
+   "ms": 168
   },
   {
    "id": "fedscoop",
@@ -126,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 68
+   "ms": 82
   },
   {
    "id": "nextgov",
@@ -135,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 432
+   "ms": 228
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 53
+   "ms": 89
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 53
+   "ms": 149
   },
   {
    "id": "verge-ai",
@@ -161,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 35
+   "ms": 92
   },
   {
    "id": "ars-ai",
@@ -170,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 350
+   "ms": 225
   },
   {
    "id": "wired-ai",
@@ -179,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 42
+   "ms": 125
   },
   {
    "id": "guardian-ai",
@@ -187,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 26
+   "ms": 59
   },
   {
    "id": "mittr-ai",
@@ -196,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 49
+   "ms": 84
   },
   {
    "id": "register-ai",
@@ -205,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 470
+   "ms": 677
   },
   {
    "id": "biometric",
@@ -214,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 815
+   "ms": 633
   },
   {
    "id": "krebs",
@@ -223,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 113
+   "ms": 182
   },
   {
    "id": "securityweek",
@@ -232,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 61
+   "ms": 183
   },
   {
    "id": "wired-security",
@@ -241,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 25
+   "ms": 21
   },
   {
    "id": "csoonline",
@@ -250,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 58
+   "ms": 199
   },
   {
    "id": "infosecmag",
@@ -259,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 211
+   "ms": 346
   },
   {
    "id": "helpnet",
@@ -268,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 42
+   "ms": 239
   },
   {
    "id": "therecord",
@@ -277,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 135
+   "ms": 313
   },
   {
    "id": "thehackernews",
@@ -286,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 166
+   "ms": 455
   },
   {
    "id": "bleeping",
@@ -295,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 47
+   "ms": 338
   },
   {
    "id": "darkreading",
@@ -304,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 629
+   "ms": 1061
   },
   {
    "id": "schneier",
@@ -313,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 41
+   "ms": 282
   },
   {
    "id": "google-security",
@@ -322,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 420
+   "ms": 628
   },
   {
    "id": "msft-security",
@@ -331,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1298
+   "ms": 1219
   },
   {
    "id": "aws-security",
@@ -340,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 94
+   "ms": 190
   },
   {
    "id": "unit42",
@@ -349,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 11,
-   "ms": 128
+   "ms": 183
   },
   {
    "id": "trailofbits",
@@ -358,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 318
+   "ms": 528
   },
   {
    "id": "embracethered",
@@ -367,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 111
+   "ms": 154
   },
   {
    "id": "owasp-genai",
@@ -376,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 82
+   "ms": 85
   },
   {
    "id": "willison-pi",
@@ -385,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 582
+   "ms": 414
   },
   {
    "id": "csa",
@@ -394,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 248
+   "ms": 615
   },
   {
    "id": "openai",
@@ -403,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 113
+   "ms": 134
   },
   {
    "id": "deepmind",
@@ -412,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 142
+   "ms": 362
   },
   {
    "id": "huggingface",
@@ -421,7 +420,7 @@
    "ok": true,
    "items": 40,
    "kept": 28,
-   "ms": 155
+   "ms": 175
   }
  ],
  "items": [
@@ -12820,62 +12819,6 @@
      "summary": "A malicious version of Anthropic’s Claude Code extension distributed through the Cursor marketplace attempted to install a persistent Secure Shell (SSH) backdoor on developers’ machines, potentially giving attackers remote access to systems holding source code, credentials and other sensitive information. “Between…"
     }
    ]
-  },
-  {
-   "id": "daef858ff286",
-   "title": "OpenAI doubles ChatGPT Pro usage limits after backlash over planned 50% cut",
-   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-doubles-chatgpt-pro-usage-limits-after-backlash-over-planned-50-percent-cut/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-10-29T23:35:52.000Z",
-   "firstSeen": 1793319088374,
-   "summary": "OpenAI says it won't reduce usage limits for the $100, $200, and $500 ChatGPT Pro plans, as well as Business Premium, and it also promised to keep Dots usage independent.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ec6c371f25d2",
-   "title": "Hugging Face malware campaign returns to hijack GPUs for crypto mining",
-   "url": "https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-10-29T22:09:24.000Z",
-   "firstSeen": 1793319088374,
-   "summary": "A crypto-mining campaign abusing Hugging Face models returned days after takedown, hijacking GPU servers and planting backdoors, with one model downloaded over 28,000 times. Separately, a fake Solana starter kit on GitHub is positioned to trick AI coding agents into installing a NetSupport RAT.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e5eac2763301",
-   "title": "Anthropic-Themed Phishing Emails Bypass Top Security Tools",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/anthropic-phishing-emails-bypass-security-tools",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-10-29T21:21:56.000Z",
-   "firstSeen": 1793319088374,
-   "summary": "Obvious phishing emails with numerous red flags are somehow getting past some of the industry-leading secure email gateway (SEG) products.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Phishing",
-    "Anthropic"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
   },
   {
    "id": "0064ddc1b10c",
