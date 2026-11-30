@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-11-29T19:07:11.473Z",
+ "generatedAt": "2026-11-30T01:16:41.008Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 913,
-  "relevant": 696,
-  "stories": 601,
+  "relevant": 689,
+  "stories": 594,
   "duplicatesMerged": 95
  },
  "sources": [
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 908
+   "ms": 844
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 45
+   "ms": 50
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 487
+   "ms": 568
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 844
+   "ms": 878
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 103
+   "ms": 133
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 811
+   "ms": 911
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1482
+   "ms": 1101
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 377
+   "ms": 181
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 632
+   "ms": 740
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 311
+   "ms": 105
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 127
+   "ms": 153
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 60
+   "ms": 142
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 104
+   "ms": 67
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 160
+   "ms": 434
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 94
+   "ms": 48
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 89
+   "ms": 35
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 44
+   "ms": 85
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 128
+   "ms": 461
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 96
+   "ms": 72
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 76
+   "ms": 187
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 120
+   "ms": 73
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 728
+   "ms": 597
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 650
+   "ms": 768
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 279
+   "ms": 133
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 239
+   "ms": 80
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 20
+   "ms": 30
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 224
+   "ms": 105
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1566
+   "ms": 235
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 286
+   "ms": 40
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 217
+   "ms": 137
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 431
+   "ms": 213
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 213
+   "ms": 127
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 369
+   "ms": 1097
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 50
+   "ms": 61
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 730
+   "ms": 392
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1046
+   "ms": 1040
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 179
+   "ms": 119
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 11,
-   "ms": 43
+   "ms": 63
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 352
+   "ms": 230
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 107
+   "ms": 159
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 95
+   "ms": 66
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 237
+   "ms": 106
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 587
+   "ms": 434
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 121
+   "ms": 136
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 12,
-   "ms": 233
+   "ms": 364
   },
   {
    "id": "huggingface",
@@ -420,10 +420,46 @@
    "ok": true,
    "items": 40,
    "kept": 28,
-   "ms": 85
+   "ms": 138
   }
  ],
  "items": [
+  {
+   "id": "642d62af5cd7",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison (prompt injection)",
+   "sourceId": "willison-pi",
+   "published": "2026-11-29T23:58:09.000Z",
+   "firstSeen": 1796001401008,
+   "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "7c0dc91954b0",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-11-29T21:43:48.000Z",
+   "firstSeen": 1796001401008,
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
   {
    "id": "f31a53243723",
    "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
@@ -5283,6 +5319,39 @@
    "also": []
   },
   {
+   "id": "c76ec3ddd7d9",
+   "title": "Trump says ex-Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy did not threaten national security",
+   "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-11-16T19:12:02.000Z",
+   "firstSeen": 1794877194264,
+   "summary": "Trump contradicted his own government's intelligence officials, who reportedly concluded that Alice Huang is a Chinese spy.",
+   "topics": [
+    "security",
+    "incidents",
+    "regulation"
+   ],
+   "tags": [
+    "China",
+    "USA"
+   ],
+   "score": 15,
+   "action": false,
+   "also": [
+    {
+     "id": "297dbccec48f",
+     "source": "The Guardian AI",
+     "sourceId": "guardian-ai",
+     "title": "Jensen Huang to testify before Congress on ‘potential breach of national security’",
+     "url": "https://www.theguardian.com/technology/2026/nov/17/jensen-huang-testify-congress-nvidia-affair-spy",
+     "published": "2026-11-17T17:58:05.000Z",
+     "firstSeen": 1794939862208,
+     "summary": "High-stakes hearing comes in wake of resignation from Nvidia after alleged affair with suspected Chinese spy Nvidia’s former CEO Jensen Huang will testify before several congressional committees on 1 December, setting the stage for a high-stakes hearing in the wake of his resignation following an affair with a…"
+    }
+   ]
+  },
+  {
    "id": "c2ca4bff6200",
    "title": "'Sleeper Agent' Tactic Hides Payloads in Open-Weight AI Models",
    "url": "https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models",
@@ -5842,38 +5911,15 @@
    "firstSeen": 1794773850965,
    "summary": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other…",
    "topics": [
-    "regulation",
-    "security",
-    "incidents"
+    "regulation"
    ],
    "tags": [
     "USA",
     "China"
    ],
-   "score": 18,
+   "score": 8,
    "action": false,
-   "also": [
-    {
-     "id": "c76ec3ddd7d9",
-     "source": "TechCrunch AI",
-     "sourceId": "techcrunch-ai",
-     "title": "Trump says ex-Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy did not threaten national security",
-     "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
-     "published": "2026-11-16T19:12:02.000Z",
-     "firstSeen": 1794877194264,
-     "summary": "Trump contradicted his own government's intelligence officials, who reportedly concluded that Alice Huang is a Chinese spy."
-    },
-    {
-     "id": "297dbccec48f",
-     "source": "The Guardian AI",
-     "sourceId": "guardian-ai",
-     "title": "Jensen Huang to testify before Congress on ‘potential breach of national security’",
-     "url": "https://www.theguardian.com/technology/2026/nov/17/jensen-huang-testify-congress-nvidia-affair-spy",
-     "published": "2026-11-17T17:58:05.000Z",
-     "firstSeen": 1794939862208,
-     "summary": "High-stakes hearing comes in wake of resignation from Nvidia after alleged affair with suspected Chinese spy Nvidia’s former CEO Jensen Huang will testify before several congressional committees on 1 December, setting the stage for a high-stakes hearing in the wake of his resignation following an affair with a…"
-    }
-   ]
+   "also": []
   },
   {
    "id": "a48fc4b794a1",
@@ -11827,25 +11873,6 @@
    ]
   },
   {
-   "id": "dbf4cc5e2695",
-   "title": "Cursor removes malicious Claude Code extension after SSH backdoor attempt",
-   "url": "https://www.csoonline.com/article/4243210/cursor-removes-malicious-claude-code-extension-after-ssh-backdoor-attempt.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-02T11:33:58.000Z",
-   "firstSeen": 1793633597226,
-   "summary": "A malicious version of Anthropic’s Claude Code extension distributed through the Cursor marketplace attempted to install a persistent Secure Shell (SSH) backdoor on developers’ machines, potentially giving attackers remote access to systems holding source code, credentials and other sensitive information. “Between…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "261922b64eee",
    "title": "Is Your SOC Ready for AI Agents? A Maturity Check Before You Deploy",
    "url": "https://thehackernews.com/2026/11/is-your-soc-ready-for-ai-agents.html",
@@ -11880,9 +11907,20 @@
     "Supply chain",
     "Anthropic"
    ],
-   "score": 10,
+   "score": 14,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "dbf4cc5e2695",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "Cursor removes malicious Claude Code extension after SSH backdoor attempt",
+     "url": "https://www.csoonline.com/article/4243210/cursor-removes-malicious-claude-code-extension-after-ssh-backdoor-attempt.html",
+     "published": "2026-11-02T11:33:58.000Z",
+     "firstSeen": 1793633597226,
+     "summary": "A malicious version of Anthropic’s Claude Code extension distributed through the Cursor marketplace attempted to install a persistent Secure Shell (SSH) backdoor on developers’ machines, potentially giving attackers remote access to systems holding source code, credentials and other sensitive information. “Between…"
+    }
+   ]
   },
   {
    "id": "5838688df7c8",
@@ -12333,161 +12371,6 @@
    "also": []
   },
   {
-   "id": "75ef706adf9b",
-   "title": "Inside a malicious Claude Code-branded extension and its persistent SSH backdoor",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-10-31T01:02:57.000Z",
-   "firstSeen": 1793436361451,
-   "summary": "Microsoft analyzes a malicious Claude Code–branded extension, its persistent SSH backdoor, and guidance to detect and remediate it.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic",
-    "Microsoft"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b146e341fe07",
-   "title": "Tech bills of the week: Creating a Congressional Office of Technology; Enhancing data center transparency; and more",
-   "url": "https://www.nextgov.com/policy/2026/10/tech-bills-week-creating-congressional-office-technology-enhancing-data-center-transparency-and-more/416959/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-10-30T21:57:00.000Z",
-   "firstSeen": 1793400882653,
-   "summary": "Lawmakers introduced measures to confront the use of AI by human traffickers and to strengthen the cybersecurity of cloud-based infrastructure.",
-   "topics": [
-    "governance",
-    "regulation"
-   ],
-   "tags": [],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7d3271ba8a68",
-   "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
-   "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-   "source": "Ars Technica AI",
-   "sourceId": "ars-ai",
-   "published": "2026-10-30T21:09:54.000Z",
-   "firstSeen": 1793400882653,
-   "summary": "It's still unknown how attackers got access to Anthropic's verified Cursor account.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5a03a6079066",
-   "title": "Critical Linux kernel flaw allows remote root attacks on MPTCP servers",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-10-30T21:09:46.000Z",
-   "firstSeen": 1793400882653,
-   "summary": "Security researchers at Anthropic have developed an exploit for a critical Linux kernel vulnerability that allows unauthenticated attackers to remotely execute commands as root on servers running Multipath TCP (MPTCP) listeners.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Anthropic"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "089e25f6fb09",
-   "title": "DOJ raises privacy concerns over potential sale of Character.AI chats",
-   "url": "https://therecord.media/doj-raises-privacy-concerns-over-character-ai-sale",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-10-30T20:45:00.000Z",
-   "firstSeen": 1793400882653,
-   "summary": "The DOJ’s Executive Office for U.S. Trustees said a consumer privacy ombudsman is needed to advise the court on how to regulate what data from Character.AI can be sold and under what terms.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "Privacy"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3b594dbde46f",
-   "title": "A Supply Chain Attack Put Malicious Anthropic Claude Extensions on Thousands of Devices",
-   "url": "https://www.wired.com/story/trojan-malware-targets-thousands-of-anthropic-claude-developer-systems/",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "published": "2026-10-30T20:38:46.000Z",
-   "firstSeen": 1793400882653,
-   "summary": "Thanks to a lucky break, flawed code in a tainted Claude extension prevented the attacker from fully worming their way into some 5,000 developer machines.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Supply chain",
-    "Anthropic"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "82838070265e",
-   "title": "Devs Hit by Trojanized Claude Code Extension for Cursor",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/devs-trojanized-claude-code-extension-cursor",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-10-30T20:05:58.000Z",
-   "firstSeen": 1793400882653,
-   "summary": "Two serious security issues hit Cursor on the same day, highlighting the risks for AI-powered integrated development environments (IDEs).",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "90d1876e1ee6",
-   "title": "Democrats press OpenAI over safety researcher firings, security incidents",
-   "url": "https://www.nextgov.com/artificial-intelligence/2026/10/democrats-press-openai-over-safety-researcher-firings-security-incidents/416954/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-10-30T20:01:00.000Z",
-   "firstSeen": 1793400882653,
-   "summary": "The lawmakers are questioning OpenAI’s safety practices following the dismissal of three researchers.",
-   "topics": [
-    "incidents",
-    "research"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "829f49ef270f",
    "title": "Experts warn AI copyright changes could breach Australian constitution and spark huge compensation rights case",
    "url": "https://www.theguardian.com/law/2026/oct/31/experts-warn-ai-copyright-changes-could-breach-australian-constitution-and-spark-huge-compensation-rights-case",
@@ -12709,27 +12592,6 @@
      "summary": "Breaking Claude Code Opus 5 Auto Mode Anthropic are putting a great deal of faith in Claude Code's auto mode for protecting their coding agent users against prompt injection attacks. They recently made that the default and have made bold claims about its effectiveness. Johann Rehberger is one of the most credible…"
     }
    ]
-  },
-  {
-   "id": "6a129f212759",
-   "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
-   "url": "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
-   "source": "Simon Willison (prompt injection)",
-   "sourceId": "willison-pi",
-   "published": "2026-08-11T22:40:45.000Z",
-   "firstSeen": 1792728528890,
-   "summary": "Stealing Reasoning Traces from Proprietary LLM APIs A vanity domain name ( stolen-thoughts.com ) for a neat paper: Anthropic, OpenAI, and Google return encrypted chain-of-thought blocks to clients that can be replayed across sessions, users, and models. We take a trace produced by a frontier model, replay it into a…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "Google"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
   },
   {
    "id": "ab766b036b47",
