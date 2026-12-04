@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T16:27:00.653Z",
+ "generatedAt": "2026-12-04T08:59:00.245Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 915,
-  "relevant": 773,
-  "stories": 666,
-  "duplicatesMerged": 107
+  "fetched": 916,
+  "relevant": 778,
+  "stories": 673,
+  "duplicatesMerged": 105
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 838
+   "ms": 817
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 117
+   "ms": 63
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 596
+   "ms": 886
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 868
+   "ms": 787
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 3,
-   "kept": 3,
-   "ms": 230
+   "items": 4,
+   "kept": 4,
+   "ms": 144
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1047
+   "ms": 547
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1460
+   "ms": 1291
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 650
+   "ms": 380
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 678
+   "ms": 319
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 269
+   "ms": 166
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 119
+   "ms": 121
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 143
+   "ms": 155
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 105
+   "ms": 128
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 302
+   "ms": 215
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 132
+   "ms": 92
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 253
+   "ms": 234
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 183
+   "ms": 333
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 413
+   "ms": 444
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 296
+   "ms": 350
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 382
+   "ms": 299
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 230
+   "ms": 316
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 779
+   "ms": 1109
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 716
+   "ms": 532
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 359
+   "ms": 394
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 258
+   "ms": 273
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 30
+   "ms": 17
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 225
+   "ms": 253
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 382
+   "ms": 373
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 242
+   "ms": 317
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 290
+   "ms": 150
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 263
+   "ms": 359
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 237
+   "ms": 263
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 593
+   "ms": 681
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 197
+   "ms": 218
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 637
+   "ms": 717
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2140
+   "ms": 2339
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 326
+   "ms": 396
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 112
+   "ms": 353
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 670
+   "ms": 540
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 267
+   "ms": 342
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 178
+   "ms": 107
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 817
+   "ms": 136
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 524
+   "ms": 435
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 195
+   "ms": 149
   },
   {
    "id": "deepmind",
@@ -410,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 15,
-   "ms": 176
+   "kept": 14,
+   "ms": 116
   },
   {
    "id": "huggingface",
@@ -420,10 +420,306 @@
    "ok": true,
    "items": 40,
    "kept": 33,
-   "ms": 137
+   "ms": 122
   }
  ],
  "items": [
+  {
+   "id": "8a807fc0ce30",
+   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-04T08:54:17.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "359e31032807",
+   "title": "SOAPA modernizes the SOC for the agentic era",
+   "url": "https://www.csoonline.com/article/4256534/soapa-modernizes-the-soc-for-the-agentic-era.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-04T08:27:42.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Back in 2016, as a principal analyst at the Enterprise Strategy Group, I conducted several qualitative and quantitative research projects on security operations and found some disturbing issues. Chronically short-staffed and burdened by a plethora of dull manual processes, security operations center (SOC) teams had to…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "2580119b492f",
+   "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-04T06:00:15.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "fe835e39a12a",
+   "title": "AI has ended the assumption that an obscure OT device is a safe one",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-04T05:30:57.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Devices reachable from the internet became the fastest-growing way into industrial networks this year, named as an initial attack vector by 44% compared with 33% in 2025, according to the SANS Institute’s 2026 survey on AI threats to OT and IC security. The survey also found that 39% had seen automated scanning and…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "0eb65df85806",
+   "title": "NATO turns to frontier AI as window to stop cyberattacks shrinks",
+   "url": "https://www.rapporteur.com/news/nato-turns-to-frontier-ai-as-window-to-stop-cyberattacks-shrinks/",
+   "source": "Euractiv",
+   "sourceId": "euractiv",
+   "published": "2026-12-04T03:00:12.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Russia, China, North Korea and Iran are the main states behind cyber threats",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "China"
+   ],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "f6e178304210",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-04T01:08:48.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 22,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "60eca923b5d1",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-04T00:35:52.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA",
+    "China"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "ac20a6603ee9",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-04T00:14:12.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6109d97f20eb",
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-03T21:39:06.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "ff224a5968f5",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-03T19:52:11.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Supply chain",
+    "USA"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "7ac63377c333",
+   "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+   "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "published": "2026-12-03T19:07:46.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "1d23ddaee531",
+   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "source": "Ars Technica AI",
+   "sourceId": "ars-ai",
+   "published": "2026-12-03T18:39:06.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "118ee2e07a9a",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-03T17:45:35.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 18,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9d1d725c516f",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-03T17:04:49.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "MCP",
+    "Anthropic"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d127d8fa7649",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-03T16:40:08.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "China"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3ee7eb497f36",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-03T16:24:27.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education…",
+   "topics": [
+    "regulation",
+    "security"
+   ],
+   "tags": [],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
   {
    "id": "38be6afb96c3",
    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
@@ -558,6 +854,23 @@
    ],
    "score": 9,
    "action": true,
+   "also": []
+  },
+  {
+   "id": "8a1f833885c3",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI News",
+   "sourceId": "openai",
+   "published": "2026-12-03T12:00:00.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 5,
+   "action": false,
    "also": []
   },
   {
@@ -722,7 +1035,7 @@
   },
   {
    "id": "f70494bd7b04",
-   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
    "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
    "source": "Dark Reading",
    "sourceId": "darkreading",
@@ -909,7 +1222,7 @@
   },
   {
    "id": "95d336278010",
-   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
    "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
    "source": "Dark Reading",
    "sourceId": "darkreading",
@@ -1347,6 +1660,26 @@
    ],
    "tags": [],
    "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "195980d1b486",
+   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+   "source": "Unit 42",
+   "sourceId": "unit42",
+   "published": "2026-12-01T21:45:59.000Z",
+   "firstSeen": 1796374740245,
+   "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 14,
    "action": false,
    "also": []
   },
@@ -1890,25 +2223,6 @@
    "also": []
   },
   {
-   "id": "db9049e00ca5",
-   "title": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
-   "url": "https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-12-01T10:30:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "The newly formed Cryptography Incident Review Group suggests existing post-quantum standards are safe for now",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "bec45395827c",
    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
@@ -2332,10 +2646,23 @@
    "topics": [
     "security"
    ],
-   "tags": [],
-   "score": 7,
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 10,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "db9049e00ca5",
+     "source": "Infosecurity Magazine",
+     "sourceId": "infosecmag",
+     "title": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
+     "url": "https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/",
+     "published": "2026-12-01T10:30:00.000Z",
+     "firstSeen": 1796140141467,
+     "summary": "The newly formed Cryptography Incident Review Group suggests existing post-quantum standards are safe for now"
+    }
+   ]
   },
   {
    "id": "9584f0c98fbf",
@@ -13499,97 +13826,20 @@
    "also": []
   },
   {
-   "id": "79cdd6bfdc3d",
-   "title": "AI regulatory sandboxes must reflect real-world healthcare, HealthAI chief warns [Partner Content]",
-   "url": "https://www.rapporteur.com/interview/ai-regulatory-sandboxes-must-reflect-real-world-healthcare-healthai-chief-warns/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-04T08:35:57.000Z",
+   "id": "e95ed9936517",
+   "title": "Rigged Coding Assignment, Abused AI Tool Opened Path to $6 Billion Binance Heist",
+   "url": "https://www.securityweek.com/rigged-coding-assignment-abused-ai-tool-opened-path-to-6-billion-binance-heist/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-11-04T10:36:32.000Z",
    "firstSeen": 1793805607536,
-   "summary": "HealthAI's Ricardo Baptista Leite tells Rapporteur that regulatory sandboxes could help assess high-risk AI in healthcare, but warns about the consequences of poor-quality data and inadequate oversight",
+   "summary": "Binance’s first incident report traces the record theft to a months-long campaign that compromised three engineers’ computers.",
    "topics": [
-    "regulation"
+    "incidents"
    ],
    "tags": [],
-   "score": 12,
+   "score": 10,
    "action": false,
-   "also": []
-  },
-  {
-   "id": "32e25ca36267",
-   "title": "CrowdStrike’s AI SOC vision evolves as agentic uncertainty adds new twist",
-   "url": "https://www.csoonline.com/article/4244299/crowdstrikes-ai-soc-vision-evolves-as-agentic-uncertainty-adds-new-twist.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-04T08:25:00.000Z",
-   "firstSeen": 1793805607536,
-   "summary": "“The software we use has become an actor,” declared CrowdStrike President Michael Sentonas in his address on the dangers and opportunity of agentic AI at the company’s Fal.Con conference in September. It’s an idea that until recently would have been dismissed as absurd, yet across cybersecurity it’s now taken as a…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a8d8533a1287",
-   "title": "Companies going all in on AI could see their strategy backfire",
-   "url": "https://www.helpnetsecurity.com/2026/11/04/ai-strategy-miscalculation-gartner-report/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-04T05:30:45.000Z",
-   "firstSeen": 1793775316222,
-   "summary": "Four of the five highest-ranked enterprise risks in Gartner’s Quarterly Emerging Risk Report were AI-related. AI strategy miscalculation and AI-driven competitive displacement debuted at No. 3 and No. 4, respectively. The AI workforce preparedness gap held fifth place. AI discovery of cyber vulnerabilities and…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "0f581d6fd6e7",
-   "title": "Anthropic open-sources FlashProve, its provable inference prototype for MoE models",
-   "url": "https://www.helpnetsecurity.com/2026/11/04/anthropic-flashprove-provable-inference/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-04T04:36:14.000Z",
-   "firstSeen": 1793775316222,
-   "summary": "Anthropic’s Frontier Red Team, with collaborators at EPFL, MIT and StarkWare, built FlashProve, a prototype that produces a cryptographic proof that one specific language model generated one specific reply. The prover, two verifiers, the formal proofs behind them and a protocol specification are on GitHub under the…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "66971303a186",
-   "title": "Critical Langflow flaws enable authentication bypass and RCE",
-   "url": "https://www.csoonline.com/article/4244226/critical-langflow-flaws-enable-authentication-bypass-and-rce.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-03T23:09:01.000Z",
-   "firstSeen": 1793751016490,
-   "summary": "IBM patched critical vulnerabilities in Langflow, an open-source framework for building AI agents, LLM-powered workflows, and retrieval-augmented generation (RAG) systems. The flaws could allow attackers to bypass authentication, leak API credentials, and execute arbitrary code. Langflow, now owned by IBM, is popular…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability"
-   ],
-   "score": 7,
-   "action": true,
    "also": []
   },
   {
@@ -13610,70 +13860,21 @@
    "also": []
   },
   {
-   "id": "f608b032ca1c",
-   "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
-   "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-03T21:28:44.000Z",
-   "firstSeen": 1793751016490,
-   "summary": "Developer platform WorkOS suffered a data breach after a threat actor accessed business contact records and summaries of customer communications.",
+   "id": "8a782c988d7a",
+   "title": "Hackers behind $6.3bn Binance heist ‘used malware and bogus job interviews’",
+   "url": "https://www.theguardian.com/business/2026/nov/03/hackers-63bn-binance-heist-malware-bogus-job-interviews-cryptocurrency",
+   "source": "The Guardian AI",
+   "sourceId": "guardian-ai",
+   "published": "2026-11-03T19:00:23.000Z",
+   "firstSeen": 1793733910270,
+   "summary": "Firm reveals details about how its cryptocurrency exchange was compromised, saying operation began in June The hackers behind the $6.3bn (£4.7bn) Binance heist used bogus job interviews, malicious software and an internal AI tool, the company has revealed. The world’s largest cryptocurrency exchange was compromised in…",
    "topics": [
-    "incidents",
     "security"
    ],
    "tags": [],
-   "score": 16,
+   "score": 10,
    "action": false,
    "also": []
-  },
-  {
-   "id": "d13e7a232139",
-   "title": "Google: LLMjacking attacks rack up $1 million in cloud AI charges",
-   "url": "https://www.bleepingcomputer.com/news/security/google-llmjacking-attacks-rack-up-1-million-in-cloud-ai-charges/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-03T18:51:04.000Z",
-   "firstSeen": 1793733910270,
-   "summary": "Large language model hijacking attacks, also known as LLMjacking, are generating large fraudulent cloud charges, with some organizations losing more than $100,000 per day.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Google"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1ef32d080059",
-   "title": "Binance says fake job interview helped North Korean hackers steal $6.3 billion in crypto",
-   "url": "https://www.nextgov.com/cybersecurity/2026/11/binance-says-fake-job-interview-helped-north-korean-hackers-steal-63-billion-crypto/417004/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-11-03T18:41:00.000Z",
-   "firstSeen": 1793733910270,
-   "summary": "A coding assignment gave attackers access to an engineer’s work computer. They later used an internal AI tool to reach the team responsible for Binance’s digital wallets.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 13,
-   "action": false,
-   "also": [
-    {
-     "id": "e95ed9936517",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "Rigged Coding Assignment, Abused AI Tool Opened Path to $6 Billion Binance Heist",
-     "url": "https://www.securityweek.com/rigged-coding-assignment-abused-ai-tool-opened-path-to-6-billion-binance-heist/",
-     "published": "2026-11-04T10:36:32.000Z",
-     "firstSeen": 1793805607536,
-     "summary": "Binance’s first incident report traces the record theft to a months-long campaign that compromised three engineers’ computers."
-    }
-   ]
   },
   {
    "id": "7a9bf17f940e",
@@ -13689,88 +13890,6 @@
    ],
    "tags": [],
    "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "dfac2bf6a298",
-   "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
-   "url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-03T18:16:19.000Z",
-   "firstSeen": 1793733910270,
-   "summary": "Blockchain infrastructure provider Chainstack on Tuesday disclosed that it was targeted in a cyber attack that allowed an unauthorized party to gain access to some parts of its infrastructure. The incident is assessed to be part of a large-scale, artificial intelligence (AI)-powered attack campaign that came to light…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a0571018b610",
-   "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for AI Agent Management Platforms",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/03/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-ai-agent-management-platforms/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-11-03T17:00:00.000Z",
-   "firstSeen": 1793733910270,
-   "summary": "Read why Gartner named Microsoft a Leader in the inaugural 2026 Magic Quadrant for AI Agent Management Platforms.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Microsoft"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5da6ea496c8d",
-   "title": "Binance Reveals How Fake Job Interviews and AI Tool Abuse Led to $6.43 Billion Theft",
-   "url": "https://thehackernews.com/2026/11/binance-reveals-how-fake-job-interviews.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-03T16:55:58.000Z",
-   "firstSeen": 1793733910270,
-   "summary": "Binance on Tuesday said the record-setting theft of $6.43 billion in assets from the world's largest cryptocurrency exchange was the culmination of a \"sophisticated, multi-stage campaign\" that involved the use of a tampered Homebrew installation and recruitment-themed social engineering attack targeting two of its…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 13,
-   "action": false,
-   "also": [
-    {
-     "id": "8a782c988d7a",
-     "source": "The Guardian AI",
-     "sourceId": "guardian-ai",
-     "title": "Hackers behind $6.3bn Binance heist ‘used malware and bogus job interviews’",
-     "url": "https://www.theguardian.com/business/2026/nov/03/hackers-63bn-binance-heist-malware-bogus-job-interviews-cryptocurrency",
-     "published": "2026-11-03T19:00:23.000Z",
-     "firstSeen": 1793733910270,
-     "summary": "Firm reveals details about how its cryptocurrency exchange was compromised, saying operation began in June The hackers behind the $6.3bn (£4.7bn) Binance heist used bogus job interviews, malicious software and an internal AI tool, the company has revealed. The world’s largest cryptocurrency exchange was compromised in…"
-    }
-   ]
-  },
-  {
-   "id": "8f504c47c650",
-   "title": "Africa’s AI ambitions depend on stronger digital public infrastructure, expert says",
-   "url": "https://www.biometricupdate.com/202611/africas-ai-ambitions-depend-on-stronger-digital-public-infrastructure-expert-says",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-11-03T16:53:43.000Z",
-   "firstSeen": 1793733910270,
-   "summary": "Certified AI governance specialist Remy Takang has warned that African countries must not rush to unveil or draft national AI strategies without first building the reliable digital public infrastructure (DPI) foundations the technology needs to run on. The Belgium-based Cameroonian lawyer gave the caution in an…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 12,
    "action": false,
    "also": []
   },
@@ -13803,27 +13922,14 @@
    "firstSeen": 1793678372189,
    "summary": "National Cyber Security Centre expects attacks on critical facilities such as power stations, airports and hospitals AI-powered malicious software is “highly likely” to be used in hacking attacks against the UK’s power stations, airports and hospitals by 2028, according to the state cybersecurity body. The National…",
    "topics": [
-    "security",
-    "incidents"
+    "security"
    ],
    "tags": [
-    "UK",
-    "Ransomware"
+    "UK"
    ],
-   "score": 22,
+   "score": 11,
    "action": false,
-   "also": [
-    {
-     "id": "a88f76d2d071",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "UK organisations warned to brace for AI-powered ransomware attacks",
-     "url": "https://www.csoonline.com/article/4244138/uk-organisations-warned-to-brace-for-ai-powered-ransomware-attacks.html",
-     "published": "2026-11-03T18:53:08.000Z",
-     "firstSeen": 1793733910270,
-     "summary": "AI-powered malware is “highly likely” to be used in ransomware attacks on Britain’s critical national infrastructure within the next two years. The head of GCHQ’s National Cyber Security Centre, Dr. Richard Horne, warned that abuse of AI technologies is making it much easier for attackers to rapidly expose and exploit…"
-    }
-   ]
+   "also": []
   },
   {
    "id": "ce1b29f84e8b",
