@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T17:51:39.979Z",
+ "generatedAt": "2026-12-05T00:50:22.109Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 918,
-  "relevant": 784,
-  "stories": 671,
-  "duplicatesMerged": 113
+  "relevant": 782,
+  "stories": 667,
+  "duplicatesMerged": 115
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 818
+   "ms": 937
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 57
+   "ms": 138
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 694
+   "ms": 732
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1323
+   "ms": 1005
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 6,
-   "kept": 6,
-   "ms": 1084
+   "items": 5,
+   "kept": 5,
+   "ms": 1017
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1075
+   "ms": 898
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1887
+   "ms": 2123
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 681
+   "ms": 532
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1113
+   "ms": 602
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 96
+   "ms": 266
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 128
+   "ms": 139
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 139
+   "ms": 236
   },
   {
    "id": "fedscoop",
@@ -125,16 +125,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 329
+   "ms": 185
   },
   {
    "id": "nextgov",
    "name": "Nextgov/FCW",
    "url": "https://www.nextgov.com/rss/all/",
    "ok": true,
-   "items": 24,
-   "kept": 24,
-   "ms": 406
+   "items": 25,
+   "kept": 25,
+   "ms": 297
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 108
+   "ms": 154
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 123
+   "ms": 219
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 78
+   "ms": 152
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 402
+   "ms": 321
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 161
+   "ms": 214
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 119
+   "ms": 248
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 214
+   "ms": 227
   },
   {
    "id": "register-ai",
@@ -203,8 +203,8 @@
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
    "ok": true,
    "items": 40,
-   "kept": 4,
-   "ms": 807
+   "kept": 5,
+   "ms": 1170
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 626
+   "ms": 554
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 276
+   "ms": 220
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 274
+   "ms": 265
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 17
+   "ms": 37
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 313
+   "ms": 282
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 367
+   "ms": 418
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 122
+   "ms": 357
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 166
+   "ms": 357
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 204
+   "ms": 402
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 92
+   "ms": 312
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 2765
+   "ms": 497
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 177
+   "ms": 449
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 650
+   "ms": 712
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3149
+   "ms": 3449
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 205
+   "ms": 380
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 63
+   "ms": 209
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 315
+   "ms": 765
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 107
+   "ms": 189
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 361
+   "ms": 221
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 667
+   "ms": 594
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 192
+   "ms": 520
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 125
+   "ms": 184
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 198
+   "ms": 215
   },
   {
    "id": "huggingface",
@@ -419,11 +419,83 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 33,
-   "ms": 164
+   "kept": 32,
+   "ms": 196
   }
  ],
  "items": [
+  {
+   "id": "3d3d7e2e85c0",
+   "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-04T22:52:00.000Z",
+   "firstSeen": 1796431822109,
+   "summary": "Rep. Don Beyer, D-Va., told Nextgov/FCW that the draft measure also aims “to make sure that there is liability for the [frontier] developers if there's something they could reasonably enforce.”",
+   "topics": [
+    "governance"
+   ],
+   "tags": [],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "05baa10b5b26",
+   "title": "Cybersecurity Community Calls for Faster Transition to Post-Quantum Cryptography",
+   "url": "https://cloudsecurityalliance.org/articles/cybersecurity-community-calls-for-faster-transition-to-post-quantum-cryptography",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-12-04T21:05:18.000Z",
+   "firstSeen": 1796431822109,
+   "summary": "Joint statement urges organizations to start with one critical service within 30 days and technology providers to give customers a migration plan they can use SEATTLE - December 4, 2026 – The Cloud Security Alliance (CSA), the world’s leading not-for-profit organization committed to AI, cloud, and Zero Trust…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 3,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "43a0380b753f",
+   "title": "Federal AI needs an audit",
+   "url": "https://www.nextgov.com/ideas/2026/12/federal-ai-needs-audit/417576/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-04T19:27:00.000Z",
+   "firstSeen": 1796431822109,
+   "summary": "COMMENTARY | The government counted 3,611 use cases in its most recent AI inventory. Now it needs to audit the results.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "7c7ee84bae3d",
+   "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+   "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+   "source": "AWS Security Blog",
+   "sourceId": "aws-security",
+   "published": "2026-12-04T18:03:27.000Z",
+   "firstSeen": 1796431822109,
+   "summary": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM) with IAM agent and workload identity. You manage these identities centrally across your organization, and AWS Security Token Service (AWS STS) checks facts about each…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
   {
    "id": "27696bafc886",
    "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
@@ -856,12 +928,24 @@
    "firstSeen": 1796374740245,
    "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week.",
    "topics": [
-    "incidents"
+    "incidents",
+    "security"
    ],
    "tags": [],
-   "score": 12,
+   "score": 15,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "6bf11c6de1f1",
+     "source": "The Record",
+     "sourceId": "therecord",
+     "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+     "published": "2026-12-04T21:00:00.000Z",
+     "firstSeen": 1796431822109,
+     "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration."
+    }
+   ]
   },
   {
    "id": "ff224a5968f5",
@@ -4355,28 +4439,6 @@
    "also": []
   },
   {
-   "id": "38e50adc5d31",
-   "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-   "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-25T08:01:06.000Z",
-   "firstSeen": 1795602101391,
-   "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Anthropic",
-    "USA"
-   ],
-   "score": 18,
-   "action": true,
-   "also": []
-  },
-  {
    "id": "e02d487214d1",
    "title": "gputaskman: Open-source task manager for GPUs",
    "url": "https://www.helpnetsecurity.com/2026/11/25/gputaskman-open-source-gpu-task-manager/",
@@ -5038,11 +5100,23 @@
    "tags": [
     "AI agents",
     "Vulnerability",
-    "USA"
+    "USA",
+    "Anthropic"
    ],
-   "score": 26,
+   "score": 29,
    "action": true,
-   "also": []
+   "also": [
+    {
+     "id": "38e50adc5d31",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
+     "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
+     "published": "2026-11-25T08:01:06.000Z",
+     "firstSeen": 1795602101391,
+     "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days."
+    }
+   ]
   },
   {
    "id": "a4d8b2dc98ce",
@@ -13734,135 +13808,6 @@
     "OpenAI"
    ],
    "score": 17,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5ede4d0b8725",
-   "title": "Chainalysis warns all users hit in cyber breach involving ‘agentic’ techniques",
-   "url": "https://therecord.media/chainalysis-all-users-hit-by-agentic-cyberattack",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-05T00:00:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Chainalysis, the blockchain analytics company, said Wednesday night that some information belonging to all its users — which its website says include those in the law enforcement and national security sectors — had been exposed in a cyberattack.",
-   "topics": [
-    "incidents",
-    "regulation",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 22,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "663cc5b50365",
-   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-   "url": "https://huggingface.co/blog/phonon-tts",
-   "source": "Hugging Face",
-   "sourceId": "huggingface",
-   "published": "2026-11-05T00:00:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "",
-   "topics": [
-    "research"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5b60a6b8a890",
-   "title": "AI PACs spent millions trying to shape Congress — here’s how they fared",
-   "url": "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-04T22:45:09.000Z",
-   "firstSeen": 1793843010156,
-   "summary": "AI industry PACs spent millions influencing the 2026 midterms, with mixed results. Political groups are already looking toward the next election cycle.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "56ff31f1b841",
-   "title": "The Biggest Pro-AI Super PAC Network Didn’t Really Impact the Midterms",
-   "url": "https://www.wired.com/story/the-biggest-pro-ai-super-pac-network-didnt-really-impact-the-midterms/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-04T20:41:29.000Z",
-   "firstSeen": 1793827637339,
-   "summary": "Leading the Future, backed by Silicon Valley’s biggest billionaires, had a war chest of $100 million and an aggressive stance against AI regulation. All of it didn’t add up to much on Tuesday night.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4cb74bd6154b",
-   "title": "DuckDuckGo pitches itself to schools amid backlash over Google’s AI policy",
-   "url": "https://techcrunch.com/2026/11/04/duckduckgo-pitches-itself-to-schools-amid-backlash-over-googles-ai-policy/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-04T19:29:52.000Z",
-   "firstSeen": 1793827637339,
-   "summary": "DuckDuckGo is courting schools frustrated by Google's AI restrictions, pointing educators to its search engine and options to disable AI features.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "Google"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a59816b7bc19",
-   "title": "Hugging Face’s CEO Says His P(Doom) Is ‘Close to Zero’",
-   "url": "https://www.wired.com/story/wired-world-fair-2026-clement-delangue-hugging-face/",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "published": "2026-11-04T19:16:25.000Z",
-   "firstSeen": 1793827637339,
-   "summary": "“Most of the risk is actually created by a couple of players building behind closed doors,” Clément Delangue said of the need for open source AI.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "92f833d72444",
-   "title": "Musk’s Minnesota Deepfake Fight Could Define AI’s First Amendment",
-   "url": "https://www.lawfaremedia.org/article/musk-s-minnesota-deepfake-fight-could-define-ai-s-first-amendment",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-04T18:00:09.000Z",
-   "firstSeen": 1793827637339,
-   "summary": "The Eighth Circuit’s review of Minnesota’s strict-liability nudification law may settle what state of mind AI companies need for liability.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes"
-   ],
-   "score": 10,
    "action": false,
    "also": []
   },
