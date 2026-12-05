@@ -1,24 +1,23 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T00:50:22.109Z",
+ "generatedAt": "2026-12-05T08:55:50.058Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 918,
-  "relevant": 782,
-  "stories": 667,
-  "duplicatesMerged": 115
+  "sourcesOk": 41,
+  "fetched": 870,
+  "relevant": 774,
+  "stories": 661,
+  "duplicatesMerged": 113
  },
  "sources": [
   {
    "id": "aiact-tracker",
    "name": "EU AI Act Tracker",
    "url": "https://artificialintelligenceact.eu/feed/",
-   "ok": true,
-   "items": 28,
-   "kept": 3,
-   "ms": 937
+   "ok": false,
+   "error": "HTTP 500",
+   "ms": 207
   },
   {
    "id": "aiact-newsletter",
@@ -26,16 +25,15 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 138
+   "ms": 67
   },
   {
    "id": "fli",
    "name": "Future of Life Institute",
    "url": "https://futureoflife.org/feed/",
-   "ok": true,
-   "items": 20,
-   "kept": 3,
-   "ms": 732
+   "ok": false,
+   "error": "HTTP 500",
+   "ms": 167
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +42,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1005
+   "ms": 815
   },
   {
    "id": "lawfare",
@@ -53,7 +51,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 1017
+   "ms": 629
   },
   {
    "id": "euractiv",
@@ -62,7 +60,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 898
+   "ms": 726
   },
   {
    "id": "edpb",
@@ -71,7 +69,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2123
+   "ms": 1315
   },
   {
    "id": "europarl",
@@ -80,7 +78,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 532
+   "ms": 524
   },
   {
    "id": "cnil",
@@ -89,7 +87,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 602
+   "ms": 673
   },
   {
    "id": "nist",
@@ -98,7 +96,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 266
+   "ms": 351
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +105,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 139
+   "ms": 335
   },
   {
    "id": "cisa",
@@ -116,7 +114,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 236
+   "ms": 186
   },
   {
    "id": "fedscoop",
@@ -125,7 +123,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 185
+   "ms": 82
   },
   {
    "id": "nextgov",
@@ -134,7 +132,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 297
+   "ms": 285
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +141,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 154
+   "ms": 77
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +149,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 219
+   "ms": 119
   },
   {
    "id": "verge-ai",
@@ -160,7 +158,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 152
+   "ms": 114
   },
   {
    "id": "ars-ai",
@@ -169,7 +167,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 321
+   "ms": 272
   },
   {
    "id": "wired-ai",
@@ -178,7 +176,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 214
+   "ms": 235
   },
   {
    "id": "guardian-ai",
@@ -186,7 +184,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 248
+   "ms": 235
   },
   {
    "id": "mittr-ai",
@@ -195,7 +193,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 227
+   "ms": 249
   },
   {
    "id": "register-ai",
@@ -204,7 +202,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 1170
+   "ms": 1020
   },
   {
    "id": "biometric",
@@ -213,7 +211,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 554
+   "ms": 548
   },
   {
    "id": "krebs",
@@ -221,8 +219,8 @@
    "url": "https://krebsonsecurity.com/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6,
-   "ms": 220
+   "kept": 5,
+   "ms": 448
   },
   {
    "id": "securityweek",
@@ -231,7 +229,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 265
+   "ms": 166
   },
   {
    "id": "wired-security",
@@ -240,7 +238,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 37
+   "ms": 19
   },
   {
    "id": "csoonline",
@@ -249,7 +247,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 282
+   "ms": 184
   },
   {
    "id": "infosecmag",
@@ -258,7 +256,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 418
+   "ms": 416
   },
   {
    "id": "helpnet",
@@ -267,7 +265,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 357
+   "ms": 233
   },
   {
    "id": "therecord",
@@ -276,7 +274,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 357
+   "ms": 338
   },
   {
    "id": "thehackernews",
@@ -285,7 +283,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 402
+   "ms": 267
   },
   {
    "id": "bleeping",
@@ -294,7 +292,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 312
+   "ms": 134
   },
   {
    "id": "darkreading",
@@ -303,7 +301,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 497
+   "ms": 552
   },
   {
    "id": "schneier",
@@ -312,7 +310,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 449
+   "ms": 145
   },
   {
    "id": "google-security",
@@ -321,7 +319,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 712
+   "ms": 500
   },
   {
    "id": "msft-security",
@@ -330,7 +328,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3449
+   "ms": 3199
   },
   {
    "id": "aws-security",
@@ -339,7 +337,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 380
+   "ms": 266
   },
   {
    "id": "unit42",
@@ -348,7 +346,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 209
+   "ms": 188
   },
   {
    "id": "trailofbits",
@@ -357,7 +355,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 765
+   "ms": 601
   },
   {
    "id": "embracethered",
@@ -366,7 +364,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 189
+   "ms": 236
   },
   {
    "id": "owasp-genai",
@@ -375,7 +373,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 221
+   "ms": 130
   },
   {
    "id": "willison-pi",
@@ -384,7 +382,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 594
+   "ms": 449
   },
   {
    "id": "csa",
@@ -393,7 +391,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 520
+   "ms": 683
   },
   {
    "id": "openai",
@@ -402,7 +400,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 184
+   "ms": 107
   },
   {
    "id": "deepmind",
@@ -411,7 +409,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 215
+   "ms": 172
   },
   {
    "id": "huggingface",
@@ -420,7 +418,7 @@
    "ok": true,
    "items": 40,
    "kept": 32,
-   "ms": 196
+   "ms": 157
   }
  ],
  "items": [
@@ -4439,6 +4437,28 @@
    "also": []
   },
   {
+   "id": "38e50adc5d31",
+   "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
+   "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-11-25T08:01:06.000Z",
+   "firstSeen": 1795602101391,
+   "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days.",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Anthropic",
+    "USA"
+   ],
+   "score": 18,
+   "action": true,
+   "also": []
+  },
+  {
    "id": "e02d487214d1",
    "title": "gputaskman: Open-source task manager for GPUs",
    "url": "https://www.helpnetsecurity.com/2026/11/25/gputaskman-open-source-gpu-task-manager/",
@@ -5100,23 +5120,11 @@
    "tags": [
     "AI agents",
     "Vulnerability",
-    "USA",
-    "Anthropic"
+    "USA"
    ],
-   "score": 29,
+   "score": 26,
    "action": true,
-   "also": [
-    {
-     "id": "38e50adc5d31",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-     "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-     "published": "2026-11-25T08:01:06.000Z",
-     "firstSeen": 1795602101391,
-     "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days."
-    }
-   ]
+   "also": []
   },
   {
    "id": "a4d8b2dc98ce",
@@ -13412,6 +13420,25 @@
    "also": []
   },
   {
+   "id": "e388cf815c90",
+   "title": "India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses",
+   "url": "https://www.infosecurity-magazine.com/news/india-warns-ai-cyberattacks/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-11-05T14:25:00.000Z",
+   "firstSeen": 1793900171568,
+   "summary": "The Indian CERT said a new cyber malicious group tracked as ‘Crafty Flacon’ is using Chinese-made AI tools to attack fintech and crypto organizations",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "China"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "1f6d51a549d7",
    "title": "Statement: The pro-human movement is winning",
    "url": "https://futureoflife.org/statement/statement-the-pro-human-movement-is-winning/",
@@ -13649,167 +13676,6 @@
      "summary": "OpenAI has revealed GPT-6 Cyber, a new artificial intelligence model that has discovered 81 previously unknown high-severity Firefox vulnerabilities and developed working exploits for 948 distinct Linux kernel flaws."
     }
    ]
-  },
-  {
-   "id": "fe1aac95ec01",
-   "title": "CERT-In Flags AI-Driven Attacks as Backdoored ARTEX Exposes 62 Consoles to Root Access",
-   "url": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-05T08:42:03.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "The Indian Computer Emergency Response Team (CERT-In) has disclosed that an artificial intelligence (AI)-assisted threat actor it tracks as Crafty Falcon is targeting organizations in the Banking, Financial Services, and Insurance (BFSI) sectors in the country. Describing the threat as active and ongoing, the activity…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "China"
-   ],
-   "score": 19,
-   "action": true,
-   "also": [
-    {
-     "id": "e388cf815c90",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses",
-     "url": "https://www.infosecurity-magazine.com/news/india-warns-ai-cyberattacks/",
-     "published": "2026-11-05T14:25:00.000Z",
-     "firstSeen": 1793900171568,
-     "summary": "The Indian CERT said a new cyber malicious group tracked as ‘Crafty Flacon’ is using Chinese-made AI tools to attack fintech and crypto organizations"
-    }
-   ]
-  },
-  {
-   "id": "602a1dee8203",
-   "title": "Chatbots & Wahlen",
-   "url": "https://algorithmwatch.org/de/dossier-chatbots-wahlen/",
-   "source": "AlgorithmWatch",
-   "sourceId": "algorithmwatch",
-   "published": "2026-11-05T07:25:21.000Z",
-   "firstSeen": 1793870448393,
-   "summary": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "235d1076a31b",
-   "title": "AI agent detection signals that still work when agents look human",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/zohaib-ahmed-resemble-ai-detecting-ai-agent-traffic/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T06:45:07.000Z",
-   "firstSeen": 1793870448393,
-   "summary": "Bots follow a script. AI agents work toward a goal and choose their own steps, which makes them harder to catch. In this Help Net Security interview, Zohaib Ahmed, CEO of Resemble AI explains how agents arrive as declared, undeclared or disguised traffic, and why binary bot detection misses the last two groups. Ahmed…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "29b7ba0db4ca",
-   "title": "Healthcare can’t govern the AI tools it hasn’t found yet",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/healthcare-ai-governance-patient-data/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T06:11:25.000Z",
-   "firstSeen": 1793870448393,
-   "summary": "Nearly nine in ten healthcare leaders say security or compliance staff always or usually review AI-written code that touches patient data before it goes live, and seven in ten have still found an AI-built tool handling that data without IT or security knowing, according to Paubox. Source: Paubox These are the scripts…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "16cfffd94802",
-   "title": "Companies are spending more on AI governance and getting less control",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/dnsfilter-shadow-ai-cost-report/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T05:30:14.000Z",
-   "firstSeen": 1793870448393,
-   "summary": "Companies are increasing their cybersecurity budgets, with AI security and governance the top priority for additional spending, followed by cloud security, according to DNSFilter’s The Cost of Shadow AI report. Some 74.5% of respondents reported a larger cybersecurity budget than 12 months earlier. Asked where their…",
-   "topics": [
-    "governance",
-    "security"
-   ],
-   "tags": [
-    "Shadow AI"
-   ],
-   "score": 33,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "cac74e8512f3",
-   "title": "Most consumers aren’t ready to let AI agents shop unsupervised",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/okta-ai-customer-experiences-report/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T05:00:30.000Z",
-   "firstSeen": 1793870448393,
-   "summary": "Customer control, account security and ease of use are influencing the adoption of AI agents that make purchases, book services and access personal information, according to Okta’s 2026 Customer Identity Trends Report. Consumers’ willingness to delegate depends on what an agent can do, the consequences of a mistake…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6e873466bb69",
-   "title": "The Sandbox Fights Back: Joe Security Launches Adaptive Detonation",
-   "url": "https://www.csoonline.com/article/4244970/the-sandbox-fights-back-joe-security-launches-adaptive-detonation.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-05T04:55:50.000Z",
-   "firstSeen": 1793870448393,
-   "summary": "AI agents help Joe Sandbox uncover malicious behavior concealed by evasion techniques and unmet execution conditions. Joe Security ‘s Adaptive Detonation brings active intervention to malware analysis, helping security teams investigate threats that may conceal their behavior during an initial sandbox run. Adaptive…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "98498935ed3a",
-   "title": "Setting a new standard for responsible AI infrastructure",
-   "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-05T02:00:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 17,
-   "action": false,
-   "also": []
   },
   {
    "id": "aeadb14752b6",
