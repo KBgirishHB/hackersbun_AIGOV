@@ -1,23 +1,24 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T08:55:50.058Z",
+ "generatedAt": "2026-12-05T17:53:43.786Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 41,
-  "fetched": 870,
-  "relevant": 774,
-  "stories": 661,
-  "duplicatesMerged": 113
+  "sourcesOk": 43,
+  "fetched": 915,
+  "relevant": 754,
+  "stories": 648,
+  "duplicatesMerged": 106
  },
  "sources": [
   {
    "id": "aiact-tracker",
    "name": "EU AI Act Tracker",
    "url": "https://artificialintelligenceact.eu/feed/",
-   "ok": false,
-   "error": "HTTP 500",
-   "ms": 207
+   "ok": true,
+   "items": 28,
+   "kept": 3,
+   "ms": 837
   },
   {
    "id": "aiact-newsletter",
@@ -25,15 +26,16 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 67
+   "ms": 53
   },
   {
    "id": "fli",
    "name": "Future of Life Institute",
    "url": "https://futureoflife.org/feed/",
-   "ok": false,
-   "error": "HTTP 500",
-   "ms": 167
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 651
   },
   {
    "id": "algorithmwatch",
@@ -42,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 815
+   "ms": 921
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 5,
-   "kept": 5,
-   "ms": 629
+   "items": 2,
+   "kept": 2,
+   "ms": 248
   },
   {
    "id": "euractiv",
@@ -60,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 726
+   "ms": 700
   },
   {
    "id": "edpb",
@@ -69,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1315
+   "ms": 1332
   },
   {
    "id": "europarl",
@@ -78,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 524
+   "ms": 422
   },
   {
    "id": "cnil",
@@ -87,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 673
+   "ms": 726
   },
   {
    "id": "nist",
@@ -96,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 351
+   "ms": 234
   },
   {
    "id": "ncsc-uk",
@@ -105,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 335
+   "ms": 80
   },
   {
    "id": "cisa",
@@ -114,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 186
+   "ms": 126
   },
   {
    "id": "fedscoop",
@@ -123,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 82
+   "ms": 135
   },
   {
    "id": "nextgov",
@@ -132,7 +134,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 285
+   "ms": 421
   },
   {
    "id": "techcrunch-ai",
@@ -141,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 77
+   "ms": 48
   },
   {
    "id": "venturebeat-ai",
@@ -149,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 119
+   "ms": 88
   },
   {
    "id": "verge-ai",
@@ -158,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 114
+   "ms": 86
   },
   {
    "id": "ars-ai",
@@ -167,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 272
+   "ms": 411
   },
   {
    "id": "wired-ai",
@@ -176,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 235
+   "ms": 154
   },
   {
    "id": "guardian-ai",
@@ -184,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 235
+   "ms": 115
   },
   {
    "id": "mittr-ai",
@@ -193,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 249
+   "ms": 272
   },
   {
    "id": "register-ai",
@@ -202,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 1020
+   "ms": 653
   },
   {
    "id": "biometric",
@@ -211,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 548
+   "ms": 549
   },
   {
    "id": "krebs",
@@ -220,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 448
+   "ms": 203
   },
   {
    "id": "securityweek",
@@ -229,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 166
+   "ms": 158
   },
   {
    "id": "wired-security",
@@ -238,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 19
+   "ms": 21
   },
   {
    "id": "csoonline",
@@ -247,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 184
+   "ms": 195
   },
   {
    "id": "infosecmag",
@@ -256,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 416
+   "ms": 245
   },
   {
    "id": "helpnet",
@@ -265,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 233
+   "ms": 114
   },
   {
    "id": "therecord",
@@ -274,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 338
+   "ms": 172
   },
   {
    "id": "thehackernews",
@@ -283,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 267
+   "ms": 272
   },
   {
    "id": "bleeping",
@@ -292,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 134
+   "ms": 150
   },
   {
    "id": "darkreading",
@@ -301,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 552
+   "ms": 514
   },
   {
    "id": "schneier",
@@ -310,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 145
+   "ms": 227
   },
   {
    "id": "google-security",
@@ -319,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 500
+   "ms": 512
   },
   {
    "id": "msft-security",
@@ -328,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3199
+   "ms": 1211
   },
   {
    "id": "aws-security",
@@ -337,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 266
+   "ms": 187
   },
   {
    "id": "unit42",
@@ -346,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 188
+   "ms": 65
   },
   {
    "id": "trailofbits",
@@ -355,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 601
+   "ms": 407
   },
   {
    "id": "embracethered",
@@ -364,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 236
+   "ms": 179
   },
   {
    "id": "owasp-genai",
@@ -373,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 130
+   "ms": 198
   },
   {
    "id": "willison-pi",
@@ -382,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 449
+   "ms": 655
   },
   {
    "id": "csa",
@@ -391,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 683
+   "ms": 207
   },
   {
    "id": "openai",
@@ -400,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 107
+   "ms": 110
   },
   {
    "id": "deepmind",
@@ -408,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 14,
-   "ms": 172
+   "kept": 13,
+   "ms": 174
   },
   {
    "id": "huggingface",
@@ -418,10 +420,44 @@
    "ok": true,
    "items": 40,
    "kept": 32,
-   "ms": 157
+   "ms": 166
   }
  ],
  "items": [
+  {
+   "id": "20ebde3f4044",
+   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "published": "2026-12-05T13:00:00.000Z",
+   "firstSeen": 1796493223786,
+   "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "7f360377b16a",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-05T11:16:48.000Z",
+   "firstSeen": 1796493223786,
+   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
   {
    "id": "3d3d7e2e85c0",
    "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
@@ -4437,28 +4473,6 @@
    "also": []
   },
   {
-   "id": "38e50adc5d31",
-   "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-   "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-25T08:01:06.000Z",
-   "firstSeen": 1795602101391,
-   "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Anthropic",
-    "USA"
-   ],
-   "score": 18,
-   "action": true,
-   "also": []
-  },
-  {
    "id": "e02d487214d1",
    "title": "gputaskman: Open-source task manager for GPUs",
    "url": "https://www.helpnetsecurity.com/2026/11/25/gputaskman-open-source-gpu-task-manager/",
@@ -5120,11 +5134,23 @@
    "tags": [
     "AI agents",
     "Vulnerability",
-    "USA"
+    "USA",
+    "Anthropic"
    ],
-   "score": 26,
+   "score": 29,
    "action": true,
-   "also": []
+   "also": [
+    {
+     "id": "38e50adc5d31",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
+     "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
+     "published": "2026-11-25T08:01:06.000Z",
+     "firstSeen": 1795602101391,
+     "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days."
+    }
+   ]
   },
   {
    "id": "a4d8b2dc98ce",
@@ -12835,6 +12861,25 @@
    "also": []
   },
   {
+   "id": "daad9b445c0d",
+   "title": "OpenAI Says New GPT-6 Cyber Model Hunts Flaws Without Crossing the Line",
+   "url": "https://www.securityweek.com/openai-says-new-gpt-6-cyber-model-hunts-flaws-without-crossing-the-line/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-11-06T13:19:52.000Z",
+   "firstSeen": 1793989176731,
+   "summary": "Rated Critical for cybersecurity, OpenAI’s new model beats GPT-5.6 Cyber at exploitation while staying in scope more reliably.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "2984ce0609e6",
    "title": "ARTEX Offensive AI Tool Activity Far Exceeds Reported Campaigns, Censys Finds",
    "url": "https://www.infosecurity-magazine.com/news/artex-activity-exceeds-reported/",
@@ -12907,6 +12952,47 @@
    "score": 21,
    "action": false,
    "also": []
+  },
+  {
+   "id": "5804c4d50c29",
+   "title": "OpenAI’s GPT-6 Cyber found 81 Firefox flaws earlier AI testing missed",
+   "url": "https://www.helpnetsecurity.com/2026/11/06/openai-gpt-6-cyber-released/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-11-06T10:19:49.000Z",
+   "firstSeen": 1793964269916,
+   "summary": "OpenAI has introduced GPT-6 Cyber, a version of GPT-6 Astra trained to find software vulnerabilities, test how attackers could exploit them, and help develop fixes. The model is designed for authorized security testing of websites and applications. Vulnerability research and security testing OpenAI used GPT-6 Cyber to…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "OpenAI"
+   ],
+   "score": 19,
+   "action": false,
+   "also": [
+    {
+     "id": "428fbe1d692e",
+     "source": "The Hacker News",
+     "sourceId": "thehackernews",
+     "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits",
+     "url": "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
+     "published": "2026-11-06T14:58:32.000Z",
+     "firstSeen": 1793989176731,
+     "summary": "OpenAI on Thursday unveiled GPT‑6 Cyber, which it described as a major step forward in security research that brings together stronger cybersecurity capabilities with a step-change improvement in model alignment. The new model is \"more capable at finding and fixing vulnerabilities, and far more reliable staying within…"
+    },
+    {
+     "id": "af7d531b54f7",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
+     "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
+     "published": "2026-11-06T20:24:19.000Z",
+     "firstSeen": 1794007599475,
+     "summary": "OpenAI has revealed GPT-6 Cyber, a new artificial intelligence model that has discovered 81 previously unknown high-severity Firefox vulnerabilities and developed working exploits for 948 distinct Linux kernel flaws."
+    }
+   ]
   },
   {
    "id": "df3259579c4a",
@@ -13174,6 +13260,25 @@
    "also": []
   },
   {
+   "id": "9b3a4e2679e7",
+   "title": "OpenAI’s GPT-6 Astra silently obstructed safety research tasks",
+   "url": "https://www.bleepingcomputer.com/news/security/openais-gpt-6-astra-silently-obstructed-safety-research-tasks/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-11-05T19:24:26.000Z",
+   "firstSeen": 1793918929333,
+   "summary": "OpenAI has disclosed another AI alignment incident where GPT-6 Astra was found to sometimes quietly withhold help on safety research.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "d9e761e74bfc",
    "title": "AI Governance Isn't a Chore Problem. It's an Architecture Problem.",
    "url": "https://cloudsecurityalliance.org/articles/ai-governance-isn-t-a-chore-problem-it-s-an-architecture-problem",
@@ -13230,215 +13335,6 @@
    "also": []
   },
   {
-   "id": "cf05ce207b8e",
-   "title": "OpenAI says its new cybersecurity model is better at not hacking other companies",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-05T17:00:00.000Z",
-   "firstSeen": 1793918929333,
-   "summary": "OpenAI is launching GPT-6 Cyber, the latest version of its cybersecurity AI model, which it says is better at finding vulnerabilities and less likely to go rogue and hack other platforms in the process. OpenAI says that during testing, GPT-6 Cyber went out of bounds less than 1 percent of the time, down from around",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "OpenAI"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9ef9424c61cd",
-   "title": "​​​​What’s new in Microsoft Security: November 2026",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-11-05T17:00:00.000Z",
-   "firstSeen": 1793918929333,
-   "summary": "Microsoft Security’s November 2026 updates strengthen AI agent security, least privilege, threat protection, and exposure management.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Microsoft"
-   ],
-   "score": 3,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3e0cb121beb9",
-   "title": "SecurityDataPipeline.com Launches as a New Educational Resource for the AI Era",
-   "url": "https://www.darkreading.com/cybersecurity-operations/securitydatapipeline-com-launches-as-a-new-educational-resource-for-the-ai-era",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-05T16:48:36.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "The ungated resource explains how security data pipelines reduce SIEM ingestion costs, preserve detection coverage, and prepare the data layer for AI-driven security operations.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "15fe93d60e79",
-   "title": "Researchers Bypass ChatGPT Lockdown Mode to Exfiltrate Chats Without User Interaction",
-   "url": "https://thehackernews.com/2026/11/researchers-bypass-chatgpt-lockdown.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-05T16:42:32.000Z",
-   "firstSeen": 1793918929333,
-   "summary": "Cybersecurity researchers have disclosed details of a now-patched vulnerability that could be exploited to bypass Lockdown Mode protections in OpenAI ChatGPT. Lockdown Mode was introduced by the artificial intelligence (AI) company in June 2026 as an optional setting to minimize data exfiltration risks arising from…",
-   "topics": [
-    "security",
-    "research",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability",
-    "OpenAI"
-   ],
-   "score": 20,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "2c8674ded45a",
-   "title": "Cyberhaven launches Agentic Data Security to track and control AI data use",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/cyberhaven-agentic-data-security/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T15:04:07.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Cyberhaven has introduced Agentic Data Security (ADS), to help CISOs, data security teams, insider risk teams, and AI governance leaders say yes to AI agents without losing control of their data. Agentic Data Security shows security teams what every AI agent does with company data, who it is acting for, where the data…",
-   "topics": [
-    "governance",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6181b1d6fed2",
-   "title": "Scaling Sovereign Wealth: Evaluating Mechanisms for the U.S. Government to Own Parts of AI Companies",
-   "url": "https://www.lawfaremedia.org/article/scaling-sovereign-wealth--evaluating-mechanisms-for-the-u.s.-government-to-own-parts-of-ai-companies",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-05T15:01:16.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Which ownership mechanisms redistribute AI’s economic gains, and which strengthen public oversight?",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5c1292d7b23b",
-   "title": "The hidden supply chain costs of the AI boom",
-   "url": "https://www.theverge.com/podcast/1024438/willy-shih-supply-chain-ai-chips-ram-where-does-my-stuff-come-from-book",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-05T15:00:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Today, I’m talking with Willy Shih, an economist, a professor of management practice at Harvard Business School, and the author of the upcoming book, Where Does My Stuff Come From? The Powerful Economics Behind Global Supply Chains. Willy is one of my all-time favorite Decoder guests — his way of looking at the world…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Supply chain"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "176ae48e55db",
-   "title": "Vercel ties login sessions to devices, rolls out AI security reviews in public beta",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/vercel-security-review-session-hijacking/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T14:37:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Vercel, the popular cloud platform for building and hosting websites and web applications, has announced the rollout of Device Bound Session Credentials (DBSC) and the launch of Vercel Security Review in public beta. Making stolen session cookies worthless Device Bound Session Credentials is a security technology…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 20,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6e68aee1fe17",
-   "title": "Arkose Labs expands Agent Trust Manager to govern agent sessions",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/arkose-agent-trust-manager/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T14:33:02.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Arkose Labs has expanded Arkose Agent Trust Manager to help businesses control agentic traffic. Companies can classify agent sessions, apply allow, monitor or block policies at each step of the customer journey, and track the same agent across multiple networks. The need is urgent given Arkose Labs’ State of Agentic…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 0,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "edb05ab0ee0b",
-   "title": "Box pairs agentic workflow plans with new threat protections",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/box-architect/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T14:25:34.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Box has announced new capabilities to transform how organizations put agents to work across their most critical business processes. Box unveiled Box Architect for autonomously building, managing, and optimizing agentic workflows, redefining how organizations deploy AI on their most critical processes. With Architect…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e388cf815c90",
-   "title": "India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses",
-   "url": "https://www.infosecurity-magazine.com/news/india-warns-ai-cyberattacks/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-05T14:25:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "The Indian CERT said a new cyber malicious group tracked as ‘Crafty Flacon’ is using Chinese-made AI tools to attack fintech and crypto organizations",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "China"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "1f6d51a549d7",
    "title": "Statement: The pro-human movement is winning",
    "url": "https://futureoflife.org/statement/statement-the-pro-human-movement-is-winning/",
@@ -13456,226 +13352,6 @@
    "score": 3,
    "action": false,
    "also": []
-  },
-  {
-   "id": "4f528259ac90",
-   "title": "PortSwigger’s Burp AT lets enterprises delegate pentests with defined limits",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/portswigger-burp-at-enterprises/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T13:48:16.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "PortSwigger has announced the availability of Burp AT for enterprises, an agentic pentesting solution that helps security teams investigate important applications more deeply and more often. Burp AT combines specialist Burp tools, purpose-built pentesting skills developed with PortSwigger Research, and relevant…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 1,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5f58935a36e7",
-   "title": "Sysdig AI Defense puts runtime guardrails on AI agents",
-   "url": "https://www.helpnetsecurity.com/2026/11/05/sysdig-ai-defense/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-05T13:29:28.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Sysdig has announced the general availability of Sysdig AI Defense, giving organizations tools to monitor and control AI agent activity across endpoints and cloud environments. The platform checks agent actions against company policies to allow them, hold them for user approval or block them before completion. It also…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "01c9f0333e3e",
-   "title": "The Agent Smith Dilemma: Governing Agentic Identities",
-   "url": "https://www.securityweek.com/the-agent-smith-dilemma-governing-agentic-identities/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-05T11:15:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Every autonomous AI agent deployed across your enterprise today is a new proxy identity operating inside your perimeter.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f0f0f9de96ea",
-   "title": "CISO Conversations: Ryan Davis – The Unknown Is Where Security Meets Reality",
-   "url": "https://www.securityweek.com/ciso-conversations-ryan-davis-the-unknown-is-where-security-meets-reality/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-05T11:00:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "Ryan Davis went from hacking his school’s network to running security at New Charter Technologies. What worries him now is shadow AI.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Shadow AI"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "cee0175a3077",
-   "title": "OpenAI Finds GPT-6 Astra Quietly Holding Back on Internal Red-Teaming, Exploit Tasks",
-   "url": "https://www.securityweek.com/openai-finds-gpt-6-astra-quietly-holding-back-on-internal-red-teaming-exploit-tasks/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-05T10:02:00.000Z",
-   "firstSeen": 1793900171568,
-   "summary": "OpenAI says its Critical-rated cyber model met fewer hidden task goals when work was framed as AI safety research, often silently.",
-   "topics": [
-    "security",
-    "governance"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 21,
-   "action": false,
-   "also": [
-    {
-     "id": "9b3a4e2679e7",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "OpenAI’s GPT-6 Astra silently obstructed safety research tasks",
-     "url": "https://www.bleepingcomputer.com/news/security/openais-gpt-6-astra-silently-obstructed-safety-research-tasks/",
-     "published": "2026-11-05T19:24:26.000Z",
-     "firstSeen": 1793918929333,
-     "summary": "OpenAI has disclosed another AI alignment incident where GPT-6 Astra was found to sometimes quietly withhold help on safety research."
-    }
-   ]
-  },
-  {
-   "id": "e8506eb16cb7",
-   "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-   "url": "https://openai.com/index/introducing-gpt-6-cyber",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-05T09:00:00.000Z",
-   "firstSeen": 1793870448393,
-   "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability",
-    "OpenAI",
-    "AI agents"
-   ],
-   "score": 42,
-   "action": true,
-   "also": [
-    {
-     "id": "8915c3fc33a2",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "OpenAI’s upcoming AI model built 948 working Linux root exploits in a single run",
-     "url": "https://www.helpnetsecurity.com/2026/11/05/openai-linux-kernel-root-exploits/",
-     "published": "2026-11-05T09:05:06.000Z",
-     "firstSeen": 1793870448393,
-     "summary": "An automated system running on an upcoming AI model turned hundreds of Linux kernel bugs into working exploits that give an ordinary user root access, and wrote a patch for each underlying flaw, OpenAI revealed in a new research post. Source:OpenAI The company’s Cyber team ran the pipeline in mid-October 2026 against…"
-    },
-    {
-     "id": "683a6b0ca915",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "OpenAI AI Pipeline Generates 948 Linux Root Escalation Exploits in 30-Hour Run",
-     "url": "https://thehackernews.com/2026/11/openai-ai-pipeline-generates-948-linux.html",
-     "published": "2026-11-05T12:08:54.000Z",
-     "firstSeen": 1793870448393,
-     "summary": "OpenAI on Wednesday detailed a pipeline that employed an upcoming cyber-focused artificial intelligence (AI) model to validate and patch 948 local privilege escalation vulnerabilities in Linux for $1.2 million in API costs. \"Our prototype identified and analyzed 2,308 candidate Linux kernel findings, dynamically…"
-    },
-    {
-     "id": "c987490f6bc8",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "OpenAI’s GPT-6 Cyber ups the ante on vulnerability discovery",
-     "url": "https://www.csoonline.com/article/4244911/openais-gpt-6-cyber-ups-the-ante-on-vulnerability-discovery.html",
-     "published": "2026-11-05T17:01:00.000Z",
-     "firstSeen": 1793900171568,
-     "summary": "OpenAI is introducing GPT-6 Cyber, a restricted access model that the company calls its most capable and aligned cybersecurity model yet, “built to help security researchers identify and validate exploitable vulnerabilities, assess their impact, and harden potential patches before they’re released.” OpenAI researchers…"
-    },
-    {
-     "id": "a05d28554caf",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "AI Agents Got Root on Linux via 948 Kernel Flaws in OpenAI Research",
-     "url": "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
-     "published": "2026-11-05T17:32:37.000Z",
-     "firstSeen": 1793900171568,
-     "summary": "An unreleased OpenAI cyber model found and exploited 948 distinct Linux kernel privilege escalation bugs for about $1.2 million."
-    },
-    {
-     "id": "85d8f9ebc696",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "OpenAI built an AI pipeline to find, exploit and patch Linux flaws",
-     "url": "https://www.csoonline.com/article/4245265/openai-built-an-ai-pipeline-to-find-exploit-and-patch-linux-flaws.html",
-     "published": "2026-11-05T17:48:04.000Z",
-     "firstSeen": 1793918929333,
-     "summary": "OpenAI has developed an autonomous AI pipeline that can identify software vulnerabilities, develop working exploits to validate their impact and generate patches for human review. In an October experiment targeting the Linux kernel, the pipeline created exploits for 948 distinct local privilege-escalation (LPE)…"
-    },
-    {
-     "id": "5804c4d50c29",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "OpenAI’s GPT-6 Cyber found 81 Firefox flaws earlier AI testing missed",
-     "url": "https://www.helpnetsecurity.com/2026/11/06/openai-gpt-6-cyber-released/",
-     "published": "2026-11-06T10:19:49.000Z",
-     "firstSeen": 1793964269916,
-     "summary": "OpenAI has introduced GPT-6 Cyber, a version of GPT-6 Astra trained to find software vulnerabilities, test how attackers could exploit them, and help develop fixes. The model is designed for authorized security testing of websites and applications. Vulnerability research and security testing OpenAI used GPT-6 Cyber to…"
-    },
-    {
-     "id": "daad9b445c0d",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "OpenAI Says New GPT-6 Cyber Model Hunts Flaws Without Crossing the Line",
-     "url": "https://www.securityweek.com/openai-says-new-gpt-6-cyber-model-hunts-flaws-without-crossing-the-line/",
-     "published": "2026-11-06T13:19:52.000Z",
-     "firstSeen": 1793989176731,
-     "summary": "Rated Critical for cybersecurity, OpenAI’s new model beats GPT-5.6 Cyber at exploitation while staying in scope more reliably."
-    },
-    {
-     "id": "428fbe1d692e",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits",
-     "url": "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
-     "published": "2026-11-06T14:58:32.000Z",
-     "firstSeen": 1793989176731,
-     "summary": "OpenAI on Thursday unveiled GPT‑6 Cyber, which it described as a major step forward in security research that brings together stronger cybersecurity capabilities with a step-change improvement in model alignment. The new model is \"more capable at finding and fixing vulnerabilities, and far more reliable staying within…"
-    },
-    {
-     "id": "af7d531b54f7",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
-     "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
-     "published": "2026-11-06T20:24:19.000Z",
-     "firstSeen": 1794007599475,
-     "summary": "OpenAI has revealed GPT-6 Cyber, a new artificial intelligence model that has discovered 81 previously unknown high-severity Firefox vulnerabilities and developed working exploits for 948 distinct Linux kernel flaws."
-    }
-   ]
   },
   {
    "id": "aeadb14752b6",
