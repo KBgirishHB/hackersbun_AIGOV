@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T16:32:32.951Z",
+ "generatedAt": "2026-12-06T22:53:15.515Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 913,
-  "relevant": 737,
-  "stories": 633,
-  "duplicatesMerged": 104
+  "fetched": 914,
+  "relevant": 732,
+  "stories": 627,
+  "duplicatesMerged": 105
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1105
+   "ms": 782
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 64
+   "ms": 88
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 516
+   "ms": 489
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 853
+   "ms": 789
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 0,
-   "kept": 0,
-   "ms": 398
+   "items": 1,
+   "kept": 1,
+   "ms": 266
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 936
+   "ms": 743
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1499
+   "ms": 1512
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 690
+   "ms": 632
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 951
+   "ms": 720
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 315
+   "ms": 324
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 299
+   "ms": 142
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 113
+   "ms": 91
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 114
+   "ms": 80
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 187
+   "ms": 102
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 62
+   "ms": 71
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 82
+   "ms": 112
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 55
+   "ms": 132
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 131
+   "ms": 150
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 107
+   "ms": 144
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 64
+   "ms": 104
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 79
+   "ms": 120
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 574
+   "ms": 645
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 366
+   "ms": 458
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 220
+   "ms": 201
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 218
+   "ms": 263
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 19
+   "ms": 15
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 204
+   "ms": 249
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 317
+   "ms": 365
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 254
+   "ms": 309
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 185
+   "ms": 195
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 339
+   "ms": 392
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 199
+   "ms": 178
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 516
+   "ms": 187
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 124
+   "ms": 121
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 402
+   "ms": 387
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2085
+   "ms": 1126
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 221
+   "ms": 177
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 35
+   "ms": 145
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 385
+   "ms": 407
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 113
+   "ms": 124
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 41
+   "ms": 205
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 105
+   "ms": 123
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 579
+   "ms": 959
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 101
+   "ms": 253
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 195
+   "ms": 268
   },
   {
    "id": "huggingface",
@@ -420,10 +420,46 @@
    "ok": true,
    "items": 40,
    "kept": 31,
-   "ms": 127
+   "ms": 202
   }
  ],
  "items": [
+  {
+   "id": "4796e8d1c703",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-06T21:27:55.000Z",
+   "firstSeen": 1796597595515,
+   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "4a0397e7139b",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-06T21:03:40.000Z",
+   "firstSeen": 1796597595515,
+   "summary": "This was probably inevitable.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
   {
    "id": "2a679df99b79",
    "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
@@ -527,15 +563,27 @@
    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps…",
    "topics": [
     "security",
-    "regulation"
+    "regulation",
+    "incidents"
    ],
    "tags": [
     "Critical infrastructure",
     "USA"
    ],
-   "score": 15,
+   "score": 20,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "e352fbb96542",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "FBI urges automated defenses against AI-powered cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+     "published": "2026-12-06T17:23:14.000Z",
+     "firstSeen": 1796597595515,
+     "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks."
+    }
+   ]
   },
   {
    "id": "20ebde3f4044",
@@ -12856,42 +12904,6 @@
    "also": []
   },
   {
-   "id": "4f961ac20b0e",
-   "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
-   "url": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-06T22:27:25.000Z",
-   "firstSeen": 1794007599475,
-   "summary": "WorkOS says an AI-powered hacking agent that breached its internal sales application and accessed customer information was operated by a security researcher who claims the tool escaped its testing environment and unintentionally attacked the company.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a76c03f9bc9b",
-   "title": "UK Wades Into Tech Sovereignty Amid AI Policy Changes",
-   "url": "https://www.darkreading.com/cybersecurity-operations/uk-tech-sovereignty-ai-policy",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-06T21:27:36.000Z",
-   "firstSeen": 1794007599475,
-   "summary": "The UK is betting on domestic AI and cyber investment to reduce reliance on US tech — but security leaders question whether the funding is too fragmented and too late.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "UK"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "5721bf154c55",
    "title": "Three men charged in US with using AI to impersonate CEOs and steal millions",
    "url": "https://www.theguardian.com/us-news/2026/nov/06/ai-ceo-impersonation-theft",
@@ -12904,118 +12916,6 @@
     "incidents"
    ],
    "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "af7d531b54f7",
-   "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
-   "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-06T20:24:19.000Z",
-   "firstSeen": 1794007599475,
-   "summary": "OpenAI has revealed GPT-6 Cyber, a new artificial intelligence model that has discovered 81 previously unknown high-severity Firefox vulnerabilities and developed working exploits for 948 distinct Linux kernel flaws.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "OpenAI"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6c3bcf0858b9",
-   "title": "Technological Sophistication of Drones and Required Interoperability",
-   "url": "https://www.lawfaremedia.org/article/technological-sophistication-of-drones-and-required-interoperability",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-06T19:00:02.000Z",
-   "firstSeen": 1794007599475,
-   "summary": "AI-enabled advancements in drones increase drone use and impact, the speed of change, and the need for allied nations’ interoperability.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 0,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "449a4ebebd10",
-   "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-   "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-06T18:44:38.000Z",
-   "firstSeen": 1794007599475,
-   "summary": "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the hacking tool.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ac7295b51609",
-   "title": "Free Chinese AI Models Are Getting Scary Good at Hacking",
-   "url": "https://www.wired.com/story/free-chinese-ai-models-are-getting-scary-good-at-hacking/",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "published": "2026-11-06T18:43:43.000Z",
-   "firstSeen": 1794007599475,
-   "summary": "An experiment in which AI models were asked to break into simulated networks showed the hacking skills of DeepSeek and GLM to be not far behind OpenAI’s most advanced cyber model, which isn’t public.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "China"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "d47f83bcb3ed",
-   "title": "AI Gave Your Incident Archive a Second Job",
-   "url": "https://www.darkreading.com/cyber-risk/ai-gave-your-incident-archive-second-job",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-06T18:27:30.000Z",
-   "firstSeen": 1794007599475,
-   "summary": "Security records are increasingly being used by vendors to train their models, creating new risks for enterprises.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c88264b5bdf5",
-   "title": "Ongoing AI dialogue with China is necessary in coming Congress, top tech lawmaker says",
-   "url": "https://www.nextgov.com/artificial-intelligence/2026/11/ongoing-ai-dialogue-china-necessary-coming-congress-top-tech-lawmaker-says/417099/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-11-06T17:33:00.000Z",
-   "firstSeen": 1793989176731,
-   "summary": "“The Chinese Communist Party doesn’t want rogue AI agents hacking their systems and their water authorities any more than we do,” Rep. James Walkinshaw, D-Va., said Thursday.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "AI agents",
-    "USA",
-    "China"
-   ],
    "score": 8,
    "action": false,
    "also": []
