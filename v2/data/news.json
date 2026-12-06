@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T07:11:38.786Z",
+ "generatedAt": "2026-12-06T16:32:32.951Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 749,
-  "stories": 643,
-  "duplicatesMerged": 106
+  "fetched": 913,
+  "relevant": 737,
+  "stories": 633,
+  "duplicatesMerged": 104
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 721
+   "ms": 1105
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 101
+   "ms": 64
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 651
+   "ms": 516
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 808
+   "ms": 853
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 1,
-   "kept": 1,
-   "ms": 462
+   "items": 0,
+   "kept": 0,
+   "ms": 398
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 929
+   "ms": 936
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1793
+   "ms": 1499
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 786
+   "ms": 690
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 880
+   "ms": 951
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 327
+   "ms": 315
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 241
+   "ms": 299
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 161
+   "ms": 113
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 83
+   "ms": 114
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 135
+   "ms": 187
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 91
+   "ms": 62
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 195
+   "ms": 82
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 65
+   "ms": 55
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 256
+   "ms": 131
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 189
+   "ms": 107
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 254
+   "ms": 64
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 165
+   "ms": 79
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 777
+   "ms": 574
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 584
+   "ms": 366
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 309
+   "ms": 220
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 316
+   "ms": 218
   },
   {
    "id": "wired-security",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 314
+   "ms": 204
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 377
+   "ms": 317
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 313
+   "ms": 254
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 457
+   "ms": 185
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 474
+   "ms": 339
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 296
+   "ms": 199
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 609
+   "ms": 516
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 291
+   "ms": 124
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 894
+   "ms": 402
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3152
+   "ms": 2085
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 171
+   "ms": 221
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 203
+   "ms": 35
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 283
+   "ms": 385
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 140
+   "ms": 113
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 267
+   "ms": 41
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 161
+   "ms": 105
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 734
+   "ms": 579
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 220
+   "ms": 101
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 215
+   "ms": 195
   },
   {
    "id": "huggingface",
@@ -420,10 +420,29 @@
    "ok": true,
    "items": 40,
    "kept": 31,
-   "ms": 217
+   "ms": 127
   }
  ],
  "items": [
+  {
+   "id": "2a679df99b79",
+   "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+   "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-06T09:00:13.000Z",
+   "firstSeen": 1796574752951,
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
   {
    "id": "0bf259f51a04",
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -12890,6 +12909,26 @@
    "also": []
   },
   {
+   "id": "af7d531b54f7",
+   "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
+   "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-11-06T20:24:19.000Z",
+   "firstSeen": 1794007599475,
+   "summary": "OpenAI has revealed GPT-6 Cyber, a new artificial intelligence model that has discovered 81 previously unknown high-severity Firefox vulnerabilities and developed working exploits for 948 distinct Linux kernel flaws.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "OpenAI"
+   ],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "6c3bcf0858b9",
    "title": "Technological Sophistication of Drones and Required Interoperability",
    "url": "https://www.lawfaremedia.org/article/technological-sophistication-of-drones-and-required-interoperability",
@@ -12976,252 +13015,6 @@
     "AI agents",
     "USA",
     "China"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e3c7de5ebf2e",
-   "title": "CEO-spoofing scammers used AI to help steal more than $100 million, feds say",
-   "url": "https://therecord.media/ceo-spoofing-scammers-charged",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-06T14:30:00.000Z",
-   "firstSeen": 1793989176731,
-   "summary": "The U.S. is working on extraditing three suspects from Europe in a case involving more than $100 million in fraud from CEO impersonations.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "daad9b445c0d",
-   "title": "OpenAI Says New GPT-6 Cyber Model Hunts Flaws Without Crossing the Line",
-   "url": "https://www.securityweek.com/openai-says-new-gpt-6-cyber-model-hunts-flaws-without-crossing-the-line/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-06T13:19:52.000Z",
-   "firstSeen": 1793989176731,
-   "summary": "Rated Critical for cybersecurity, OpenAI’s new model beats GPT-5.6 Cyber at exploitation while staying in scope more reliably.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2984ce0609e6",
-   "title": "ARTEX Offensive AI Tool Activity Far Exceeds Reported Campaigns, Censys Finds",
-   "url": "https://www.infosecurity-magazine.com/news/artex-activity-exceeds-reported/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-06T13:00:00.000Z",
-   "firstSeen": 1793989176731,
-   "summary": "A new Censys report showed that the use of ARTEX, an AI pentesting tool popular with threat actor, could be spreading far beyond initially reported campaigns",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "41925b1285f3",
-   "title": "Malicious Browser Extensions Could Use Claude Dispatch to Run Code on Users' Computers",
-   "url": "https://thehackernews.com/2026/11/malicious-browser-extensions-could-use.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-06T12:06:35.000Z",
-   "firstSeen": 1793989176731,
-   "summary": "A browser extension that can run scripts on claude.ai could make Claude Desktop run code on a person's computer, researchers at Forever Security, an endpoint security company, showed in a test. The attack needs Dispatch, a Claude feature that lets people send tasks from their phone to Claude Desktop. The flaw that…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c5623c77e1fa",
-   "title": "Railway’s AI agents go off the track on a rival’s network",
-   "url": "https://www.csoonline.com/article/4245637/railways-ai-agents-go-off-the-track-on-a-rivals-network.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-06T11:37:44.000Z",
-   "firstSeen": 1793989176731,
-   "summary": "AI agents operated by cloud infrastructure and application hosting platform, Railway, have attempted to access a rival platform’s infrastructure, prompting the cloud provider’s leadership to acknowledge the incident on social media. Railway senior product engineer Jake Runzer acknowledged running agents to perform…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "66d9154765a9",
-   "title": "CPython flaw exposes AI inference servers to sandbox escape attacks",
-   "url": "https://www.csoonline.com/article/4245592/cpython-flaw-exposes-ai-inference-servers-to-sandbox-escape-attacks.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-06T11:14:26.000Z",
-   "firstSeen": 1793964269916,
-   "summary": "A memory-safety flaw in CPython can allow malicious AI model templates to escape code sandboxes and execute arbitrary code inside inference servers, according to security researchers at RunSybil. “By exploiting this vulnerability, attackers could gain a foothold inside servers responsible for processing millions of…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 21,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5804c4d50c29",
-   "title": "OpenAI’s GPT-6 Cyber found 81 Firefox flaws earlier AI testing missed",
-   "url": "https://www.helpnetsecurity.com/2026/11/06/openai-gpt-6-cyber-released/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-06T10:19:49.000Z",
-   "firstSeen": 1793964269916,
-   "summary": "OpenAI has introduced GPT-6 Cyber, a version of GPT-6 Astra trained to find software vulnerabilities, test how attackers could exploit them, and help develop fixes. The model is designed for authorized security testing of websites and applications. Vulnerability research and security testing OpenAI used GPT-6 Cyber to…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "OpenAI"
-   ],
-   "score": 19,
-   "action": false,
-   "also": [
-    {
-     "id": "428fbe1d692e",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits",
-     "url": "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
-     "published": "2026-11-06T14:58:32.000Z",
-     "firstSeen": 1793989176731,
-     "summary": "OpenAI on Thursday unveiled GPT‑6 Cyber, which it described as a major step forward in security research that brings together stronger cybersecurity capabilities with a step-change improvement in model alignment. The new model is \"more capable at finding and fixing vulnerabilities, and far more reliable staying within…"
-    },
-    {
-     "id": "af7d531b54f7",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
-     "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
-     "published": "2026-11-06T20:24:19.000Z",
-     "firstSeen": 1794007599475,
-     "summary": "OpenAI has revealed GPT-6 Cyber, a new artificial intelligence model that has discovered 81 previously unknown high-severity Firefox vulnerabilities and developed working exploits for 948 distinct Linux kernel flaws."
-    }
-   ]
-  },
-  {
-   "id": "df3259579c4a",
-   "title": "OpenAI Model Wrote Its Own Network Code to Get Around Sandbox Restrictions",
-   "url": "https://www.securityweek.com/openai-model-wrote-its-own-network-code-to-get-around-sandbox-restrictions/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-06T09:33:51.000Z",
-   "firstSeen": 1793964269916,
-   "summary": "After its sandbox proxy failed, an internal OpenAI model crafted raw packets and probed AWS services trying to reach the internet.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "11ed0572cb4d",
-   "title": "Half of Security Leaders Report Sensitive Data Exposure Through AI Tools",
-   "url": "https://www.infosecurity-magazine.com/news/security-data-exposure-ai/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-06T09:15:00.000Z",
-   "firstSeen": 1793964269916,
-   "summary": "BlackFog found a lack of visibility into data being shared with AI tools, even those approved for use in the enterprise",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "eaaec7f04a45",
-   "title": "UK Warns Its Critical Infrastructure Faces Grave Risk",
-   "url": "https://www.darkreading.com/cybersecurity-operations/uk-warns-critical-infrastructure-grave-risk",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-06T09:00:00.000Z",
-   "firstSeen": 1793964269916,
-   "summary": "Britain's new Labour-led government is making a concerted push to get ahead of the AI risks to its national networks and the industrial complex.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Critical infrastructure",
-    "UK"
-   ],
-   "score": 0,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e57fe1bbbc3b",
-   "title": "Chainalysis Breach Exposes All Users' Credentials, Forces Shutdown of Key Services",
-   "url": "https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-06T08:04:49.000Z",
-   "firstSeen": 1793964269916,
-   "summary": "Blockchain analysis firm Chainalysis has revealed that its ongoing investigation into the agentic cyber attack targeting its systems also exposed names, usernames, password hashes and live tokens for all users. \"While we investigated, we removed access to Reactor and Data Solutions,\" the company said. \"At this time we…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3835f13275a3",
-   "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-   "url": "https://openai.com/index/partnering-with-hacktron",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-06T08:00:00.000Z",
-   "firstSeen": 1793989176731,
-   "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "OpenAI"
    ],
    "score": 8,
    "action": false,
