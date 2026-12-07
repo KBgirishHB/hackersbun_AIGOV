@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T22:53:15.515Z",
+ "generatedAt": "2026-12-07T04:09:00.595Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 782
+   "ms": 879
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 88
+   "ms": 45
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 489
+   "ms": 563
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 789
+   "ms": 1006
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 266
+   "ms": 106
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 743
+   "ms": 980
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1512
+   "ms": 1200
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 632
+   "ms": 494
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 720
+   "ms": 763
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 324
+   "ms": 275
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 142
+   "ms": 210
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 91
+   "ms": 90
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 80
+   "ms": 48
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 102
+   "ms": 430
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 71
+   "ms": 94
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 112
+   "ms": 51
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 132
+   "ms": 78
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 150
+   "ms": 393
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 144
+   "ms": 94
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 104
+   "ms": 113
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 120
+   "ms": 72
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 645
+   "ms": 972
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 458
+   "ms": 507
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 201
+   "ms": 102
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 263
+   "ms": 121
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 15
+   "ms": 24
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 249
+   "ms": 109
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 365
+   "ms": 227
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 309
+   "ms": 99
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 195
+   "ms": 117
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 392
+   "ms": 223
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 178
+   "ms": 124
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 187
+   "ms": 1010
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 121
+   "ms": 89
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 387
+   "ms": 527
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1126
+   "ms": 3050
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 177
+   "ms": 88
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 145
+   "ms": 97
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 407
+   "ms": 259
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 124
+   "ms": 81
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 205
+   "ms": 70
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 123
+   "ms": 78
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 959
+   "ms": 312
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 253
+   "ms": 95
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 268
+   "ms": 198
   },
   {
    "id": "huggingface",
@@ -420,10 +420,27 @@
    "ok": true,
    "items": 40,
    "kept": 31,
-   "ms": 202
+   "ms": 229
   }
  ],
  "items": [
+  {
+   "id": "6303cc934eb9",
+   "title": "Unions demand delay to ‘unacceptable’ EU job law",
+   "url": "https://www.rapporteur.com/news/unions-demand-delay-to-unacceptable-eu-job-law/",
+   "source": "Euractiv",
+   "sourceId": "euractiv",
+   "published": "2026-12-07T03:00:02.000Z",
+   "firstSeen": 1796616540595,
+   "summary": "Quality Jobs Act could subject workers to ‘very invasive’ forms of AI monitoring",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
   {
    "id": "4796e8d1c703",
    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -12880,26 +12897,6 @@
     "Anthropic"
    ],
    "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "cb54efe078d2",
-   "title": "ARTEX abuse expands as cybercriminals target financial sector",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-11-07T02:44:34.000Z",
-   "firstSeen": 1794045383950,
-   "summary": "In October 2026, the financially motivated threat actor Storm-3358 began targeting organizations in the financial sector using the agentic AI offensive framework ARTEX.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 9,
    "action": false,
    "also": []
   },
