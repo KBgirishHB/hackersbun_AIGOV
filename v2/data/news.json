@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T04:09:00.595Z",
+ "generatedAt": "2026-12-07T16:03:14.086Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 732,
-  "stories": 627,
-  "duplicatesMerged": 105
+  "fetched": 916,
+  "relevant": 749,
+  "stories": 639,
+  "duplicatesMerged": 110
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 879
+   "ms": 1002
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 45
+   "ms": 141
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 563
+   "ms": 610
   },
   {
    "id": "algorithmwatch",
@@ -43,17 +43,17 @@
    "url": "https://algorithmwatch.org/en/feed/",
    "ok": true,
    "items": 10,
-   "kept": 8,
-   "ms": 1006
+   "kept": 10,
+   "ms": 1060
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 1,
-   "kept": 1,
-   "ms": 106
+   "items": 3,
+   "kept": 3,
+   "ms": 262
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 980
+   "ms": 1199
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1200
+   "ms": 1435
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 494
+   "ms": 716
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 763
+   "ms": 833
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 275
+   "ms": 398
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 210
+   "ms": 159
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 90
+   "ms": 157
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 48
+   "ms": 154
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 430
+   "ms": 335
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 94
+   "ms": 136
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 51
+   "ms": 176
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 78
+   "ms": 133
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 393
+   "ms": 311
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 94
+   "ms": 232
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 113
+   "ms": 156
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 72
+   "ms": 179
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 972
+   "ms": 699
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 507
+   "ms": 495
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 102
+   "ms": 124
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 121
+   "ms": 178
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 24
+   "ms": 36
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 109
+   "ms": 170
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 227
+   "ms": 296
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 99
+   "ms": 155
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 117
+   "ms": 239
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 223
+   "ms": 229
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 124
+   "ms": 424
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1010
+   "ms": 867
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 89
+   "ms": 272
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 527
+   "ms": 658
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3050
+   "ms": 2396
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 88
+   "ms": 352
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 97
+   "ms": 258
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 259
+   "ms": 777
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 81
+   "ms": 207
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 70
+   "ms": 176
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 78
+   "ms": 176
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 312
+   "ms": 456
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 95
+   "ms": 187
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 198
+   "ms": 211
   },
   {
    "id": "huggingface",
@@ -419,11 +419,292 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 31,
-   "ms": 229
+   "kept": 32,
+   "ms": 172
   }
  ],
  "items": [
+  {
+   "id": "d00204fc3418",
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-07T15:47:33.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "OpenAI",
+    "USA"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "27c353508528",
+   "title": "Opal Zero adds a kill switch to pause AI agents across the organization",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-07T14:37:44.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts. Opal Zero already discovers agents, links them to owners and governs their access on a just-in-time basis. The new feature evaluates each tool call before it runs, using context about the…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9e18a5699439",
+   "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-07T14:27:32.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Saviynt has announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma. Unlike traditional IDPs that are designed to authenticate human identities, Agent Identity Authority establishes verifiable identities for AI…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "fcd30553acfd",
+   "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-07T14:15:17.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access. AI agents are already operating outside the…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "809eb624c7ed",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-07T13:44:30.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "7a6c96ac4e0e",
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-07T13:25:47.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3c8fcfccc094",
+   "title": "Google previews a tool to catch AI assistants running up your bills",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-07T13:06:01.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Google"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "2b9c98a507f7",
+   "title": "What the Blue Wave Means for AI Policy",
+   "url": "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-07T13:00:00.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "The midterms won’t end America’s AI patchwork. But they could bring a federal standard, tougher oversight, and closer ties to Europe.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 15,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d160a8ef9731",
+   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-07T13:00:00.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "f30795776d14",
+   "title": "A new cryptography clock starts ticking as AI labs accelerate post-quantum shift",
+   "url": "https://www.csoonline.com/article/4257312/a-new-cryptography-clock-starts-ticking-as-ai-labs-accelerate-post-quantum-shift.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-07T12:08:05.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Enterprises are now facing two competing clocks for post-quantum cryptography. One is the government timeline, which gives many organizations until around 2030 to complete migration from vulnerable cryptographic systems. The other emerged this week, as OpenAI, Anthropic, Google, Microsoft, and Cloudflare advanced…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Microsoft"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6cd311094e50",
+   "title": "Privacy Violations in LLMs",
+   "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2026-12-07T12:03:20.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "Privacy"
+   ],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "5b31b6e50c56",
+   "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-07T11:55:53.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Anthropic says digital tripwires known as honeytokens would have interrupted 93% of recorded AI agent sandbox escapes in a replay of tests conducted in deliberately weakened environments. The technique plants decoy data in areas an agent should stay out of. If the agent encounters a honeytoken and passes it back in a…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Anthropic"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "8685e87bb092",
+   "title": "MI6 Boss Warns of “Complex Cyber Disruption Ahead”",
+   "url": "https://www.infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-12-07T10:00:00.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Secret Intelligence Service chief Blaise Metreweli wants AI vendors to invest more in defensive planning",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 2,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "45f78b8ae0b6",
+   "title": "How CISOs can close the AI skills gap",
+   "url": "https://www.csoonline.com/article/4257009/how-cisos-can-close-the-ai-skills-gap.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-07T08:27:58.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "AI is set to dominate the cybersecurity agenda in the year to come, with security leaders identifying AI as their No. 1 area for planned investment and two-thirds of CISOs looking to build AI-powered in-house solutions to replace a vendor tool, according to Foundry’s latest Security Priorities Study. Yet as security…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "5d484ec47898",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-07T05:42:14.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 12,
+   "action": true,
+   "also": []
+  },
   {
    "id": "6303cc934eb9",
    "title": "Unions demand delay to ‘unacceptable’ EU job law",
@@ -474,6 +755,23 @@
     "USA"
    ],
    "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a9eb8a196648",
+   "title": "CSO Awards Names Cloud Security Alliance’s AI Security Maturity Model (AISMM) as 2027 Winner",
+   "url": "https://cloudsecurityalliance.org/articles/cso-awards-names-cloud-security-alliance-ai-security-maturity-model-as-2027-winner",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-12-06T18:41:12.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "AISMM honored as first framework to provide specific guidance on how enterprise security programs should be re-oriented to secure AI SEATTLE, Dec. 7, 2026 — The Cloud Security Alliance (CSA), the world’s leading not-for-profit organization committed to AI, cloud, and Zero Trust cybersecurity education, is pleased to…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 24,
    "action": false,
    "also": []
   },
@@ -554,7 +852,7 @@
     "OpenAI",
     "Anthropic"
    ],
-   "score": 10,
+   "score": 19,
    "action": false,
    "also": [
     {
@@ -566,6 +864,36 @@
      "published": "2026-12-05T19:29:11.000Z",
      "firstSeen": 1796515058335,
      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet."
+    },
+    {
+     "id": "0c6213f7e0d6",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+     "published": "2026-12-07T09:35:00.000Z",
+     "firstSeen": 1796659394086,
+     "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256."
+    },
+    {
+     "id": "70e9720a9b35",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+     "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+     "published": "2026-12-07T12:53:58.000Z",
+     "firstSeen": 1796659394086,
+     "summary": "OpenAI and Anthropic have confirmed that researchers testing their unreleased AI models found weaknesses in some of the cryptography protecting the internet. Neither company has said which algorithms are affected. In a joint statement published on Saturday, the two companies said that the flaws are “in the underlying…"
+    },
+    {
+     "id": "52553a45433b",
+     "source": "Infosecurity Magazine",
+     "sourceId": "infosecmag",
+     "title": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
+     "url": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/",
+     "published": "2026-12-07T15:00:00.000Z",
+     "firstSeen": 1796659394086,
+     "summary": "OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256"
     }
    ]
   },
@@ -816,23 +1144,6 @@
     "AI agents"
    ],
    "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1fa0becf170a",
-   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-12-04T14:14:58.000Z",
-   "firstSeen": 1796406699979,
-   "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 6,
    "action": false,
    "also": []
   },
@@ -1586,7 +1897,7 @@
     "security"
    ],
    "tags": [],
-   "score": 11,
+   "score": 14,
    "action": false,
    "also": [
     {
@@ -1608,6 +1919,16 @@
      "published": "2026-12-03T13:51:00.000Z",
      "firstSeen": 1796315220653,
      "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption."
+    },
+    {
+     "id": "1fa0becf170a",
+     "source": "Dark Reading",
+     "sourceId": "darkreading",
+     "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+     "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+     "published": "2026-12-04T14:14:58.000Z",
+     "firstSeen": 1796406699979,
+     "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
     }
    ]
   },
@@ -4685,28 +5006,6 @@
    "also": []
   },
   {
-   "id": "38e50adc5d31",
-   "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-   "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-25T08:01:06.000Z",
-   "firstSeen": 1795602101391,
-   "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Anthropic",
-    "USA"
-   ],
-   "score": 18,
-   "action": true,
-   "also": []
-  },
-  {
    "id": "e02d487214d1",
    "title": "gputaskman: Open-source task manager for GPUs",
    "url": "https://www.helpnetsecurity.com/2026/11/25/gputaskman-open-source-gpu-task-manager/",
@@ -5368,11 +5667,23 @@
    "tags": [
     "AI agents",
     "Vulnerability",
-    "USA"
+    "USA",
+    "Anthropic"
    ],
-   "score": 26,
+   "score": 29,
    "action": true,
-   "also": []
+   "also": [
+    {
+     "id": "38e50adc5d31",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
+     "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
+     "published": "2026-11-25T08:01:06.000Z",
+     "firstSeen": 1795602101391,
+     "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days."
+    }
+   ]
   },
   {
    "id": "a4d8b2dc98ce",
@@ -7703,6 +8014,23 @@
    "published": "2026-11-17T20:09:27.000Z",
    "firstSeen": 1796315220653,
    "summary": "In 2026, AI testing has become a recognized imperative for organizations deploying artificial intelligence systems. While many organizations now implement some form of security testing before AI deployment, a different picture emerges from the field: AI testing that is not tied to the specific system under test can…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9cb168f7c428",
+   "title": "The DLP Visibility Gap: Can You Truly See GenAI Data Risks?",
+   "url": "https://cloudsecurityalliance.org/articles/the-dlp-visibility-gap-can-you-truly-see-genai-data-risks",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-11-17T20:09:10.000Z",
+   "firstSeen": 1796659394086,
+   "summary": "Generative AI (GenAI) has quickly become one of the biggest concerns for data security teams. Employees are using AI tools to summarize documents, write code, analyze information, and complete everyday tasks. But each interaction introduces another opportunity for sensitive data to leave the organization. Many…",
    "topics": [
     "security"
    ],
@@ -12841,62 +13169,6 @@
     "AI agents"
    ],
    "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3942904d4ef6",
-   "title": "AI broke the cybersecurity world. What’s next?",
-   "url": "https://www.theverge.com/podcast/1029038/ai-cybersecurity-hackers-data-breach-dark-age-alex-stamos",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-07T15:00:00.000Z",
-   "firstSeen": 1794068222320,
-   "summary": "Today, I’m talking with Alex Stamos, chief security officer at Cognition and longtime cybersecurity expert, about what a mess cybersecurity is right now. This episode is part one of a special series looking at AI in real life. I’ve always enjoyed talking to Alex because he’s so direct, and you’re going to hear him say",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2fb1a22d712d",
-   "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-07T12:30:00.000Z",
-   "firstSeen": 1794068222320,
-   "summary": "Anthropic is using AI to build more powerful AI. And it appears to be working remarkably well, with the company's models improving roughly twice as quickly as a year ago, with little indication of slowing down. That's according to a new report published Thursday by the AI safety research organization METR, following…",
-   "topics": [
-    "research",
-    "governance"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ed231fd9f6d1",
-   "title": "Claude Code's “Don't Ask Again” File Exposes Passwords and Keys in 1,122 Public Copies on GitHub",
-   "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-07T06:44:17.000Z",
-   "firstSeen": 1794045383950,
-   "summary": "Passwords and API keys that developers typed into commands they approved in Claude Code are sitting in public GitHub repositories, where anyone can read them. When a user selects \"Yes, and don't ask again,\" Anthropic's AI coding assistant can save the command, word-for-word, including the secret, in a project settings…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 4,
    "action": false,
    "also": []
   },
