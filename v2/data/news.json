@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T04:55:52.784Z",
+ "generatedAt": "2026-12-08T16:29:38.977Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 42,
-  "fetched": 907,
-  "relevant": 759,
-  "stories": 649,
-  "duplicatesMerged": 110
+  "sourcesOk": 43,
+  "fetched": 918,
+  "relevant": 776,
+  "stories": 664,
+  "duplicatesMerged": 112
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1009
+   "ms": 1133
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 112
+   "ms": 101
   },
   {
    "id": "fli",
@@ -35,24 +35,25 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 604
+   "ms": 732
   },
   {
    "id": "algorithmwatch",
    "name": "AlgorithmWatch",
    "url": "https://algorithmwatch.org/en/feed/",
-   "ok": false,
-   "error": "ETIMEDOUT",
-   "ms": 587
+   "ok": true,
+   "items": 10,
+   "kept": 10,
+   "ms": 1043
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 4,
-   "kept": 4,
-   "ms": 867
+   "items": 5,
+   "kept": 5,
+   "ms": 297
   },
   {
    "id": "euractiv",
@@ -61,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1089
+   "ms": 925
   },
   {
    "id": "edpb",
@@ -70,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1519
+   "ms": 2172
   },
   {
    "id": "europarl",
@@ -79,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 652
+   "ms": 492
   },
   {
    "id": "cnil",
@@ -88,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 763
+   "ms": 948
   },
   {
    "id": "nist",
@@ -96,8 +97,8 @@
    "url": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 3,
-   "ms": 164
+   "kept": 4,
+   "ms": 342
   },
   {
    "id": "ncsc-uk",
@@ -106,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 164
+   "ms": 350
   },
   {
    "id": "cisa",
@@ -115,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 85
+   "ms": 135
   },
   {
    "id": "fedscoop",
@@ -124,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 148
+   "ms": 103
   },
   {
    "id": "nextgov",
@@ -133,7 +134,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 372
+   "ms": 424
   },
   {
    "id": "techcrunch-ai",
@@ -142,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 208
+   "ms": 111
   },
   {
    "id": "venturebeat-ai",
@@ -150,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 151
+   "ms": 161
   },
   {
    "id": "verge-ai",
@@ -159,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 272
+   "ms": 79
   },
   {
    "id": "ars-ai",
@@ -168,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 432
+   "ms": 291
   },
   {
    "id": "wired-ai",
@@ -177,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 408
+   "ms": 86
   },
   {
    "id": "guardian-ai",
@@ -185,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 433
+   "ms": 116
   },
   {
    "id": "mittr-ai",
@@ -194,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 410
+   "ms": 78
   },
   {
    "id": "register-ai",
@@ -203,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 1007
+   "ms": 1464
   },
   {
    "id": "biometric",
@@ -212,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 700
+   "ms": 565
   },
   {
    "id": "krebs",
@@ -221,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 397
+   "ms": 121
   },
   {
    "id": "securityweek",
@@ -230,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 229
+   "ms": 191
   },
   {
    "id": "wired-security",
@@ -239,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 19
+   "ms": 25
   },
   {
    "id": "csoonline",
@@ -248,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 1277
+   "ms": 199
   },
   {
    "id": "infosecmag",
@@ -266,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 236
+   "ms": 176
   },
   {
    "id": "therecord",
@@ -275,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 144
+   "ms": 537
   },
   {
    "id": "thehackernews",
@@ -284,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 291
+   "ms": 509
   },
   {
    "id": "bleeping",
@@ -293,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 224
+   "ms": 585
   },
   {
    "id": "darkreading",
@@ -302,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 509
+   "ms": 896
   },
   {
    "id": "schneier",
@@ -311,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 208
+   "ms": 417
   },
   {
    "id": "google-security",
@@ -320,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 614
+   "ms": 729
   },
   {
    "id": "msft-security",
@@ -329,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2162
+   "ms": 1314
   },
   {
    "id": "aws-security",
@@ -338,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 285
+   "ms": 174
   },
   {
    "id": "unit42",
@@ -347,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 191
+   "ms": 96
   },
   {
    "id": "trailofbits",
@@ -356,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 572
+   "ms": 313
   },
   {
    "id": "embracethered",
@@ -365,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 174
+   "ms": 146
   },
   {
    "id": "owasp-genai",
@@ -374,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 71
+   "ms": 75
   },
   {
    "id": "willison-pi",
@@ -383,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 462
+   "ms": 183
   },
   {
    "id": "csa",
@@ -392,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 798
+   "ms": 1639
   },
   {
    "id": "openai",
@@ -401,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 119
+   "ms": 155
   },
   {
    "id": "deepmind",
@@ -410,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 256
+   "ms": 158
   },
   {
    "id": "huggingface",
@@ -418,11 +419,332 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 32,
-   "ms": 121
+   "kept": 33,
+   "ms": 158
   }
  ],
  "items": [
+  {
+   "id": "9c44b169e871",
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-08T16:00:00.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "eebf606bd7ac",
+   "title": "California lawmakers push aggressive new AI safety legislation",
+   "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-08T15:08:00.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.",
+   "topics": [
+    "regulation",
+    "governance"
+   ],
+   "tags": [],
+   "score": 17,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "84a410a32753",
+   "title": "Scaling Laws: Live at ASU Law with Dr. Nathan Johnson on Energy Abundance",
+   "url": "https://www.lawfaremedia.org/article/scaling-laws--live-at-asu-law-with-dr.-nathan-johnson-on-energy-abundance",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-08T14:50:45.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "Kevin Frazier, director of the AI Innovation and Law Program and the University of Texas School of Law and a Senior Editor at Lawfare, takes the Scaling Laws roadshow to Tempe, Arizona for a conversation about energy abundance in the Age of AI with Dr. Nathan Johnson, director of the Laboratory for Energy And Power…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "4a45aba98fc6",
+   "title": "Legion Security extends AI automation from alert triage to exposure management",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-08T13:38:28.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "Legion Security has announced the Legion Agentic Security Workforce, a coordinated legion of AI agents that takes on security processes across the entire organization, from investigation to response and posture management. Legion’s agents connect to the tools, signals and security stack an enterprise already runs…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "118f4fca67a7",
+   "title": "The Verge’s 2026 in review",
+   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-08T13:35:49.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "1a375cbec040",
+   "title": "DataVisor gives banks real-time control over how they respond to AI agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-08T13:29:57.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "DataVisor has announced the launch of Agentic Detection, a new capability that shows when an AI agent is acting in a digital session and which agent it is. The signals feed DataVisor’s real-time decisioning, where each financial institution sets its own policies and chooses the action to take before the event…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "386299873773",
+   "title": "‘We the People’ Must Write the Rules for AI",
+   "url": "https://www.lawfaremedia.org/article/we-the-people--must-write-the-rules-for-ai",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-08T12:40:47.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "Artificial intelligence needs democratic regulation, not “self-policing.”",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "c3e3bbcdbb64",
+   "title": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
+   "url": "https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-12-08T12:15:00.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "ac517eace679",
+   "title": "P0 Security lets teams test AI agent access policies before enforcement",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-08T11:46:16.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "P0 Security has added self-learning capabilities to its Runtime Access platform for AI agents. Available now, the capabilities help enterprises continuously refine access policies based on what agents do and the context in which they act. Recent AI agent failures, including the deletion of production data and…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "59170cb2b726",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-08T11:39:46.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 12,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "9bf7b54113a8",
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-08T11:35:34.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "Copyright",
+    "USA",
+    "OpenAI",
+    "Microsoft"
+   ],
+   "score": 14,
+   "action": false,
+   "also": [
+    {
+     "id": "469ebaa4d999",
+     "source": "TechCrunch AI",
+     "sourceId": "techcrunch-ai",
+     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "published": "2026-12-08T15:01:22.000Z",
+     "firstSeen": 1796747378977,
+     "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+    }
+   ]
+  },
+  {
+   "id": "def3f17a5a5c",
+   "title": "iProov adds verified human approval for high-risk AI agent actions",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-08T11:26:49.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "iProov has announced the availability of a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents. Each approval creates independently verifiable proof that a specific, authorized person approved a specific action, so enterprises can give agents…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a5c55251c38e",
+   "title": "Your AI assistant can respect permissions — and still reveal too much",
+   "url": "https://www.csoonline.com/article/4257456/your-ai-assistant-can-respect-permissions-and-still-reveal-too-much.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-08T09:02:44.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "My first seven months at Microsoft were spent managing the headcount forecast for Xandr. I have a different perspective on the typical question a budget owner might ask an AI assistant today, like, “Why did our payroll increase this month?” For a small team, the AI assistant can accurately provide the answer and even…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a4fee71dee9f",
+   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "source": "WIRED AI",
+   "sourceId": "wired-ai",
+   "published": "2026-12-08T08:53:06.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+   "topics": [
+    "research"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "bfbb88bc7abc",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-08T07:36:09.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\"",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 11,
+   "action": false,
+   "also": [
+    {
+     "id": "2a5f43e89098",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "Cobalt Strike licenses revoked by Fortra after security incident",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
+     "published": "2026-12-08T12:29:35.000Z",
+     "firstSeen": 1796747378977,
+     "summary": "Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It…"
+    }
+   ]
+  },
+  {
+   "id": "eb6e29a2b9e5",
+   "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-08T07:30:59.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability",
+    "Microsoft"
+   ],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
   {
    "id": "a3f8f8a273d9",
    "title": "AARP takes systems offline over AI-related security concerns",
@@ -8208,6 +8530,25 @@
    "also": []
   },
   {
+   "id": "522ee6359c6c",
+   "title": "NIST Just Proved It: AI Security Can’t Be Solved With Rules",
+   "url": "https://cloudsecurityalliance.org/articles/nist-just-proved-it-ai-security-can-t-be-solved-with-rules",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-11-17T20:09:17.000Z",
+   "firstSeen": 1796747378977,
+   "summary": "NIST's latest research argues that no finite set of AI guardrails can defend against every adversarial prompt, reinforcing a fundamental shift in how organizations should approach AI security. This blog explores why static rules alone are insufficient, why behavior provides the only stable signal of risk, and what…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "NIST"
+   ],
+   "score": 24,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "9cb168f7c428",
    "title": "The DLP Visibility Gap: Can You Truly See GenAI Data Risks?",
    "url": "https://cloudsecurityalliance.org/articles/the-dlp-visibility-gap-can-you-truly-see-genai-data-risks",
@@ -13317,43 +13658,6 @@
     "Copyright"
    ],
    "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2a498e65e038",
-   "title": "Brava Security Emerges From Stealth With $15 Million in Funding",
-   "url": "https://www.securityweek.com/brava-security-emerges-from-stealth-with-15-million-in-funding/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-08T12:14:00.000Z",
-   "firstSeen": 1794143530283,
-   "summary": "Its multi-agent AI platform generates the telemetry an attack would produce to fix gaps in enterprise defenses.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 3,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f028af0e088e",
-   "title": "Week in review: Refrigeration cyberattacks hit European retailers again, Patch Tuesday forecast",
-   "url": "https://www.helpnetsecurity.com/2026/11/08/week-in-review-refrigeration-cyberattacks-hit-european-retailers-again-patch-tuesday-forecast/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-08T09:00:21.000Z",
-   "firstSeen": 1794143530283,
-   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: The first ten lines of a command policy for AI coding agents In this Help Net Security interview, Vinay Thakker, CTO of KloudStax, explains how to set identity, credentials, and network limits for AI agents. He argues…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 10,
    "action": false,
    "also": []
   },
