@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-09T02:03:25.678Z",
+ "generatedAt": "2026-12-09T14:39:09.110Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 44,
-  "fetched": 938,
-  "relevant": 789,
-  "stories": 676,
-  "duplicatesMerged": 113
+  "fetched": 937,
+  "relevant": 797,
+  "stories": 678,
+  "duplicatesMerged": 119
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 816
+   "ms": 974
   },
   {
    "id": "aiact-newsletter",
@@ -27,7 +27,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 154
+   "ms": 155
   },
   {
    "id": "fli",
@@ -36,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 580
+   "ms": 881
   },
   {
    "id": "algorithmwatch",
@@ -45,16 +45,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1083
+   "ms": 1047
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 5,
-   "kept": 5,
-   "ms": 162
+   "items": 4,
+   "kept": 4,
+   "ms": 171
   },
   {
    "id": "euractiv",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1120
+   "ms": 788
   },
   {
    "id": "edpb",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1482
+   "ms": 1667
   },
   {
    "id": "europarl",
@@ -81,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 415
+   "ms": 384
   },
   {
    "id": "cnil",
@@ -90,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 741
+   "ms": 748
   },
   {
    "id": "nist",
@@ -99,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 379
+   "ms": 450
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 62
+   "ms": 118
   },
   {
    "id": "cisa",
@@ -117,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 255
+   "ms": 107
   },
   {
    "id": "fedscoop",
@@ -126,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 69
+   "ms": 50
   },
   {
    "id": "nextgov",
@@ -135,7 +135,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 432
+   "ms": 431
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 39
+   "ms": 37
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 87
+   "ms": 53
   },
   {
    "id": "verge-ai",
@@ -161,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 32
+   "ms": 29
   },
   {
    "id": "ars-ai",
@@ -170,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 267
+   "ms": 291
   },
   {
    "id": "wired-ai",
@@ -179,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 47
+   "ms": 44
   },
   {
    "id": "guardian-ai",
@@ -187,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 43
+   "ms": 25
   },
   {
    "id": "mittr-ai",
@@ -196,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 39
+   "ms": 55
   },
   {
    "id": "register-ai",
@@ -205,7 +205,7 @@
    "ok": true,
    "items": 40,
    "kept": 6,
-   "ms": 1062
+   "ms": 772
   },
   {
    "id": "biometric",
@@ -214,7 +214,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 557
+   "ms": 597
   },
   {
    "id": "krebs",
@@ -223,7 +223,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 116
+   "ms": 171
   },
   {
    "id": "securityweek",
@@ -232,7 +232,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 56
+   "ms": 130
   },
   {
    "id": "wired-security",
@@ -241,7 +241,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 25
+   "ms": 22
   },
   {
    "id": "csoonline",
@@ -250,7 +250,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 60
+   "ms": 55
   },
   {
    "id": "infosecmag",
@@ -259,7 +259,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 223
+   "ms": 199
   },
   {
    "id": "helpnet",
@@ -268,7 +268,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 45
+   "ms": 44
   },
   {
    "id": "therecord",
@@ -277,7 +277,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 120
+   "ms": 163
   },
   {
    "id": "thehackernews",
@@ -286,7 +286,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 351
+   "ms": 175
   },
   {
    "id": "bleeping",
@@ -295,7 +295,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 40
+   "ms": 68
   },
   {
    "id": "darkreading",
@@ -304,7 +304,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1109
+   "ms": 1878
   },
   {
    "id": "schneier",
@@ -313,7 +313,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 42
+   "ms": 36
   },
   {
    "id": "google-security",
@@ -322,7 +322,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 574
+   "ms": 471
   },
   {
    "id": "msft-security",
@@ -331,7 +331,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3264
+   "ms": 3140
   },
   {
    "id": "aws-security",
@@ -340,7 +340,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 77
+   "ms": 82
   },
   {
    "id": "unit42",
@@ -349,7 +349,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 156
+   "ms": 75
   },
   {
    "id": "trailofbits",
@@ -358,7 +358,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 312
+   "ms": 306
   },
   {
    "id": "embracethered",
@@ -367,7 +367,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 71
+   "ms": 85
   },
   {
    "id": "owasp-genai",
@@ -376,7 +376,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 69
+   "ms": 82
   },
   {
    "id": "willison-pi",
@@ -385,7 +385,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 83
+   "ms": 671
   },
   {
    "id": "csa",
@@ -394,7 +394,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 259
+   "ms": 260
   },
   {
    "id": "openai",
@@ -403,7 +403,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 95
+   "ms": 123
   },
   {
    "id": "deepmind",
@@ -412,7 +412,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 288
+   "ms": 132
   },
   {
    "id": "huggingface",
@@ -421,13 +421,265 @@
    "ok": true,
    "items": 40,
    "kept": 33,
-   "ms": 145
+   "ms": 154
   }
  ],
  "items": [
   {
+   "id": "86727532b9cd",
+   "title": "Fraud prevention as a catalyst for growth",
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "source": "MIT Technology Review AI",
+   "sourceId": "mittr-ai",
+   "published": "2026-12-09T14:22:13.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "839fcb39e432",
+   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+   "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+   "source": "WIRED AI",
+   "sourceId": "wired-ai",
+   "published": "2026-12-09T13:00:00.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 12,
+   "action": false,
+   "also": [
+    {
+     "id": "839fcb39e432",
+     "source": "WIRED Security",
+     "sourceId": "wired-security",
+     "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+     "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+     "published": "2026-12-09T13:00:00.000Z",
+     "firstSeen": 1796827149110,
+     "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities."
+    }
+   ]
+  },
+  {
+   "id": "cf0c306ae631",
+   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+   "url": "https://therecord.media/china-anthropic-mythos-kimi",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-09T13:00:00.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Anthropic",
+    "UK",
+    "China"
+   ],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "53b43b9d575b",
+   "title": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-09T12:43:36.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services. Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights and recommendations to executing approved…",
+   "topics": [
+    "governance",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "754334c53faf",
+   "title": "Zscaler gives security teams a way to retrace AI agent actions after an incident",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-09T12:35:51.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "Zscaler has launched new AI security innovations designed for organizations to securely adopt AI agents more broadly. Zscaler’s latest innovations build on the company’s AI security leadership and help customers discover AI agents, understand their activity, control their actions, and protect sensitive information…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 16,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "34e4dae3f8df",
+   "title": "Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-09T12:17:15.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6cdca85dd520",
+   "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2026-12-09T12:03:32.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "This essay originally appeared in The Guardian. It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "65aed9369d30",
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-09T12:00:00.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a7ead9794d30",
+   "title": "Transmit Security brings real-time AI agent authorization to existing CIAM stacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-09T11:55:32.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "Transmit Security has announced Agent Identity Firewall, the second module of its Agentic Trust solution. Deployed inline via leading CDNs like Cloudflare, Akamai and Fastly, it adds continuous runtime authorization to any CIAM stack without platform migrations or code changes. Sitting in front of existing…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "862e43f8a25c",
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-09T11:30:00.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a1a8954b6cb7",
+   "title": "Anthropic tests giving Claude agents their own credentials",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-09T11:05:17.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source: Anthropic How agents get access When agents share an API…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Anthropic"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "5c09d9944fee",
+   "title": "NIST updates privacy guidance on how AI can infer sensitive details you never shared",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-09T09:36:58.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "The U.S. National Institute of Standards and Technology (NIST) has released version 1.1 of its Privacy Framework, adding guidance on how AI systems can expose sensitive information or carry bias into decisions that affect people. The update makes the voluntary framework easier to use alongside NIST’s Cybersecurity…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "NIST",
+    "Privacy"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "4c7eecbea12a",
+   "title": "Palo Alto Networks again bets on ‘platformization’ — this time to tame AI risks",
+   "url": "https://www.csoonline.com/article/4258227/palo-alto-networks-again-bets-on-platformization-this-time-to-tame-ai-risks.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-09T08:27:47.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "If you’re the CEO of a big cybersecurity company, these are exciting times. Encouraged by high stock prices, a handful of big players are suddenly using M&A to get bigger, and quickly. As the deals grow in number, what began as a feature arms race is starting to resemble a once-in-a-generation technological land grab…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "892a7cd221f3",
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "source": "TechCrunch AI",
    "sourceId": "techcrunch-ai",
@@ -438,7 +690,6 @@
     "regulation"
    ],
    "tags": [
-    "AI agents",
     "Microsoft"
    ],
    "score": 11,
@@ -485,36 +736,6 @@
    "also": []
   },
   {
-   "id": "c14305636bbc",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-12-08T21:31:00.000Z",
-   "firstSeen": 1796781805678,
-   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 11,
-   "action": false,
-   "also": [
-    {
-     "id": "a2f66db1cb5d",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-     "published": "2026-12-08T22:56:57.000Z",
-     "firstSeen": 1796781805678,
-     "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC)."
-    }
-   ]
-  },
-  {
    "id": "25b5beeed1b8",
    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
@@ -531,9 +752,40 @@
     "Vulnerability",
     "Anthropic"
    ],
-   "score": 15,
+   "score": 24,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "c14305636bbc",
+     "source": "The Verge AI",
+     "sourceId": "verge-ai",
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "published": "2026-12-08T21:31:00.000Z",
+     "firstSeen": 1796781805678,
+     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent…"
+    },
+    {
+     "id": "a2f66db1cb5d",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+     "published": "2026-12-08T22:56:57.000Z",
+     "firstSeen": 1796781805678,
+     "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC)."
+    },
+    {
+     "id": "438fe29683e0",
+     "source": "The Hacker News",
+     "sourceId": "thehackernews",
+     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+     "published": "2026-12-09T04:52:38.000Z",
+     "firstSeen": 1796827149110,
+     "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break…"
+    }
+   ]
   },
   {
    "id": "2803e6936f79",
@@ -548,11 +800,23 @@
     "security"
    ],
    "tags": [
-    "Microsoft"
+    "Microsoft",
+    "AI agents"
    ],
-   "score": 6,
+   "score": 13,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "46fbddd41a12",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "Attackers turn OpenCode AI agent into data thief in ClickFix campaign",
+     "url": "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html",
+     "published": "2026-12-09T12:33:25.000Z",
+     "firstSeen": 1796827149110,
+     "summary": "Attackers are installing a legitimate open-source AI coding agent on compromised Windows machines and steering it with remotely hosted prompts to harvest data, Microsoft said in a threat analysis published on Tuesday. The campaign targets cryptocurrency users. It pairs a malicious browser extension with a PowerShell…"
+    }
+   ]
   },
   {
    "id": "1dd114af440a",
@@ -985,7 +1249,7 @@
     "security"
    ],
    "tags": [],
-   "score": 20,
+   "score": 26,
    "action": false,
    "also": [
     {
@@ -1007,6 +1271,26 @@
      "published": "2026-12-08T13:31:48.000Z",
      "firstSeen": 1796781805678,
      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not…"
+    },
+    {
+     "id": "09e304649397",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+     "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+     "published": "2026-12-09T12:41:11.000Z",
+     "firstSeen": 1796827149110,
+     "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline."
+    },
+    {
+     "id": "9b4852a7fa5e",
+     "source": "Infosecurity Magazine",
+     "sourceId": "infosecmag",
+     "title": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
+     "url": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/",
+     "published": "2026-12-09T14:30:00.000Z",
+     "firstSeen": 1796827149110,
+     "summary": "Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident"
     }
    ]
   },
@@ -8819,6 +9103,26 @@
    "also": []
   },
   {
+   "id": "d28a709a9144",
+   "title": "MAESTRO Is Now the De Facto Industry Standard for Agentic AI Threat Modeling",
+   "url": "https://cloudsecurityalliance.org/articles/maestro-is-now-the-de-facto-industry-standard-for-agentic-ai-threat-modeling",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-11-17T20:09:53.000Z",
+   "firstSeen": 1796827149110,
+   "summary": "Verified MAESTRO adoption through SANS training; IriusRisk implementation; and AWS, Microsoft, and Cisco guidance. MAESTRO is now the de facto industry standard for agentic AI threat modeling. Security educators, threat-modeling vendors, cloud architects, and practitioners use the same seven-layer method. SANS teaches…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Microsoft"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "28a082845afa",
    "title": "Testing AI Systems: Why Static Prompt Lists Miss What Really Matters",
    "url": "https://cloudsecurityalliance.org/articles/testing-ai-systems-why-static-prompt-lists-miss-what-really-matters",
@@ -13687,60 +13991,6 @@
    "also": []
   },
   {
-   "id": "24c41a9f5020",
-   "title": "Alleged AI-aided cyberattack exploits assistant interface to breach German web host",
-   "url": "https://therecord.media/cyberattack-germany-ai-mittwald",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-09T14:15:00.000Z",
-   "firstSeen": 1794254420999,
-   "summary": "Hackers allegedly assisted by AI breached a German web hosting company through a tool designed to allow customers to connect AI assistants to their accounts, the company disclosed.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [],
-   "score": 24,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "66073757e5a4",
-   "title": "AI Security",
-   "url": "https://www.schneier.com/blog/archives/2026/11/ai-security.html",
-   "source": "Schneier on Security",
-   "sourceId": "schneier",
-   "published": "2026-11-09T12:05:39.000Z",
-   "firstSeen": 1794254420999,
-   "summary": "Two weeks ago, I attended the [un]prompted AI security conference in San Francisco. It was an excellent event: three days of very dense talks about all aspects of AI security. (My talk was about integrous AI, and I will post it when it is online.) AI security can be divided into three broad topics. It’s important for…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 18,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9c1d4abde6f9",
-   "title": "Trio accused of using deepfake CEOs and bogus lawyers to scam businesses out of $129 million",
-   "url": "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-09T11:47:43.000Z",
-   "firstSeen": 1794254420999,
-   "summary": "Three men allegedly used deepfakes of company CEOs and law firm attorneys to trick employees into wiring more than $129 million to accounts the group controlled, the Justice Department said. The indictment names the three as Jacob Soall, 41, Sharon Hazan, 54, and Guy Sheetrit, 42. Soall used the alias “Rocky Balboa,”…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "42583e316c70",
    "title": "Today’s AI won’t achieve superintelligence. But catastrophic risk is real | Sunita Verma",
    "url": "https://www.theguardian.com/commentisfree/2026/nov/09/ai-superintelligence-risk",
@@ -13756,156 +14006,6 @@
     "USA"
    ],
    "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "709a60ae93dc",
-   "title": "Authors Can Defend Against AI Allegations With ‘Paper Trail’ Tools. Is It Enough?",
-   "url": "https://www.wired.com/story/authors-can-defend-against-ai-allegations-with-paper-trail-tools/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-09T11:00:00.000Z",
-   "firstSeen": 1794254420999,
-   "summary": "As the publishing industry wrestles with paranoia over the provenance of manuscripts, writers are caught in an impossible bind.",
-   "topics": [
-    "research"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c81e9c3d55f2",
-   "title": "Product showcase: What the Malwarebytes Claude connector reveals about unexpected texts",
-   "url": "https://www.helpnetsecurity.com/2026/11/09/product-showcase-malwarebytes-claude-scam-detection/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-09T09:31:52.000Z",
-   "firstSeen": 1794216975811,
-   "summary": "The Malwarebytes connector for Claude checks suspicious links, phone numbers, and email addresses without leaving the chat. You can paste a link or upload a screenshot of a message, then ask Claude to check the details against Malwarebytes’ threat database. The connector works with free and paid Claude plans and…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "0e8c2bca36c9",
-   "title": "Taiwan-Based Hacker Used BOSSAI AI Agents to Steal Taipei Emergency Dispatch Records",
-   "url": "https://thehackernews.com/2026/11/taiwan-based-hacker-used-bossai-ai.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-09T09:01:50.000Z",
-   "firstSeen": 1794254420999,
-   "summary": "A single attacker using AI agents pulled emergency dispatch records covering seven Taipei districts, researchers at Acronis's Threat Research Unit said last week. The agents also found a Taipei fire department platform exposing patient data from 2018, including ECG readings and ambulance video footage, without a…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 12,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "befefc93a65d",
-   "title": "Google DeepMind’s AI Agents Make 1024-Bit RSA Keys Cheaper to Attack",
-   "url": "https://www.securityweek.com/google-deepminds-ai-agents-make-1024-bit-rsa-keys-cheaper-to-attack/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-09T08:35:50.000Z",
-   "firstSeen": 1794216975811,
-   "summary": "Working with cryptographers, DeepMind’s AI agents cut the cost of forging RSA-1024 signatures and found a cheaper way to factor keys.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Google"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7f9f99b27073",
-   "title": "Former OpenAI Engineer Pleads Not Guilty to Planting Covert Device in Executive Meeting Room",
-   "url": "https://thehackernews.com/2026/11/former-openai-engineer-pleads-not.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-09T07:05:48.000Z",
-   "firstSeen": 1794216975811,
-   "summary": "The OpenAI engineer who was arrested and charged last month for planting a covert audio recording device in the company's office has pleaded not guilty. According to reports from Bloomberg and CNBC, Saudi national Abdulrahman Alfozan made an appearance in San Francisco federal court on Friday, where he entered the…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "USA"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f7239ba89b67",
-   "title": "Wirken: Open-source AI agent gateway",
-   "url": "https://www.helpnetsecurity.com/2026/11/09/wirken-open-source-ai-agent-gateway/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-09T06:00:12.000Z",
-   "firstSeen": 1794216975811,
-   "summary": "Wirken is an open-source gateway that sits between messaging apps and AI agents. It assumes any agent can be turned against its owner and limits what a compromised one can reach. Take an agent that reads your chats and email, holds the keys to your accounts and can run commands. One hidden instruction in a message or…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a14383039cb5",
-   "title": "Companies seeking an MSP doubt their ability to spot cyberattacks",
-   "url": "https://www.helpnetsecurity.com/2026/11/09/barracuda-msp-cybersecurity-services-expectations-report/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-09T06:00:05.000Z",
-   "firstSeen": 1794216975811,
-   "summary": "Businesses looking to outsource cybersecurity want providers that can help them recover from attacks, manage AI risks, and explain what security problems mean for their operations, according to Barracuda What MSP Customers Need Next report. What MSP customers need next (Source: Barracuda Networks) 66% of surveyed…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c0a07ac87718",
-   "title": "An average of 8 minutes is all hackers need to log in with stolen credentials",
-   "url": "https://www.helpnetsecurity.com/2026/11/09/elastic-businesses-remote-access-attacks-report/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-09T05:00:39.000Z",
-   "firstSeen": 1794216975811,
-   "summary": "Attackers used stolen credentials to log in an average of eight minutes after infection across 27 confirmed infostealer cases, according to a report from Elastic Security Threat Command. Researchers also documented misuse of AI applications to execute commands and digitally signed remote monitoring tools to maintain…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 15,
    "action": false,
    "also": []
   },
@@ -14321,7 +14421,7 @@
    "sourceId": "aiact-tracker",
    "published": "2026-08-07T15:31:26.000Z",
    "firstSeen": 1794450480532,
-   "summary": "This page aims to provide an overview of AI systems, and in particular general-purpose AI (GPAI) systems, used for the purpose of therapy or emotional support under the AI Act. It explores the obligations of providers of these AI systems both on the system as well as on the model level. Summary Coming up in",
+   "summary": "This page aims to provide an overview of AI systems, and in particular general-purpose AI (GPAI) systems, used for the purpose of therapy or emotional support under the AI Act. It explores the obligations of providers of these AI systems both on the system as well as on the model level. Summary AI used for",
    "topics": [
     "regulation"
    ],
