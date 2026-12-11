@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-10T21:17:40.148Z",
+ "generatedAt": "2026-12-11T11:05:49.457Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 919,
   "relevant": 783,
-  "stories": 664,
-  "duplicatesMerged": 119
+  "stories": 666,
+  "duplicatesMerged": 117
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1668
+   "ms": 806
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 69
+   "ms": 39
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 1473
+   "ms": 448
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 895
+   "ms": 839
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 6,
    "kept": 6,
-   "ms": 1315
+   "ms": 259
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 777
+   "ms": 1096
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1406
+   "ms": 1493
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 581
+   "ms": 564
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 775
+   "ms": 871
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 122
+   "ms": 496
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 298
+   "ms": 304
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 149
+   "ms": 142
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 227
+   "ms": 28
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 367
+   "ms": 96
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 237
+   "ms": 33
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 225
+   "ms": 74
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 181
+   "ms": 42
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 250
+   "ms": 98
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 132
+   "ms": 46
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 70
+   "ms": 20
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 101
+   "ms": 24
   },
   {
    "id": "register-ai",
@@ -203,8 +203,8 @@
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
    "ok": true,
    "items": 40,
-   "kept": 5,
-   "ms": 478
+   "kept": 4,
+   "ms": 600
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 418
+   "ms": 421
   },
   {
    "id": "krebs",
@@ -221,8 +221,8 @@
    "url": "https://krebsonsecurity.com/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6,
-   "ms": 232
+   "kept": 5,
+   "ms": 159
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 203
+   "ms": 200
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 24
+   "ms": 16
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 137
+   "ms": 186
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 243
+   "ms": 280
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 121
+   "ms": 201
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 109
+   "ms": 232
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 254
+   "ms": 282
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 143
+   "ms": 186
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1231
+   "ms": 868
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 98
+   "ms": 170
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 503
+   "ms": 327
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1242
+   "ms": 1138
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 204
+   "ms": 180
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 128
+   "ms": 93
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 453
+   "ms": 199
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 204
+   "ms": 76
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 205
+   "ms": 29
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 284
+   "ms": 60
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 576
+   "ms": 580
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 135
+   "ms": 137
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 12,
-   "ms": 197
+   "ms": 137
   },
   {
    "id": "huggingface",
@@ -419,11 +419,236 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 35,
-   "ms": 150
+   "kept": 33,
+   "ms": 156
   }
  ],
  "items": [
+  {
+   "id": "8a5320a3b487",
+   "title": "Embedding MCP into identity and access management",
+   "url": "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-11T09:02:40.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "Most enterprises have spent a decade modernizing identity. They moved to cloud identity providers, adopted SSO and MFA, deployed identity governance and put privileged access behind a vault. Yet the daily experience of IAM has barely changed. Users still hunt through catalogs for the right entitlement. Managers still…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "MCP"
+   ],
+   "score": 6,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "1f33ec620b54",
+   "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
+   "url": "https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-12-11T09:00:00.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "ISC2 has found that 25% of organizations have experienced cybersecurity layoffs in the past year, with AI viewed as a major contributing factor",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d92701a33f97",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-11T08:13:21.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a0a34ab09376",
+   "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+   "url": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-11T07:30:11.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a system that reacts…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [],
+   "score": 28,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "7824caa48176",
+   "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+   "url": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-11T06:30:39.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 20,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3a275499de12",
+   "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+   "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-11T06:00:11.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are overstepping their boundaries Forty-one percent of organizations…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "55428a1c2190",
+   "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+   "url": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-11T05:30:59.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. At 40.7% of organizations, an AI…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "79098a996166",
+   "title": "A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work",
+   "url": "https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-11T01:24:25.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "While exploring the aftermath of what appears to have been an OpenAI experiment, a security firm discovered, after analyzing information found on an agentic message board, some of the techniques that agents used to break out of their sandbox. The details in the report presented this week at Black Hat Europe by…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "OpenAI"
+   ],
+   "score": 3,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "03c44b4c1326",
+   "title": "Cyber Command, other Defense Department systems targeted by foreign hackers, people familiar say",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-10T23:05:00.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "A modified version of Artex, an AI hacking tool linked to a Chinese engineer, is suspected in some of the recent intrusion attempts.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "China"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "f73a20a70d6b",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-10T21:43:49.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+   "topics": [
+    "security",
+    "research"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "09682ce881ca",
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-10T21:28:16.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "dcb58d1bc0d8",
+   "title": "Who Knew DNA Could Secure Data Storage?",
+   "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-10T20:38:29.000Z",
+   "firstSeen": 1796987149457,
+   "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 1,
+   "action": false,
+   "also": []
+  },
   {
    "id": "72eed324e538",
    "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
@@ -659,7 +884,7 @@
     "Vulnerability",
     "OpenAI"
    ],
-   "score": 8,
+   "score": 11,
    "action": true,
    "also": [
     {
@@ -671,6 +896,16 @@
      "published": "2026-12-10T17:43:18.000Z",
      "firstSeen": 1796937460148,
      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and…"
+    },
+    {
+     "id": "8ccd687477ba",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
+     "url": "https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
+     "published": "2026-12-11T10:39:54.000Z",
+     "firstSeen": 1796987149457,
+     "summary": "Unpatched vulnerabilities in orjson, a Python JSON library, could let attackers execute arbitrary code and forge administrator-level JSON Web Tokens, researchers at Trail of Bits and OpenAI warned in a joint disclosure on Thursday. “We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend…"
     }
    ]
   },
@@ -708,26 +943,6 @@
    ],
    "score": 4,
    "action": false,
-   "also": []
-  },
-  {
-   "id": "a2be9fc38f3c",
-   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-12-10T10:47:11.000Z",
-   "firstSeen": 1796937460148,
-   "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 33,
-   "action": true,
    "also": []
   },
   {
@@ -865,9 +1080,19 @@
    "tags": [
     "Vulnerability"
    ],
-   "score": 44,
+   "score": 52,
    "action": true,
    "also": [
+    {
+     "id": "a2be9fc38f3c",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+     "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+     "published": "2026-12-10T10:47:11.000Z",
+     "firstSeen": 1796937460148,
+     "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks."
+    },
     {
      "id": "31e1d2dbe41d",
      "source": "CSO Online",
@@ -887,6 +1112,16 @@
      "published": "2026-12-10T14:50:46.000Z",
      "firstSeen": 1796937460148,
      "summary": "NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo…"
+    },
+    {
+     "id": "8b600d3a217c",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+     "published": "2026-12-11T09:34:17.000Z",
+     "firstSeen": 1796987149457,
+     "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks."
     }
    ]
   },
@@ -10566,6 +10801,26 @@
    ]
   },
   {
+   "id": "8d53260fbe25",
+   "title": "Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns",
+   "url": "https://www.infosecurity-magazine.com/news/fully-autonomous-agentic-attacks/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-11-17T09:30:00.000Z",
+   "firstSeen": 1794939862208,
+   "summary": "Google Threat Intelligence Group warns of “paradigm shift” in use of agentic pen-test frameworks",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Google"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "15e1019d886f",
    "title": "Google finds AI agent writing and launching exploits with no human in the loop",
    "url": "https://www.helpnetsecurity.com/2026/11/17/ai-powered-cyberattacks-gtig-report/",
@@ -11315,20 +11570,9 @@
     "Vulnerability",
     "Google"
    ],
-   "score": 18,
+   "score": 15,
    "action": false,
-   "also": [
-    {
-     "id": "8d53260fbe25",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns",
-     "url": "https://www.infosecurity-magazine.com/news/fully-autonomous-agentic-attacks/",
-     "published": "2026-11-17T09:30:00.000Z",
-     "firstSeen": 1794939862208,
-     "summary": "Google Threat Intelligence Group warns of “paradigm shift” in use of agentic pen-test frameworks"
-    }
-   ]
+   "also": []
   },
   {
    "id": "99dc10fa6305",
@@ -13274,6 +13518,25 @@
    "also": []
   },
   {
+   "id": "ba20e8dcc333",
+   "title": "Rewriting less than 10 neurons in an LLM can turn it into a sleeper backdoor",
+   "url": "https://www.csoonline.com/article/4247354/rewriting-less-than-10-neurons-in-an-llm-can-turn-it-into-a-sleeper-backdoor.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-11-11T12:28:03.000Z",
+   "firstSeen": 1794405610953,
+   "summary": "Microsoft researchers have found that rewriting fewer than 10 rarely used neurons in an open-weight AI model can turn any agent built on it into a sleeper backdoor that runs an attacker’s commands on cue, with no retraining required. Researchers from Microsoft Research and Microsoft Red Team described the technique…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 16,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "eab0579ea889",
    "title": "Over 35,000 Grok-Built Apps Exposed Online, Some Leaking Confidential Data and Passwords",
    "url": "https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html",
@@ -13384,117 +13647,6 @@
    "also": []
   },
   {
-   "id": "28c96bca69a9",
-   "title": "Druva helps restore AI agents without rolling back entire environments",
-   "url": "https://www.helpnetsecurity.com/2026/11/11/druva-agent-recovery/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-11T09:23:04.000Z",
-   "firstSeen": 1794405610953,
-   "summary": "Druva has announced Druva Agent Recovery, a new set of AI Resilience capabilities that keep the business running by quickly restoring AI agents when they are deleted or unexpectedly changed. Support begins with Microsoft Copilot Studio, Microsoft’s platform for building custom AI agents. Announcement also expands…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Microsoft"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "d9db4ce2bfce",
-   "title": "Fingerprint trains specialized models to detect distinct fraud types",
-   "url": "https://www.helpnetsecurity.com/2026/11/11/fingerprint-fraud-score/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-11T09:12:57.000Z",
-   "firstSeen": 1794405610953,
-   "summary": "Fingerprint has launched Fraud Score, a predictive fraud signal trained directly on customers’ own fraud outcomes and powered by Fingerprint’s device intelligence and machine learning models. Fraud Score learns the fraud types at each organization to help them identify fraud more accurately without having to build and…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9db15a360fbb",
-   "title": "Orca Security adds visibility into AI-generated code and agent risks",
-   "url": "https://www.helpnetsecurity.com/2026/11/11/orca-security-ai-security/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-11T09:05:46.000Z",
-   "firstSeen": 1794405610953,
-   "summary": "Orca Security has announced new capabilities to help organizations discover and secure AI-generated applications and autonomous agents across their cloud environments. The expansion builds on Orca’s AI Security offering, enabling security teams to uncover previously unknown AI applications, assess the risks associated…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2af9594064f3",
-   "title": "Obsidian expands AI agent security with runtime policy enforcement",
-   "url": "https://www.helpnetsecurity.com/2026/11/11/obsidian-security-runtime-policy-decision-engine/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-11T08:44:50.000Z",
-   "firstSeen": 1794405610953,
-   "summary": "Obsidian Security has announced its Runtime Policy Decision Engine, giving security teams centralized control over AI agent actions before they run. Building on Obsidian’s extensive AI agent discovery and governance coverage, the engine uses context about who is behind an agent, its access and the third-party…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "67d164f89a67",
-   "title": "What will it take to make VulnOps a reality?",
-   "url": "https://www.csoonline.com/article/4244924/what-will-it-take-to-make-vulnops-a-reality.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-11T08:25:00.000Z",
-   "firstSeen": 1794405610953,
-   "summary": "Just over a year ago, before advanced AI models began discovering software vulnerabilities at a nearly unmanageable scale in the so-called vulnpocalypse, three industry experts pioneered the concept of “VulnOps.” VulnOps, as envisioned by Heather Adkins, Gadi Evron, and Bruce Schneier, is a significant phase in the…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 2,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7b10f01a7731",
-   "title": "Nvidia’s crisis has corporate governance experts reaching for the popcorn",
-   "url": "https://techcrunch.com/2026/11/10/nvidias-crisis-has-corporate-governance-experts-reaching-for-the-popcorn/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-11T07:30:51.000Z",
-   "firstSeen": 1794405610953,
-   "summary": "The governance experts we talked to say nobody has seen anything like what's unfolding right now.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "fd9222243a6f",
    "title": "AI has made it ‘close to impossible’ to assess university coursework, regulator says",
    "url": "https://www.theguardian.com/education/2026/nov/11/ai-close-to-impossible-assess-university-coursework-regulator",
@@ -13510,145 +13662,6 @@
    "score": 10,
    "action": false,
    "also": []
-  },
-  {
-   "id": "dcd804bda7e6",
-   "title": "Finite State Raises $27 Million to Help Device Makers Fight ‘Vulnpocalypse’ with AI-Powered Product Security",
-   "url": "https://www.csoonline.com/article/4247149/finite-state-raises-27-million-to-help-device-makers-fight-vulnpocalypse-with-ai-powered-product-security.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-11T04:25:26.000Z",
-   "firstSeen": 1794376454384,
-   "summary": "Funding Will Scale Finite State’s Autonomous Platform and International Expansion as Manufacturers Face a Surge of AI-Discovered Flaws and New Global Security Mandates Finite State, a leader in product security and software supply chain risk management, today announced a $27 million Series C funding round led by…",
-   "topics": [
-    "security",
-    "governance"
-   ],
-   "tags": [
-    "Supply chain"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a8ca65145e9a",
-   "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-   "url": "https://openai.com/index/jiostar-vijay-seshadri",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-11T00:00:00.000Z",
-   "firstSeen": 1794431630045,
-   "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2fe56f557e90",
-   "title": "Detecting sleeper agents hiding in AI model neurons",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-11-10T23:00:00.000Z",
-   "firstSeen": 1794376454384,
-   "summary": "Microsoft Research has released new threat research detailing how a capable agent model could be turned into a sleeper agent by editing fewer than ten neurons to inject a short payload; Microsoft Research has also found that this threat is detectable by frontier agents, which can identify anomalous weight edits.",
-   "topics": [
-    "security",
-    "research"
-   ],
-   "tags": [
-    "Microsoft",
-    "AI agents"
-   ],
-   "score": 25,
-   "action": false,
-   "also": [
-    {
-     "id": "b1f021ee0ba2",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "Microsoft Researchers Show AI Agents Can Be Backdoored by Editing Fewer Than 10 Neurons",
-     "url": "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
-     "published": "2026-11-11T07:21:05.000Z",
-     "firstSeen": 1794405610953,
-     "summary": "An AI model can be given a hidden backdoor by editing fewer than 10 of its rarely used neurons, without retraining the model, Microsoft researchers have shown. When a chosen trigger appears, the model outputs an attacker's command, which an agent using that model would run with the agent's own permissions. The…"
-    },
-    {
-     "id": "824c78a60fc5",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "Microsoft researchers demonstrate hidden backdoor technique for AI agents",
-     "url": "https://www.helpnetsecurity.com/2026/11/11/microsoft-hidden-ai-backdoors-lazarus/",
-     "published": "2026-11-11T10:55:54.000Z",
-     "firstSeen": 1794405610953,
-     "summary": "Microsoft researchers have demonstrated how small changes to an AI model can implant a hidden backdoor, causing an agent to execute an attacker’s command when a specific trigger appears. The technique, called Lazarus, requires no model retraining and allows the agent to behave normally during standard safety…"
-    },
-    {
-     "id": "ba20e8dcc333",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "Rewriting less than 10 neurons in an LLM can turn it into a sleeper backdoor",
-     "url": "https://www.csoonline.com/article/4247354/rewriting-less-than-10-neurons-in-an-llm-can-turn-it-into-a-sleeper-backdoor.html",
-     "published": "2026-11-11T12:28:03.000Z",
-     "firstSeen": 1794405610953,
-     "summary": "Microsoft researchers have found that rewriting fewer than 10 rarely used neurons in an open-weight AI model can turn any agent built on it into a sleeper backdoor that runs an attacker’s commands on cue, with no retraining required. Researchers from Microsoft Research and Microsoft Red Team described the technique…"
-    }
-   ]
-  },
-  {
-   "id": "5409efce0a16",
-   "title": "Lawmakers call for bipartisan approach to AI, quantum policy in next Congress",
-   "url": "https://www.nextgov.com/emerging-tech/2026/11/lawmakers-call-bipartisan-approach-ai-quantum-policy-next-congress/417164/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-11-10T22:35:00.000Z",
-   "firstSeen": 1794354036187,
-   "summary": "Republican Rep. Pat Harrigan of North Carolina said he expects political headwinds for emerging technologies, while Democratic Sen. Ben Ray Luján of New Mexico urged Congress to work together to sustain U.S. leadership in quantum.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9e5728852f45",
-   "title": "Railway breach leads to $740,000 in fraudulent AI charges",
-   "url": "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-10T22:20:19.000Z",
-   "firstSeen": 1794354036187,
-   "summary": "Cloud hosting provider Railway says hackers exploited vulnerabilities in its infrastructure to steal customer authentication secrets and generate approximately $740,000 in fraudulent AI usage, potentially exposing credentials for up to 100,000 workspaces.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 26,
-   "action": true,
-   "also": [
-    {
-     "id": "f5d8d393ff1a",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "Railway Says Stolen Customer AI Keys Led to $740,000 in Estimated Unauthorized Usage Charges",
-     "url": "https://thehackernews.com/2026/11/railway-says-stolen-customer-ai-keys.html",
-     "published": "2026-11-11T07:49:04.000Z",
-     "firstSeen": 1794405610953,
-     "summary": "AI provider keys that customers stored on Railway were stolen in an October breach and used to commit an estimated $740,000 in unauthorized spending, the platform-as-a-service provider said yesterday. It has promised to pay those charges itself when an AI provider will not refund them. The company builds and runs apps…"
-    }
-   ]
   },
   {
    "id": "3de04e6db3ca",
