@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-14T00:02:32.792Z",
+ "generatedAt": "2026-12-14T13:49:23.255Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 725,
-  "stories": 612,
-  "duplicatesMerged": 113
+  "sourcesOk": 42,
+  "fetched": 904,
+  "relevant": 734,
+  "stories": 620,
+  "duplicatesMerged": 114
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1064
+   "ms": 1288
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 88
+   "ms": 70
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 734
+   "ms": 698
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 772
+   "ms": 917
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 366
+   "ms": 438
   },
   {
    "id": "euractiv",
@@ -62,16 +62,15 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 605
+   "ms": 889
   },
   {
    "id": "edpb",
    "name": "EDPB",
    "url": "https://edpb.europa.eu/feed/news_en",
-   "ok": true,
-   "items": 10,
-   "kept": 9,
-   "ms": 1455
+   "ok": false,
+   "error": "UND_ERR_SOCKET",
+   "ms": 5847
   },
   {
    "id": "europarl",
@@ -80,7 +79,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 592
+   "ms": 761
   },
   {
    "id": "cnil",
@@ -89,7 +88,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 422
+   "ms": 884
   },
   {
    "id": "nist",
@@ -98,7 +97,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 67
+   "ms": 236
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +106,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 220
+   "ms": 120
   },
   {
    "id": "cisa",
@@ -116,7 +115,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 138
+   "ms": 178
   },
   {
    "id": "fedscoop",
@@ -125,7 +124,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 70
+   "ms": 119
   },
   {
    "id": "nextgov",
@@ -134,7 +133,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 188
+   "ms": 101
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +142,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 45
+   "ms": 50
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +150,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 149
+   "ms": 61
   },
   {
    "id": "verge-ai",
@@ -160,7 +159,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 132
+   "ms": 88
   },
   {
    "id": "ars-ai",
@@ -169,7 +168,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 260
+   "ms": 226
   },
   {
    "id": "wired-ai",
@@ -178,7 +177,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 232
+   "ms": 143
   },
   {
    "id": "guardian-ai",
@@ -186,7 +185,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 185
+   "ms": 103
   },
   {
    "id": "mittr-ai",
@@ -195,7 +194,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 210
+   "ms": 128
   },
   {
    "id": "register-ai",
@@ -204,7 +203,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 740
+   "ms": 661
   },
   {
    "id": "biometric",
@@ -213,7 +212,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 597
+   "ms": 443
   },
   {
    "id": "krebs",
@@ -222,7 +221,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 353
+   "ms": 156
   },
   {
    "id": "securityweek",
@@ -231,7 +230,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 299
+   "ms": 134
   },
   {
    "id": "wired-security",
@@ -240,7 +239,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 26
+   "ms": 21
   },
   {
    "id": "csoonline",
@@ -249,7 +248,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 214
+   "ms": 98
   },
   {
    "id": "infosecmag",
@@ -258,7 +257,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 389
+   "ms": 229
   },
   {
    "id": "helpnet",
@@ -267,7 +266,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 241
+   "ms": 84
   },
   {
    "id": "therecord",
@@ -276,7 +275,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 526
+   "ms": 225
   },
   {
    "id": "thehackernews",
@@ -285,7 +284,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 332
+   "ms": 221
   },
   {
    "id": "bleeping",
@@ -294,7 +293,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 164
+   "ms": 88
   },
   {
    "id": "darkreading",
@@ -303,7 +302,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 455
+   "ms": 885
   },
   {
    "id": "schneier",
@@ -312,7 +311,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 100
+   "ms": 83
   },
   {
    "id": "google-security",
@@ -321,7 +320,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 547
+   "ms": 317
   },
   {
    "id": "msft-security",
@@ -330,7 +329,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3186
+   "ms": 1111
   },
   {
    "id": "aws-security",
@@ -339,7 +338,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 212
+   "ms": 135
   },
   {
    "id": "unit42",
@@ -348,7 +347,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 248
+   "ms": 94
   },
   {
    "id": "trailofbits",
@@ -357,7 +356,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 745
+   "ms": 228
   },
   {
    "id": "embracethered",
@@ -366,7 +365,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 221
+   "ms": 95
   },
   {
    "id": "owasp-genai",
@@ -375,7 +374,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 102
+   "ms": 152
   },
   {
    "id": "willison-pi",
@@ -384,7 +383,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 180
+   "ms": 457
   },
   {
    "id": "csa",
@@ -393,7 +392,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 613
+   "ms": 529
   },
   {
    "id": "openai",
@@ -402,7 +401,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 300
+   "ms": 118
   },
   {
    "id": "deepmind",
@@ -411,7 +410,7 @@
    "ok": true,
    "items": 40,
    "kept": 11,
-   "ms": 290
+   "ms": 158
   },
   {
    "id": "huggingface",
@@ -420,10 +419,204 @@
    "ok": true,
    "items": 40,
    "kept": 33,
-   "ms": 91
+   "ms": 141
   }
  ],
  "items": [
+  {
+   "id": "f28d29af5d18",
+   "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2026-12-14T12:04:40.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3cf81021c262",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-14T11:03:06.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "Ransomware",
+    "China",
+    "AI agents",
+    "Vulnerability",
+    "Microsoft"
+   ],
+   "score": 27,
+   "action": false,
+   "also": [
+    {
+     "id": "b62752febeb8",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+     "published": "2026-12-14T12:18:45.000Z",
+     "firstSeen": 1797256163255,
+     "summary": "Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing…"
+    }
+   ]
+  },
+  {
+   "id": "ed982c73e3bb",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-14T09:26:25.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "94915c37bc71",
+   "title": "THE HACK: Sovereign cloud law splits groups",
+   "url": "https://www.rapporteur.com/news/the-hack-sovereign-cloud-law-splits-groups/",
+   "source": "Euractiv",
+   "sourceId": "euractiv",
+   "published": "2026-12-14T09:13:53.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "In today's edition: EDPS vote, digital tax row, AI abliteration",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "2d68a9e5f3b6",
+   "title": "Why blaming AI as ‘rogue’ is the wrong fix for AI security failures",
+   "url": "https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-14T09:00:00.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "The headlines around agentic AI incidents have been dramatic. Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched. A phrase like “going rogue” brings a certain vividness to the description. But “ rogue AI ” is the wrong diagnosis for the…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 23,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "dab3e3170db6",
+   "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-14T08:10:25.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "LiteLLM has raised $24.7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon. The funding comes as LiteLLM looks to expand its role in enterprise AI infrastructure, helping platform teams manage increasingly complex AI ecosystems…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "8e174079c74d",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-14T07:57:25.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Vulnerability"
+   ],
+   "score": 24,
+   "action": true,
+   "also": [
+    {
+     "id": "036a9cef7c2d",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
+     "url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+     "published": "2026-12-14T11:56:10.000Z",
+     "firstSeen": 1797256163255,
+     "summary": "Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including Anthropic’s Claude Code, OpenAI Codex, and Google’s Antigravity. The activity, uncovered by threat intelligence firm Lupovis, involves a malware…"
+    }
+   ]
+  },
+  {
+   "id": "1cc047dfa68f",
+   "title": "AiSOC: Open-source AI security operations center",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-14T07:00:23.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 20,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "bfa6723b1521",
+   "title": "ING Bank offers lessons in tailoring AI to security operations",
+   "url": "https://www.csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-14T06:15:36.000Z",
+   "firstSeen": 1797256163255,
+   "summary": "A senior security manager at ING Bank took to the stage at Black Hat Europe to offer lessons on the benefits and limitations of implementing AI for security operations in a large, regulated environment. Among ING Bank’s uses include applying AI-driven security analytics to email and web-upload data loss prevention, as…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
   {
    "id": "158fa35ae896",
    "title": "Claude users’ biggest request is AI safety",
@@ -12463,36 +12656,6 @@
    "score": 7,
    "action": false,
    "also": []
-  },
-  {
-   "id": "c8134f7618d1",
-   "title": "Beware the New AI-Fueled Ransomware Boom",
-   "url": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-14T13:00:00.000Z",
-   "firstSeen": 1794671007184,
-   "summary": "Fully automated ransomware hasn’t arrived—yet. But seemingly unsophisticated attackers are using AI tools to wreak havoc.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Ransomware"
-   ],
-   "score": 14,
-   "action": false,
-   "also": [
-    {
-     "id": "c8134f7618d1",
-     "source": "WIRED Security",
-     "sourceId": "wired-security",
-     "title": "Beware the New AI-Fueled Ransomware Boom",
-     "url": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
-     "published": "2026-11-14T13:00:00.000Z",
-     "firstSeen": 1794671007184,
-     "summary": "Fully automated ransomware hasn’t arrived—yet. But seemingly unsophisticated attackers are using AI tools to wreak havoc."
-    }
-   ]
   },
   {
    "id": "a61bf7f9f3f6",
