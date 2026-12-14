@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-13T08:07:13.294Z",
+ "generatedAt": "2026-12-14T00:02:32.792Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 914,
-  "relevant": 744,
-  "stories": 630,
-  "duplicatesMerged": 114
+  "relevant": 725,
+  "stories": 612,
+  "duplicatesMerged": 113
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1050
+   "ms": 1064
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 56
+   "ms": 88
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 673
+   "ms": 734
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 817
+   "ms": 772
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 359
+   "ms": 366
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 876
+   "ms": 605
   },
   {
    "id": "edpb",
@@ -70,8 +70,8 @@
    "url": "https://edpb.europa.eu/feed/news_en",
    "ok": true,
    "items": 10,
-   "kept": 10,
-   "ms": 1846
+   "kept": 9,
+   "ms": 1455
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 662
+   "ms": 592
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 964
+   "ms": 422
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 338
+   "ms": 67
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 85
+   "ms": 220
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 118
+   "ms": 138
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 106
+   "ms": 70
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 25,
    "kept": 25,
-   "ms": 113
+   "ms": 188
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 77
+   "ms": 45
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 81
+   "ms": 149
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 169
+   "ms": 132
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 216
+   "ms": 260
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 193
+   "ms": 232
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 131
+   "ms": 185
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 155
+   "ms": 210
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 718
+   "ms": 740
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 533
+   "ms": 597
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 235
+   "ms": 353
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 273
+   "ms": 299
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 242
+   "ms": 26
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 276
+   "ms": 214
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 427
+   "ms": 389
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 257
+   "ms": 241
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 347
+   "ms": 526
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 621
+   "ms": 332
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 310
+   "ms": 164
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 453
+   "ms": 455
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 209
+   "ms": 100
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 589
+   "ms": 547
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1155
+   "ms": 3186
   },
   {
    "id": "aws-security",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 121
+   "ms": 248
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 310
+   "ms": 745
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 77
+   "ms": 221
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 61
+   "ms": 102
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 96
+   "ms": 180
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 806
+   "ms": 613
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 99
+   "ms": 300
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 11,
-   "ms": 159
+   "ms": 290
   },
   {
    "id": "huggingface",
@@ -420,10 +420,50 @@
    "ok": true,
    "items": 40,
    "kept": 33,
-   "ms": 140
+   "ms": 91
   }
  ],
  "items": [
+  {
+   "id": "158fa35ae896",
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-13T19:33:17.000Z",
+   "firstSeen": 1797206552792,
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a23b358a64e7",
+   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+   "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-13T09:00:12.000Z",
+   "firstSeen": 1797206552792,
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows…",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Microsoft"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
   {
    "id": "7c92a7bef9e3",
    "title": "Researchers derailed AI cyberattacks with video games",
@@ -441,9 +481,20 @@
    "tags": [
     "AI agents"
    ],
-   "score": 17,
+   "score": 20,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "f9f5ca0a5328",
+     "source": "TechCrunch AI",
+     "sourceId": "techcrunch-ai",
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "published": "2026-12-13T15:00:00.000Z",
+     "firstSeen": 1797206552792,
+     "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    }
+   ]
   },
   {
    "id": "75853885d986",
@@ -3451,7 +3502,7 @@
    "sourceId": "darkreading",
    "published": "2026-12-04T18:15:04.000Z",
    "firstSeen": 1796515058335,
-   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
    "topics": [
     "security"
    ],
@@ -5064,13 +5115,13 @@
   },
   {
    "id": "f8cf4d05d334",
-   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
    "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
    "source": "Dark Reading",
    "sourceId": "darkreading",
    "published": "2026-12-01T21:09:18.000Z",
    "firstSeen": 1796219150763,
-   "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+   "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
    "topics": [
     "security"
    ],
@@ -12444,42 +12495,6 @@
    ]
   },
   {
-   "id": "4261c90d2cdb",
-   "title": "IRS eyes agentic AI tool to help staffers process potential fraud cases",
-   "url": "https://fedscoop.com/irs-identity-theft-fraud-fighting-agentic-ai-tool/",
-   "source": "FedScoop",
-   "sourceId": "fedscoop",
-   "published": "2026-11-13T23:24:03.000Z",
-   "firstSeen": 1794620432441,
-   "summary": "An official with the IRS’s Taxpayer Service Division said the agency is piloting a tool to help workers with “rote” tasks after possible fraud cases are flagged.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1b46049ddf39",
-   "title": "As Test Takers Turn to AI, Exam Security Plays Catch-Up",
-   "url": "https://www.darkreading.com/cybersecurity-operations/test-takers-ai-exam-security-catch-up",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-13T22:27:00.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "It's hard to detect whether someone is using artificial intelligence to cheat on IT certification exams, but new tools and processes are emerging to boost trust.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "a61bf7f9f3f6",
    "title": "What the choice between Chuck Schumer and Chris Van Hollen for Senate leader is all about | Bernie Sanders",
    "url": "https://www.theguardian.com/commentisfree/2026/nov/13/chuck-schumer-chris-van-hollen-senate-leader",
@@ -12499,252 +12514,6 @@
    "also": []
   },
   {
-   "id": "2bffbfa0da23",
-   "title": "Amazon Threat Intelligence observes threat actors running cybercrime campaigns with ARTEX AI agents",
-   "url": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-13T20:26:42.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "From Oct. 3 to Nov. 5, 2026, Amazon’s MadPot, a globally distributed network of decoy threat sensors, captured requests from AI agents that included operating memory from offensive campaigns that threat actors ran on ARTEX, an open-source agentic AI penetration testing framework. The ARTEX agents sent these requests…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "65a98957f0b3",
-   "title": "ArcticRAT Cybercrime Gang Profiles Victim Finances With AI",
-   "url": "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-13T20:20:27.000Z",
-   "firstSeen": 1794620432441,
-   "summary": "The Android malware has expanded from focusing on cryptocurrency theft to full device control, and the attackers have added advanced analysis of stolen information.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4234d13a6d41",
-   "title": "Microsoft 365 Crawls Back to Life After a 24-Hour Outage",
-   "url": "https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-13T19:08:57.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "The company says a bad update—not a cyberattack or AI—caused its servers around the world to crash.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 9,
-   "action": false,
-   "also": [
-    {
-     "id": "4234d13a6d41",
-     "source": "WIRED Security",
-     "sourceId": "wired-security",
-     "title": "Microsoft 365 Crawls Back to Life After a 24-Hour Outage",
-     "url": "https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage/",
-     "published": "2026-11-13T19:08:57.000Z",
-     "firstSeen": 1794604942068,
-     "summary": "The company says a bad update—not a cyberattack or AI—caused its servers around the world to crash."
-    }
-   ]
-  },
-  {
-   "id": "bb7289e21e7b",
-   "title": "How AI is changing the nature of cyberattacks",
-   "url": "https://www.csoonline.com/article/4248553/how-ai-is-changing-the-nature-of-cyberattacks.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-13T19:02:39.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "AI may be helping cyberattackers increase the speed and scale of their operations, but it is not yet changing their core objectives or the techniques they employ as part of their attack chains. Phishing, malware, and vulnerability exploitation remain the main techniques in play even as abuse of AI tools has made…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Phishing",
-    "Vulnerability"
-   ],
-   "score": 22,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "55bb022add7f",
-   "title": "Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!",
-   "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-13T18:40:30.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "New research shows the most advanced AI models from China were trained on banned Nvidia chips.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "China"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a17e16c60ac0",
-   "title": "With Mythos, a Fable as Old as Time",
-   "url": "https://www.lawfaremedia.org/article/with-mythos--a-fable-as-old-as-time",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-13T18:01:13.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "Recent AI testing failures at frontier labs weren’t models outsmarting their keepers, but faulty testing environments preventable by years-old cybersecurity standards. To prevent this, Congress could plausibly institute an incident-reporting regime.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b23027d60f99",
-   "title": "ChatGPT Wallet lets agents pay without seeing your card number",
-   "url": "https://www.helpnetsecurity.com/2026/11/13/openai-chatgpt-wallet/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-13T16:15:25.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "OpenAI began rolling out ChatGPT Wallet, which lets ChatGPT agents pay for purchases with a stand-in card number, so the user’s card details are not shared with the agent or the merchant. OpenAI built it with American Express, Mastercard, and Visa. It runs inside dots, where a user’s dot completes the purchase on…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9da2f6ab2cf3",
-   "title": "In Other News: New CISA Director Nominee, Connected Car Hacking, Baker Tilly Data Breach",
-   "url": "https://www.securityweek.com/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-13T15:20:00.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "Noteworthy stories that might have slipped under the radar: Siemens details security advisory policy, OpenAI Codex backdoor risk, Microsoft warns of model weight backdoors.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "Microsoft",
-    "USA"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2f4789ead424",
-   "title": "How one AI agent exposed five critical enterprise security gaps",
-   "url": "https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-13T15:01:11.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "An AI agent built to automate invoice processing could be manipulated into changing vendor bank details through a malicious email, without triggering traditional security alerts. Token Security examines five critical AI agent security gaps and shares practical guidance from industry security leaders on preventing them.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b24c780b3904",
-   "title": "FBI Says North Korean Hackers Stole Over $400 Million in Crypto Using Deepfake Video Calls",
-   "url": "https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-13T14:28:58.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "The U.S. Federal Bureau of Investigation (FBI) has established that threat actors tied to the Democratic People's Republic of Korea (DPRK aka North Korea) have stolen more than $400 million worth of cryptocurrency as part of a social engineering scheme codenamed FaceStealer in the last 18 months. As part of a…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Deepfakes",
-    "USA"
-   ],
-   "score": 18,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "50b11c7d2877",
-   "title": "Lawfare Daily: Aya Ibrahim on Progressive Priorities for the New Democratic Congress, November 13",
-   "url": "https://www.lawfaremedia.org/article/lawfare-daily--aya-ibrahim-on-progressive-priorities-for-the-new-democratic-congress--november-13",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-13T14:00:06.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "In this episode of the Security Economics podcast series, Peter Harrell and Aya Ibrahim discuss the agenda for the next Congress, AI regulation, and U.S.-China policy.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "USA",
-    "China"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e3da7558ca71",
-   "title": "Hackers' Overreliance on AI Can Result in Weaker Cyber-Attacks, Proofpoint Researcher Says",
-   "url": "https://www.infosecurity-magazine.com/news/hackers-ai-weaker-cyber-attacks/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-13T13:45:00.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "Proofpoint’s Selena Larson notes that threat actors’ reliance on AI has led to lots of mistakes being made, with little evidence of increased sophistication",
-   "topics": [
-    "security",
-    "research",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 20,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "c2a3cfd87767",
    "title": "Prohibited AI Practices under the AI Act",
    "url": "https://artificialintelligenceact.eu/prohibited-ai-practices-under-the-ai-act/",
@@ -12760,135 +12529,6 @@
     "EU AI Act"
    ],
    "score": 23,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1ac4dace36af",
-   "title": "Record number of cyber incidents reported to UK privacy regulator",
-   "url": "https://therecord.media/record-number-of-cyber-incidents-reported-to-uk-regulator",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-13T12:47:00.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "British organizations have reported a record number of cyber incidents to the country’s data protection regulator this year, as cybersecurity firms blame data extortion and artificial intelligence for a surge in attacks.",
-   "topics": [
-    "regulation",
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Privacy",
-    "UK"
-   ],
-   "score": 17,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "58486af0bdeb",
-   "title": "AI Doesn’t Have to Go Rogue to Break the World",
-   "url": "https://www.schneier.com/blog/archives/2026/11/ai-doesnt-have-to-go-rogue-to-break-the-world.html",
-   "source": "Schneier on Security",
-   "sourceId": "schneier",
-   "published": "2026-11-13T12:03:30.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "This essay is adapted from a keynote speech delivered at the DEF CON 34 conference in Las Vegas on August 7, 2026. The essay originally appeared in CyberScoop. I want to talk about AI hacking. There are three aspects: people hacking AI systems, people using AI to hack other systems, and AIs hacking systems on their…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "331428040f54",
-   "title": "When an AI Agent Goes Wrong, Can You Stop It?",
-   "url": "https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-13T11:52:31.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "Suppose an AI agent is asked to sort support tickets and look up account details. A ticket contains instructions that lead the agent to export records to an unfamiliar destination. The agent can make the request because its identity has access to the records and its connected tools allow the action. That kind of…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5d541b0d6ae3",
-   "title": "OpenAI Unveils Daybreak Red Team, Defense Factory Security Tools",
-   "url": "https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-13T09:21:01.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "Daybreak Red Team pentests web applications with AI agents, while Defense Factory investigates security findings and prepares patches.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "OpenAI",
-    "Vulnerability"
-   ],
-   "score": 16,
-   "action": false,
-   "also": [
-    {
-     "id": "fd5a8668f930",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "OpenAI’s Daybreak brings AI agents to security testing and vulnerability fixes",
-     "url": "https://www.helpnetsecurity.com/2026/11/13/openai-daybreak-vulnerability-remediation-red-team-defense-factory-agents/",
-     "published": "2026-11-13T09:31:07.000Z",
-     "firstSeen": 1794581456096,
-     "summary": "OpenAI is bringing AI agents into more of the software security process with Daybreak, pairing web application penetration testing with tools that investigate vulnerabilities and develop fixes. The two offerings, Red Team and Defense Factory, connect the work of finding security weaknesses with patching and retesting…"
-    }
-   ]
-  },
-  {
-   "id": "052038c80999",
-   "title": "AI Set to Revolutionize Ransomware Following “Stagnant” Few Years",
-   "url": "https://www.infosecurity-magazine.com/news/ai-revolutionize-ransomware/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-13T09:15:00.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "TrendAI’s Bob McArdle said ransomware techniques will change significantly in the next year, with AI making attacks more dangerous and profitable",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Ransomware"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "bf222ab79363",
-   "title": "An AI kill switch isn’t enough. Build a fallback plan",
-   "url": "https://www.csoonline.com/article/4247929/an-ai-kill-switch-isnt-enough-build-a-fallback-plan.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-13T09:00:00.000Z",
-   "firstSeen": 1794581456096,
-   "summary": "On the morning of Sept. 3, ChatGPT, Claude and Grok all went down within a few hours of one another. OpenAI blamed a routing error, Anthropic cited an infrastructure issue and xAI gave no cause. Service was back by early afternoon, and most of the coverage focused on people who couldn’t write, code or research for a…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "score": 4,
    "action": false,
    "also": []
   },
