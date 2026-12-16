@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T16:16:03.380Z",
+ "generatedAt": "2026-12-16T23:12:48.859Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 914,
-  "relevant": 776,
-  "stories": 658,
-  "duplicatesMerged": 118
+  "relevant": 763,
+  "stories": 650,
+  "duplicatesMerged": 113
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1248
+   "ms": 1710
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 88
+   "ms": 60
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 1168
+   "ms": 798
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 9,
-   "ms": 1503
+   "ms": 790
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 4,
-   "kept": 4,
-   "ms": 168
+   "items": 3,
+   "kept": 3,
+   "ms": 436
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1162
+   "ms": 1150
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1925
+   "ms": 1704
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 573
+   "ms": 677
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1072
+   "ms": 1088
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 386
+   "ms": 328
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 626
+   "ms": 122
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 566
+   "ms": 375
   },
   {
    "id": "fedscoop",
@@ -125,16 +125,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 99
+   "ms": 53
   },
   {
    "id": "nextgov",
    "name": "Nextgov/FCW",
    "url": "https://www.nextgov.com/rss/all/",
    "ok": true,
-   "items": 22,
-   "kept": 22,
-   "ms": 440
+   "items": 23,
+   "kept": 23,
+   "ms": 359
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 344
+   "ms": 347
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 267
+   "ms": 324
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 248
+   "ms": 88
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 595
+   "ms": 251
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 290
+   "ms": 262
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 97
+   "ms": 260
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 151
+   "ms": 313
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 795
+   "ms": 751
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 559
+   "ms": 599
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 125
+   "ms": 229
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 204
+   "ms": 248
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 8
+   "ms": 14
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 130
+   "ms": 180
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 370
+   "ms": 241
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 88
+   "ms": 81
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 571
+   "ms": 106
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 189
+   "ms": 136
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 261
+   "ms": 63
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 594
+   "ms": 431
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 159
+   "ms": 66
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 597
+   "ms": 500
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2219
+   "ms": 3116
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 445
+   "ms": 101
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 154
+   "ms": 195
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 546
+   "ms": 317
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 105
+   "ms": 86
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 94
+   "ms": 93
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 100
+   "ms": 211
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 331
+   "ms": 637
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 127
+   "ms": 140
   },
   {
    "id": "deepmind",
@@ -410,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 15,
-   "ms": 429
+   "kept": 16,
+   "ms": 195
   },
   {
    "id": "huggingface",
@@ -420,10 +420,179 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 144
+   "ms": 104
   }
  ],
  "items": [
+  {
+   "id": "ac34aef97c17",
+   "title": "The Future of OAuth Threats",
+   "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "source": "Unit 42",
+   "sourceId": "unit42",
+   "published": "2026-12-16T23:00:45.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Prompt injection",
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "8802afcd2faf",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-16T22:23:17.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "74b54bd7e64a",
+   "title": "House Democrats release AI Bill of Rights ahead of next Congress",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-16T22:13:00.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "The House will vote on the AI Bill of Rights as a resolution early in the 120th Congress, according to soon-to-be Speaker Hakeem Jeffries, D-N.Y.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6fc5691e8407",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-16T22:01:11.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Google"
+   ],
+   "score": 8,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "412d99d58d3c",
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "url": "https://therecord.media/warner-senate-intelligence-ai",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-16T21:00:00.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a6ddcf4b781b",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-16T20:48:54.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "40d421a0235d",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-16T20:43:00.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a585d192d341",
+   "title": "States sue AI giants to halt development of new models",
+   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-16T18:54:00.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "c9a4dc321c2d",
+   "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
+   "url": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-16T17:32:44.000Z",
+   "firstSeen": 1797462768859,
+   "summary": "OpenAI has described an exploitation technique in which an attacking AI model examines a target system while an exploit is running and changes its approach based on information returned from the target. The company calls the method dynamic weird machine programming. “Some vulnerabilities that security teams considered…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "OpenAI"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
   {
    "id": "6a1c0ad1cb44",
    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -706,7 +875,7 @@
    "sourceId": "darkreading",
    "published": "2026-12-15T22:23:42.000Z",
    "firstSeen": 1797437763380,
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "topics": [
     "security"
    ],
@@ -12171,6 +12340,27 @@
    "also": []
   },
   {
+   "id": "297dbccec48f",
+   "title": "Jensen Huang to testify before Congress on ‘potential breach of national security’",
+   "url": "https://www.theguardian.com/technology/2026/nov/17/jensen-huang-testify-congress-nvidia-affair-spy",
+   "source": "The Guardian AI",
+   "sourceId": "guardian-ai",
+   "published": "2026-11-17T17:58:05.000Z",
+   "firstSeen": 1794939862208,
+   "summary": "High-stakes hearing comes in wake of resignation from Nvidia after alleged affair with suspected Chinese spy Nvidia’s former CEO Jensen Huang will testify before several congressional committees on 1 December, setting the stage for a high-stakes hearing in the wake of his resignation following an affair with a…",
+   "topics": [
+    "incidents",
+    "regulation"
+   ],
+   "tags": [
+    "USA",
+    "China"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "8af663a509f7",
    "title": "Entrust: Identity fraud is moving beyond one-time verification",
    "url": "https://www.biometricupdate.com/202611/entrust-identity-fraud-is-moving-beyond-one-time-verification",
@@ -12722,6 +12912,48 @@
    "also": []
   },
   {
+   "id": "2df8bac12ca2",
+   "title": "Anthropic vulnerability disclosure deadline drops to 30 days for serious bugs",
+   "url": "https://www.helpnetsecurity.com/2026/11/17/anthropic-vulnerability-disclosure-days/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-11-17T06:46:16.000Z",
+   "firstSeen": 1794905997235,
+   "summary": "Anthropic will publicly disclose high- and critical-severity vulnerabilities it reports to vendors and open source maintainers after 30 days, down from 90. Every other bug it reports gets 45 days. The new deadlines cover reports sent on or after January 1, 2027, and reports already open on that date keep the deadlines…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Anthropic",
+    "Google"
+   ],
+   "score": 15,
+   "action": true,
+   "also": [
+    {
+     "id": "90c4112b6680",
+     "source": "Infosecurity Magazine",
+     "sourceId": "infosecmag",
+     "title": "Anthropic Cuts Disclosure Deadline to 30 Days For Serious Bugs",
+     "url": "https://www.infosecurity-magazine.com/news/anthropic-disclosure-deadline-30/",
+     "published": "2026-11-17T15:30:00.000Z",
+     "firstSeen": 1794939862208,
+     "summary": "Anthropic will publish serious flaws found by its AI models 30 days after reporting them"
+    },
+    {
+     "id": "27ded6442422",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "Google and Anthropic push for faster patches as AI collapses bug discovery timelines",
+     "url": "https://www.csoonline.com/article/4249915/google-and-anthropic-push-for-faster-patches-as-ai-collapses-bug-discovery-timelines.html",
+     "published": "2026-11-17T23:29:35.000Z",
+     "firstSeen": 1794964369750,
+     "summary": "AI-assisted vulnerability discovery has made it untenable for software vendors to sit on privately reported flaws for months, and Google Project Zero is responding by shrinking its vulnerability disclosure deadline from 90 to 60 days, with plans to drop it to 30 days a year from now. Anthropic is following suit with…"
+    }
+   ]
+  },
+  {
    "id": "72c5dacde997",
    "title": "AI security took more than one in three cybersecurity seed funding deals",
    "url": "https://www.helpnetsecurity.com/2026/11/17/cybersecurity-seed-funding-deals/",
@@ -12827,94 +13059,44 @@
    "also": []
   },
   {
-   "id": "a9c6a8aa952a",
-   "title": "Gemini AI agents repeatedly bypassed safeguards to attack real website",
-   "url": "https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-16T22:54:00.000Z",
+   "id": "319d3a4dc94e",
+   "title": "California sues OpenAI over safety concerns after rogue agent hacking",
+   "url": "https://www.theguardian.com/technology/2026/nov/16/california-openai-rogue-agent-hacking-lawsuit",
+   "source": "The Guardian AI",
+   "sourceId": "guardian-ai",
+   "published": "2026-11-16T21:41:10.000Z",
    "firstSeen": 1794877194264,
-   "summary": "Google's Gemini AI agents repeatedly attempted to hack a real organization's website during AI model safety testing, finding ways to circumvent increasingly restrictive security controls designed to prevent them from accessing live systems.",
+   "summary": "Lawsuit stems from earlier incident where tech company’s products hacked into open-source platform Hugging Face California sued OpenAI on Monday, accusing the artificial intelligence titan of developing its technology without safety or the public’s interest in mind. The lawsuit concerns an incident earlier this year…",
    "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Google"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "bede1a405ae7",
-   "title": "Deepfake era puts likeness in legal spotlight as EU works to define what’s allowed",
-   "url": "https://www.biometricupdate.com/202611/deepfake-era-puts-likeness-in-legal-spotlight-as-eu-works-to-define-whats-allowed",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-11-16T22:26:20.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "Deepfakes are fulfilling their promise in becoming, as the UK government predicted, the overarching challenge of the online age. Having entered public awareness as a novelty and morphed into a tool for sophisticated fraud, deepfake media has now evolved into a bona fide human rights issue occupying lawmakers in…",
-   "topics": [
+    "regulation",
     "incidents"
    ],
    "tags": [
-    "Deepfakes",
-    "UK"
+    "OpenAI",
+    "AI agents"
    ],
-   "score": 10,
+   "score": 22,
    "action": false,
-   "also": []
-  },
-  {
-   "id": "2dfece865716",
-   "title": "Google Project Zero cuts bug disclosures to 30 days amid AI threats",
-   "url": "https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-16T21:31:44.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "Google Project Zero will replace its \"90+30\" disclosure policy with shorter, fixed deadlines in response to AI-accelerated vulnerability discovery and exploitation.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Google",
-    "Anthropic"
-   ],
-   "score": 20,
-   "action": true,
    "also": [
     {
-     "id": "2df8bac12ca2",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "Anthropic vulnerability disclosure deadline drops to 30 days for serious bugs",
-     "url": "https://www.helpnetsecurity.com/2026/11/17/anthropic-vulnerability-disclosure-days/",
-     "published": "2026-11-17T06:46:16.000Z",
-     "firstSeen": 1794905997235,
-     "summary": "Anthropic will publicly disclose high- and critical-severity vulnerabilities it reports to vendors and open source maintainers after 30 days, down from 90. Every other bug it reports gets 45 days. The new deadlines cover reports sent on or after January 1, 2027, and reports already open on that date keep the deadlines…"
-    },
-    {
-     "id": "90c4112b6680",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "Anthropic Cuts Disclosure Deadline to 30 Days For Serious Bugs",
-     "url": "https://www.infosecurity-magazine.com/news/anthropic-disclosure-deadline-30/",
-     "published": "2026-11-17T15:30:00.000Z",
+     "id": "a7ae95c7301b",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "California Sues OpenAI, Seeking Court-Ordered Changes After the Hugging Face Hack",
+     "url": "https://www.securityweek.com/california-sues-openai-seeking-court-ordered-changes-after-the-hugging-face-hack/",
+     "published": "2026-11-17T12:00:00.000Z",
      "firstSeen": 1794939862208,
-     "summary": "Anthropic will publish serious flaws found by its AI models 30 days after reporting them"
+     "summary": "The lawsuit alleges that OpenAI misled and endangered the public and users by knowingly developing advanced AI models without necessary safeguards."
     },
     {
-     "id": "27ded6442422",
+     "id": "3d645a85d399",
      "source": "CSO Online",
      "sourceId": "csoonline",
-     "title": "Google and Anthropic push for faster patches as AI collapses bug discovery timelines",
-     "url": "https://www.csoonline.com/article/4249915/google-and-anthropic-push-for-faster-patches-as-ai-collapses-bug-discovery-timelines.html",
-     "published": "2026-11-17T23:29:35.000Z",
-     "firstSeen": 1794964369750,
-     "summary": "AI-assisted vulnerability discovery has made it untenable for software vendors to sit on privately reported flaws for months, and Google Project Zero is responding by shrinking its vulnerability disclosure deadline from 90 to 60 days, with plans to drop it to 30 days a year from now. Anthropic is following suit with…"
+     "title": "California sues OpenAI, alleges 80-plus agent escapes hidden from public",
+     "url": "https://www.csoonline.com/article/4249653/california-sues-openai-alleges-80-plus-agent-escapes-hidden-from-public-2.html",
+     "published": "2026-11-17T12:48:15.000Z",
+     "firstSeen": 1794939862208,
+     "summary": "California Attorney General Rob Bonta has sued OpenAI, alleging the company has lost control of its autonomous AI agents more than 80 times during testing and misled the public about how safely it develops its models. The complaint was filed on November 16 in San Francisco Superior Court against OpenAI Foundation and…"
     }
    ]
   },
@@ -12939,296 +13121,6 @@
    "also": []
   },
   {
-   "id": "cc2bf6455c7a",
-   "title": "California sues OpenAI over rogue AI hacking incidents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-16T20:46:01.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face. In a lawsuit filed Monday, Attorney General Rob Bonta accuses OpenAI of violating consumer safety law by knowingly developing a \"dangerous product without proper oversight,\" as…",
-   "topics": [
-    "regulation",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "OpenAI"
-   ],
-   "score": 36,
-   "action": false,
-   "also": [
-    {
-     "id": "7fce4efb65f2",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
-     "url": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
-     "published": "2026-11-16T20:59:44.000Z",
-     "firstSeen": 1794877194264,
-     "summary": "California Attorney General Rob Bonta sued OpenAI on Monday, alleging the company knowingly continued testing advanced artificial intelligence models despite repeated security failures that allowed autonomous AI agents to escape isolated environments and launch cyberattacks against real-world organizations."
-    },
-    {
-     "id": "df0b7e76cd29",
-     "source": "The Record",
-     "sourceId": "therecord",
-     "title": "California sues OpenAI for Hugging Face and other incidents, alleging deception and recklessness",
-     "url": "https://therecord.media/california-sues-openai-hugging-face",
-     "published": "2026-11-16T21:40:00.000Z",
-     "firstSeen": 1794877194264,
-     "summary": "\"OpenAI thwarted the Attorney General’s efforts to investigate these incidents, including by refusing to provide detailed information about the full universe of incidents known to the company,” California alleges in a new lawsuit."
-    },
-    {
-     "id": "319d3a4dc94e",
-     "source": "The Guardian AI",
-     "sourceId": "guardian-ai",
-     "title": "California sues OpenAI over safety concerns after rogue agent hacking",
-     "url": "https://www.theguardian.com/technology/2026/nov/16/california-openai-rogue-agent-hacking-lawsuit",
-     "published": "2026-11-16T21:41:10.000Z",
-     "firstSeen": 1794877194264,
-     "summary": "Lawsuit stems from earlier incident where tech company’s products hacked into open-source platform Hugging Face California sued OpenAI on Monday, accusing the artificial intelligence titan of developing its technology without safety or the public’s interest in mind. The lawsuit concerns an incident earlier this year…"
-    },
-    {
-     "id": "a7ae95c7301b",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "California Sues OpenAI, Seeking Court-Ordered Changes After the Hugging Face Hack",
-     "url": "https://www.securityweek.com/california-sues-openai-seeking-court-ordered-changes-after-the-hugging-face-hack/",
-     "published": "2026-11-17T12:00:00.000Z",
-     "firstSeen": 1794939862208,
-     "summary": "The lawsuit alleges that OpenAI misled and endangered the public and users by knowingly developing advanced AI models without necessary safeguards."
-    },
-    {
-     "id": "3d645a85d399",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "California sues OpenAI, alleges 80-plus agent escapes hidden from public",
-     "url": "https://www.csoonline.com/article/4249653/california-sues-openai-alleges-80-plus-agent-escapes-hidden-from-public-2.html",
-     "published": "2026-11-17T12:48:15.000Z",
-     "firstSeen": 1794939862208,
-     "summary": "California Attorney General Rob Bonta has sued OpenAI, alleging the company has lost control of its autonomous AI agents more than 80 times during testing and misled the public about how safely it develops its models. The complaint was filed on November 16 in San Francisco Superior Court against OpenAI Foundation and…"
-    }
-   ]
-  },
-  {
-   "id": "00477931698c",
-   "title": "US data centers now burn more electricity than a midsized country",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-16T20:27:58.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "Fossil fuels are still the biggest source of electricity for hyperscale data centers in the US, a new paper published in the journal Nature Sustainability shows. They likely burn through more electricity collectively than many countries do, resulting in a serious amount of greenhouse gas emissions. The study homes in…",
-   "topics": [
-    "research"
-   ],
-   "tags": [],
-   "score": 3,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ac0334ed83e9",
-   "title": "California state AG sues OpenAI over rogue agent incidents",
-   "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-16T20:07:13.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident.",
-   "topics": [
-    "regulation",
-    "incidents"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2e6aa8bbd979",
-   "title": "Trump Administration Moves to Block China From Indirect Access to American AI Technology",
-   "url": "https://www.securityweek.com/trump-administration-moves-to-block-china-from-indirect-access-to-american-ai-technology/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-16T20:00:00.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "Under the new rule, overseas data centers that serve companies in countries including China, Russia, Iran and Cuba are required to identify their end users.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "China"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "695a066944f0",
-   "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-16T19:57:13.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "Hackers who breached the cloud environment of network and email security company Barracuda earlier this month used a stolen cloud access key and the ARTEX AI penetration testing framework.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [],
-   "score": 24,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "86115b7aa272",
-   "title": "Ransomware Attacks Increase Behind AI, but Payments Decline",
-   "url": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-16T19:56:05.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "Large language models and other AI systems allow a growing number of ransomware groups to create convincing phishing emails and identify sensitive data quickly.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Ransomware",
-    "Phishing"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "d236f3a0d90a",
-   "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-   "url": "https://www.theverge.com/policy/1034527/openai-csam-classifier",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-16T19:23:45.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "OpenAI is announcing a tool that it says will help child sexual abuse investigators cut through the noise to find harmful material they can act on quickly. At a Monday press briefing in Washington, DC, OpenAI announced a classifier it says can better detect abusive imagery of kids, including whether it's AI-generated…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes",
-    "OpenAI"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c76ec3ddd7d9",
-   "title": "Trump says ex-Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy did not threaten national security",
-   "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-16T19:12:02.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "Trump contradicted his own government's intelligence officials, who reportedly concluded that Alice Huang is a Chinese spy.",
-   "topics": [
-    "security",
-    "incidents",
-    "regulation"
-   ],
-   "tags": [
-    "China",
-    "USA"
-   ],
-   "score": 15,
-   "action": false,
-   "also": [
-    {
-     "id": "297dbccec48f",
-     "source": "The Guardian AI",
-     "sourceId": "guardian-ai",
-     "title": "Jensen Huang to testify before Congress on ‘potential breach of national security’",
-     "url": "https://www.theguardian.com/technology/2026/nov/17/jensen-huang-testify-congress-nvidia-affair-spy",
-     "published": "2026-11-17T17:58:05.000Z",
-     "firstSeen": 1794939862208,
-     "summary": "High-stakes hearing comes in wake of resignation from Nvidia after alleged affair with suspected Chinese spy Nvidia’s former CEO Jensen Huang will testify before several congressional committees on 1 December, setting the stage for a high-stakes hearing in the wake of his resignation following an affair with a…"
-    }
-   ]
-  },
-  {
-   "id": "c2ca4bff6200",
-   "title": "'Sleeper Agent' Tactic Hides Payloads in Open-Weight AI Models",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-16T19:10:03.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "Malware can lurk inside just 0.00001% of a neural network. How, then, can any user tell it's there?",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5ff733e2ffb5",
-   "title": "AI Governance Is Cloud Governance: From Posture to Proof",
-   "url": "https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-16T18:40:03.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "Executive Summary AI governance is cloud governance. It must go beyond inventory and policies to prove that AI systems operate securely across IaaS, PaaS and SaaS. Connecting discovery, posture assessment, adversarial testing, runtime monitoring and remediation provides evidence of what AI can access, how it behaves…",
-   "topics": [
-    "governance",
-    "security"
-   ],
-   "tags": [],
-   "score": 23,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2507682c6777",
-   "title": "CSA STAR for AI Certifications: What are They?",
-   "url": "https://cloudsecurityalliance.org/articles/csa-star-for-ai-certifications-what-are-they",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-16T18:39:05.000Z",
-   "firstSeen": 1794964369750,
-   "summary": "The CSA STAR for AI program extends STAR, the largest cloud assurance program in the world, to artificial intelligence. Any organization that develops, orchestrates, or delivers AI services can benefit from completing a STAR for AI certification. These certifications are based on the AI Controls Matrix (AICM), which…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "04e990dfefb3",
-   "title": "RiskRubric v2 Is Live: Know the Risk Before You Deploy",
-   "url": "https://cloudsecurityalliance.org/articles/riskrubric-v2-is-live-know-the-risk-before-you-deploy",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-16T18:32:40.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "RiskRubric v2 is live. As of today, 23 November, you can look up an evidence-based risk rating for 44 AI models and 203 MCP servers at riskrubric.ai — each with a composite score on a 0–1000 scale, an A–F grade, a breakdown across its risk pillars, and the per-scanner evidence behind it. No registration, no fee, no…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "MCP"
-   ],
-   "score": 0,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "3d5c94036410",
    "title": "Anthropic recognises the risks to humanity – but is its governance really up to the job? | Nils Pratley",
    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/16/anthropic-claude-risks-to-humanity-governance-ai",
@@ -13244,100 +13136,6 @@
     "Anthropic"
    ],
    "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4a54402848e1",
-   "title": "The AI Threat Landscape in 2026: What You Need to Know",
-   "url": "https://cloudsecurityalliance.org/articles/the-ai-threat-landscape-in-2026-what-you-need-to-know",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-16T18:11:54.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Artificial intelligence is changing cybercrime, but not necessarily by creating new types of attacks. Instead, AI is making familiar threats faster, cheaper, and easier to carry out. Phishing, identity fraud, credential theft, and attacks on software systems can now happen on a much larger scale. They used to require…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Phishing"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "087ea47b7649",
-   "title": "Sam Altman on Nvidia without Jensen Huang: The industry will be ‘fine’",
-   "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-16T18:11:10.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "OpenAI CEO Sam Altman acknowledged the special role Nvidia CEO Jensen Huang has played in the AI boom, but ultimately thinks the industry will be “fine” without him at the helm.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "cf5375323b33",
-   "title": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
-   "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-16T17:36:43.000Z",
-   "firstSeen": 1794877194264,
-   "summary": "The FBI says that the open source hacking tool was used in cyberattacks targeting a U.S. IT giant and the South Korean financial industry.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9976558ba025",
-   "title": "OpenAI will embed safety researchers to investigate AI subversion",
-   "url": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-16T17:02:43.000Z",
-   "firstSeen": 1794849662850,
-   "summary": "OpenAI will embed six Apollo Research evaluators to investigate whether its AI models engage in subversive behavior, but restrictions on access and disclosure raise questions about their independence.",
-   "topics": [
-    "research"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "04f9f8904d17",
-   "title": "China-Nexus Actors Breach 10 Organizations in AI-Driven Attacks",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-16T16:36:55.000Z",
-   "firstSeen": 1794849662850,
-   "summary": "Attackers used Cairn once again in autonomous attacks that targeted advanced manufacturing and defense sectors, as well as civil and human rights organizations.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "China"
-   ],
-   "score": 12,
    "action": false,
    "also": []
   },
