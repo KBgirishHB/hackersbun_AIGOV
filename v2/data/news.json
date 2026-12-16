@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-15T11:19:06.017Z",
+ "generatedAt": "2026-12-16T05:11:30.798Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 915,
-  "relevant": 750,
-  "stories": 636,
-  "duplicatesMerged": 114
+  "fetched": 917,
+  "relevant": 779,
+  "stories": 658,
+  "duplicatesMerged": 121
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1005
+   "ms": 1190
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 67
+   "ms": 107
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 651
+   "ms": 736
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 661
+   "ms": 1130
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 3,
-   "kept": 3,
-   "ms": 237
+   "items": 5,
+   "kept": 5,
+   "ms": 315
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 579
+   "ms": 1133
   },
   {
    "id": "edpb",
@@ -70,8 +70,8 @@
    "url": "https://edpb.europa.eu/feed/news_en",
    "ok": true,
    "items": 10,
-   "kept": 9,
-   "ms": 1248
+   "kept": 10,
+   "ms": 2295
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 384
+   "ms": 616
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 399
+   "ms": 1022
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 208
+   "ms": 415
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 180
+   "ms": 509
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 112
+   "ms": 386
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 126
+   "ms": 427
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 89
+   "ms": 268
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 66
+   "ms": 86
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 135
+   "ms": 214
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 141
+   "ms": 148
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 225
+   "ms": 396
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 191
+   "ms": 222
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 192
+   "ms": 300
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 199
+   "ms": 219
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 624
+   "ms": 1213
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 551
+   "ms": 642
   },
   {
    "id": "krebs",
@@ -221,8 +221,8 @@
    "url": "https://krebsonsecurity.com/feed/",
    "ok": true,
    "items": 10,
-   "kept": 5,
-   "ms": 181
+   "kept": 6,
+   "ms": 381
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 233
+   "ms": 400
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 14
+   "ms": 21
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 207
+   "ms": 402
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 294
+   "ms": 564
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 146
+   "ms": 435
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 211
+   "ms": 311
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 267
+   "ms": 373
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 233
+   "ms": 279
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 506
+   "ms": 822
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 143
+   "ms": 199
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 514
+   "ms": 529
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2135
+   "ms": 2289
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 139
+   "ms": 363
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 91
+   "ms": 173
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 292
+   "ms": 727
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 109
+   "ms": 246
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 280
+   "ms": 123
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 113
+   "ms": 135
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 646
+   "ms": 491
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 128
+   "ms": 188
   },
   {
    "id": "deepmind",
@@ -410,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 11,
-   "ms": 125
+   "kept": 14,
+   "ms": 184
   },
   {
    "id": "huggingface",
@@ -419,11 +419,462 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 33,
-   "ms": 98
+   "kept": 34,
+   "ms": 157
   }
  ],
  "items": [
+  {
+   "id": "e7cf94574f1e",
+   "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-16T05:00:17.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "806cabb4d332",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "sourceId": "krebs",
+   "published": "2026-12-16T03:00:29.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding…",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "7b3d97602da0",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-15T23:48:41.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 16,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "dc78eb3a6c7f",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-15T23:35:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "48265fe6c2d5",
+   "title": "Financial regulators confident on bank security, mostly mum on technical details",
+   "url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
+   "source": "FedScoop",
+   "sourceId": "fedscoop",
+   "published": "2026-12-15T22:02:16.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "OCC, Fed and FDIC officials told the Senate Banking Committee that Americans shouldn’t worry about the security of their money and that their agencies are taking proper measures to fight AI-fueled attacks.",
+   "topics": [
+    "regulation",
+    "security"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "05fa63930d29",
+   "title": "Scaling Laws: Live at Johns Hopkins with Ben Buchanan and Dean Ball",
+   "url": "https://www.lawfaremedia.org/article/scaling-laws--live-at-johns-hopkins-with-ben-buchanan-and-dean-ball",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-15T21:30:06.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Kevin Frazier and Alex Bores, co-founder of Who Decides, interview Professor Ben Buchanan, the White House Advisor on AI during the Biden Administration, and Dean Ball, Head of Strategic Futures at OpenAI and previously the Senior Policy Advisor for Artificial Intelligence and Emerging Technology for the Trump…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "OpenAI",
+    "USA"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "07cd273c3e43",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-15T20:49:47.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "ee120eac394b",
+   "title": "House passes bill to codify an AI research resource",
+   "url": "https://fedscoop.com/house-passes-bill-codify-ai-research-resource-nairr/",
+   "source": "FedScoop",
+   "sourceId": "fedscoop",
+   "published": "2026-12-15T20:32:07.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "While the AI research resource has been operating as a pilot for a few years, the bipartisan CREATE AI Act would enshrine it into federal law.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "EU AI Act",
+    "USA"
+   ],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "1c8328931908",
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "source": "Microsoft Security Blog",
+   "sourceId": "msft-security",
+   "published": "2026-12-15T19:15:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "ea15ed80cad6",
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-15T19:00:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems…",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "977b9e320a3e",
+   "title": "Key takeaways from Black Hat Europe 2026",
+   "url": "https://www.csoonline.com/article/4261224/key-takeaways-from-black-hat-europe-2026.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-15T18:50:56.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "The great and the good of the infosecurity community gathered in London last week to hear the latest about AI security, cyber conflict, and resilience. Here are some of the top takeaways from the pre-Christmas security fair that CISOs should consider while developing their cybersecurity strategies. AI in security…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "30e11cb939c6",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI News",
+   "sourceId": "openai",
+   "published": "2026-12-15T18:00:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "OpenAI"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "0c9743e56e45",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-15T17:26:33.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "Phishing"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "babe9efbf611",
+   "title": "UK narrows cyber resilience review as identity security concerns mount",
+   "url": "https://www.biometricupdate.com/202612/uk-narrows-cyber-resilience-review-as-identity-security-concerns-mount",
+   "source": "Biometric Update",
+   "sourceId": "biometric",
+   "published": "2026-12-15T17:09:49.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "The UK Parliament has agreed to a narrower review of the country’s cyber resilience framework than originally proposed by the House of Lords, leaving questions about the regulation of emerging AI technologies and the role of digital identity in protecting critical infrastructure. The House of Commons on Monday agreed…",
+   "topics": [
+    "regulation",
+    "security"
+   ],
+   "tags": [
+    "Critical infrastructure",
+    "UK"
+   ],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6dcf71daf2fd",
+   "title": "OpenAI proposes a new federal agency for AI oversight",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-15T16:33:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will pitch the proposal to Congress and the Trump administration during a Tuesday visit to Washington, D.C.",
+   "topics": [
+    "governance",
+    "regulation"
+   ],
+   "tags": [
+    "OpenAI",
+    "USA"
+   ],
+   "score": 15,
+   "action": false,
+   "also": [
+    {
+     "id": "71902065e342",
+     "source": "FedScoop",
+     "sourceId": "fedscoop",
+     "title": "OpenAI proposes federal AI regulatory agency, with international companion",
+     "url": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/",
+     "published": "2026-12-15T22:36:36.000Z",
+     "firstSeen": 1797397890798,
+     "summary": "The company called upon the U.S. government to “move with urgency” as artificial intelligence progresses without much centralized federal regulation or oversight."
+    }
+   ]
+  },
+  {
+   "id": "1a958bfb23b1",
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-15T14:27:17.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Privacy"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "19a01e7484d0",
+   "title": "RADCOM Neura automates network troubleshooting with packet-level analysis",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-15T14:24:40.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer packet-level expertise once limited to a…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d2da423e8249",
+   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-15T14:05:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "Deepfakes"
+   ],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9053b2a770cc",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-15T12:35:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability"
+   ],
+   "score": 21,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d780914bd0ea",
+   "title": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-15T12:33:13.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer’s commitment with a pool-of-funds agreement for more than $750 million in cloud…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a60af46db313",
+   "title": "AI Recovers Typing from Audio",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2026-12-15T12:03:49.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "ee1e8c149c0c",
+   "title": "Webinar Today: Testing and Verifying AI Agents",
+   "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-15T12:00:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "efcfe0768ad8",
+   "title": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-15T11:41:15.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop app. Subsequent sessions can be started…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
   {
    "id": "822f5f2f5057",
    "title": "The 5 attack paths your AI red team keeps missing",
@@ -440,6 +891,23 @@
     "Microsoft"
    ],
    "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "02e79fae725e",
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-15T11:00:00.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 10,
    "action": false,
    "also": []
   },
@@ -469,16 +937,16 @@
    "url": "https://www.csoonline.com/article/4260482/hps-plan-to-defend-pcs-against-rogue-ai-agents.html",
    "source": "CSO Online",
    "sourceId": "csoonline",
-   "published": "2026-12-15T10:02:24.000Z",
+   "published": "2026-12-15T10:00:00.000Z",
    "firstSeen": 1797333546017,
-   "summary": "As AI agents gain autonomy and access to corporate data, HP is developing hardware-backed security technologies to help enterprise IT leaders manage risk without stifling AI adoption. HP recently held a pair of events at which the company showcased emerging technologies and outlined its security strategy for the…",
+   "summary": "HP recently held two events where it showcased emerging technologies and outlined its security strategy for the agentic AI era. These events have reinforced my view that HP remains an industry leader in PC, printer and device security, as it has been for many years. The nature of cyberattacks is rapidly changing with…",
    "topics": [
-    "security"
+    "incidents"
    ],
    "tags": [
     "AI agents"
    ],
-   "score": 5,
+   "score": 9,
    "action": false,
    "also": []
   },
@@ -675,16 +1143,58 @@
    "firstSeen": 1797333546017,
    "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.",
    "topics": [
-    "security"
+    "security",
+    "incidents"
    ],
    "tags": [
     "AI agents",
     "Supply chain",
     "Microsoft"
    ],
-   "score": 12,
+   "score": 26,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "5e84c99b9388",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+     "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+     "published": "2026-12-15T12:54:33.000Z",
+     "firstSeen": 1797397890798,
+     "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates."
+    },
+    {
+     "id": "1189c12aa4d9",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+     "published": "2026-12-15T20:00:03.000Z",
+     "firstSeen": 1797397890798,
+     "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware."
+    },
+    {
+     "id": "3b086d3c9f59",
+     "source": "Dark Reading",
+     "sourceId": "darkreading",
+     "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+     "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+     "published": "2026-12-15T22:06:45.000Z",
+     "firstSeen": 1797397890798,
+     "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
+    },
+    {
+     "id": "158ec2bf3e85",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "AI-assisted attack poisons German engine software to hit hundreds of orgs",
+     "url": "https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html",
+     "published": "2026-12-16T00:39:46.000Z",
+     "firstSeen": 1797397890798,
+     "summary": "Diagnostic software for DEUTZ AG industrial engines had its update mechanism hijacked earlier this month to deliver credential-stealing malware to more than 1,000 devices across hundreds of organizations. The attackers likely used an agentic offensive framework (AOF) derived from ARTEX to rapidly adapt their malicious…"
+    }
+   ]
   },
   {
    "id": "a0683ee97779",
@@ -758,13 +1268,24 @@
     "incidents"
    ],
    "tags": [],
-   "score": 6,
+   "score": 13,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "ebccd16e6df6",
+     "source": "The Record",
+     "sourceId": "therecord",
+     "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+     "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+     "published": "2026-12-15T16:11:00.000Z",
+     "firstSeen": 1797397890798,
+     "summary": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data."
+    }
+   ]
   },
   {
    "id": "2dcd2487c44a",
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
    "source": "The Hacker News",
    "sourceId": "thehackernews",
@@ -933,9 +1454,10 @@
     "OpenAI",
     "Anthropic",
     "Google",
-    "Vulnerability"
+    "Vulnerability",
+    "USA"
    ],
-   "score": 27,
+   "score": 41,
    "action": true,
    "also": [
     {
@@ -957,6 +1479,16 @@
      "published": "2026-12-14T16:00:00.000Z",
      "firstSeen": 1797333546017,
      "summary": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins"
+    },
+    {
+     "id": "b7b5bac19402",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+     "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+     "published": "2026-12-15T13:14:58.000Z",
+     "firstSeen": 1797397890798,
+     "summary": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of…"
     }
    ]
   },
@@ -1244,6 +1776,23 @@
    ],
    "tags": [],
    "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "fc9a6af4f6fe",
+   "title": "Beyond the Mythos Moment: Becoming Frontier Ready in 2027",
+   "url": "https://cloudsecurityalliance.org/articles/beyond-the-mythos-moment-becoming-frontier-ready-in-2027",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-12-11T22:28:26.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "I suspect that when we look back on the evolution of cybersecurity, 2026 will be considered one of a handful of pivotal years in the history of our profession. We entered the year with a growing appreciation of the implications of artificial intelligence for cybersecurity. We are ending the year with a much clearer…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 1,
    "action": false,
    "also": []
   },
@@ -5607,6 +6156,24 @@
    ],
    "tags": [],
    "score": 18,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "dec236adab4a",
+   "title": "Securing AI: Analysis of the Complete Security Stack with Governance and Controls",
+   "url": "https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-12-01T22:35:39.000Z",
+   "firstSeen": 1797397890798,
+   "summary": "As organizations accelerate AI adoption, securing AI requires more than governance policies or model guardrails. This guide explores how security leaders can build a defense-in-depth strategy that addresses AI across governance, identity, data security, secure development, runtime monitoring, and incident response…",
+   "topics": [
+    "security",
+    "governance"
+   ],
+   "tags": [],
+   "score": 25,
    "action": false,
    "also": []
   },
@@ -12846,84 +13413,6 @@
    ],
    "score": 8,
    "action": true,
-   "also": []
-  },
-  {
-   "id": "4d79fba888e4",
-   "title": "AI uncovers flaws in discontinued devices with no vendor left to patch them",
-   "url": "https://www.helpnetsecurity.com/2026/11/16/forescout-ai-models-vulnerability-research/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-16T05:00:22.000Z",
-   "firstSeen": 1794813005537,
-   "summary": "Forescout researchers built a tool to test if generally available AI models could find security flaws on a limited budget. They examined both open-source code and compiled software whose source code was unavailable, testing an approach attackers could also use. The team confirmed 99 vulnerabilities across 10 TCP/IP…",
-   "topics": [
-    "security",
-    "research"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2470aa6c4b33",
-   "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-15T19:15:43.000Z",
-   "firstSeen": 1794773850965,
-   "summary": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "USA",
-    "China"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a48fc4b794a1",
-   "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-15T18:29:53.000Z",
-   "firstSeen": 1794773850965,
-   "summary": "The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Supply chain",
-    "Microsoft"
-   ],
-   "score": 22,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b85ca6708d52",
-   "title": "Pentagon Renames CDAO ‘Super Intelligence Office’",
-   "url": "https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-15T12:51:33.000Z",
-   "firstSeen": 1794753614667,
-   "summary": "The move follows President Trump’s order to replace “artificial intelligence” with “super intelligence” in executive branch communications.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 0,
-   "action": false,
    "also": []
   },
   {
