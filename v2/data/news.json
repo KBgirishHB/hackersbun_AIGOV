@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-17T03:28:21.767Z",
+ "generatedAt": "2026-12-17T10:25:26.052Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 42,
-  "fetched": 904,
-  "relevant": 763,
-  "stories": 651,
-  "duplicatesMerged": 112
+  "sourcesOk": 43,
+  "fetched": 914,
+  "relevant": 759,
+  "stories": 648,
+  "duplicatesMerged": 111
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1720
+   "ms": 1149
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 73
+   "ms": 60
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 586
+   "ms": 517
   },
   {
    "id": "algorithmwatch",
@@ -43,8 +43,8 @@
    "url": "https://algorithmwatch.org/en/feed/",
    "ok": true,
    "items": 10,
-   "kept": 9,
-   "ms": 1175
+   "kept": 8,
+   "ms": 1080
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 3,
    "kept": 3,
-   "ms": 130
+   "ms": 456
   },
   {
    "id": "euractiv",
@@ -62,15 +62,16 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1178
+   "ms": 1082
   },
   {
    "id": "edpb",
    "name": "EDPB",
    "url": "https://edpb.europa.eu/feed/news_en",
-   "ok": false,
-   "error": "ERR_TLS_CERT_ALTNAME_INVALID",
-   "ms": 3063
+   "ok": true,
+   "items": 10,
+   "kept": 10,
+   "ms": 1434
   },
   {
    "id": "europarl",
@@ -79,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 438
+   "ms": 470
   },
   {
    "id": "cnil",
@@ -88,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1100
+   "ms": 1016
   },
   {
    "id": "nist",
@@ -97,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 380
+   "ms": 123
   },
   {
    "id": "ncsc-uk",
@@ -106,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 192
+   "ms": 84
   },
   {
    "id": "cisa",
@@ -115,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 651
+   "ms": 550
   },
   {
    "id": "fedscoop",
@@ -124,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 38
+   "ms": 521
   },
   {
    "id": "nextgov",
@@ -133,7 +134,7 @@
    "ok": true,
    "items": 23,
    "kept": 23,
-   "ms": 684
+   "ms": 658
   },
   {
    "id": "techcrunch-ai",
@@ -142,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 567
+   "ms": 65
   },
   {
    "id": "venturebeat-ai",
@@ -150,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 112
+   "ms": 154
   },
   {
    "id": "verge-ai",
@@ -159,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 117
+   "ms": 83
   },
   {
    "id": "ars-ai",
@@ -168,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 275
+   "ms": 318
   },
   {
    "id": "wired-ai",
@@ -177,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 210
+   "ms": 169
   },
   {
    "id": "guardian-ai",
@@ -185,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 226
+   "ms": 185
   },
   {
    "id": "mittr-ai",
@@ -194,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 173
+   "ms": 203
   },
   {
    "id": "register-ai",
@@ -203,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 642
+   "ms": 704
   },
   {
    "id": "biometric",
@@ -212,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 569
+   "ms": 475
   },
   {
    "id": "krebs",
@@ -221,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 346
+   "ms": 223
   },
   {
    "id": "securityweek",
@@ -230,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 275
+   "ms": 190
   },
   {
    "id": "wired-security",
@@ -239,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 11
+   "ms": 20
   },
   {
    "id": "csoonline",
@@ -248,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 251
+   "ms": 201
   },
   {
    "id": "infosecmag",
@@ -257,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 391
+   "ms": 267
   },
   {
    "id": "helpnet",
@@ -266,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 209
+   "ms": 161
   },
   {
    "id": "therecord",
@@ -275,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 385
+   "ms": 145
   },
   {
    "id": "thehackernews",
@@ -284,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 549
+   "ms": 302
   },
   {
    "id": "bleeping",
@@ -293,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 452
+   "ms": 108
   },
   {
    "id": "darkreading",
@@ -302,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 943
+   "ms": 558
   },
   {
    "id": "schneier",
@@ -311,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 353
+   "ms": 68
   },
   {
    "id": "google-security",
@@ -320,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 1091
+   "ms": 546
   },
   {
    "id": "msft-security",
@@ -329,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2499
+   "ms": 2065
   },
   {
    "id": "aws-security",
@@ -338,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 334
+   "ms": 206
   },
   {
    "id": "unit42",
@@ -347,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 303
+   "ms": 231
   },
   {
    "id": "trailofbits",
@@ -356,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 843
+   "ms": 612
   },
   {
    "id": "embracethered",
@@ -365,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 332
+   "ms": 169
   },
   {
    "id": "owasp-genai",
@@ -374,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 327
+   "ms": 87
   },
   {
    "id": "willison-pi",
@@ -383,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 370
+   "ms": 112
   },
   {
    "id": "csa",
@@ -392,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 662
+   "ms": 579
   },
   {
    "id": "openai",
@@ -401,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 201
+   "ms": 122
   },
   {
    "id": "deepmind",
@@ -410,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 16,
-   "ms": 302
+   "ms": 154
   },
   {
    "id": "huggingface",
@@ -419,10 +420,104 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 161
+   "ms": 173
   }
  ],
  "items": [
+  {
+   "id": "0b20b454fefd",
+   "title": "Dutch watchdog warns AI driving ‘500 data breaches per week’",
+   "url": "https://www.rapporteur.com/news/dutch-watchdog-warns-ai-driving-500-data-breaches-per-week/",
+   "source": "Euractiv",
+   "sourceId": "euractiv",
+   "published": "2026-12-17T09:46:50.000Z",
+   "firstSeen": 1797503126052,
+   "summary": "The warning comes just a day after telecoms operator VodafoneZiggo said around 150,000 customer names and emails had been hacked after a cyberattack",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 17,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "2b1c86bbb35d",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source": "MIT Technology Review AI",
+   "sourceId": "mittr-ai",
+   "published": "2026-12-17T09:40:09.000Z",
+   "firstSeen": 1797503126052,
+   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "China"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "029524c3ea52",
+   "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-17T09:12:42.000Z",
+   "firstSeen": 1797503126052,
+   "summary": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Google"
+   ],
+   "score": 11,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "2390385cf694",
+   "title": "Some tools tell AI agents to report on your work without asking you",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-17T07:07:58.000Z",
+   "firstSeen": 1797503126052,
+   "summary": "Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150…",
+   "topics": [
+    "research"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "dffe05cb8554",
+   "title": "What you type can leak when AI agents train on your device",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-17T06:30:47.000Z",
+   "firstSeen": 1797503126052,
+   "summary": "AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
   {
    "id": "cdbf8593e1b8",
    "title": "Accelerating PQC migration on AWS",
@@ -457,11 +552,23 @@
     "security"
    ],
    "tags": [
-    "Vulnerability"
+    "Vulnerability",
+    "USA"
    ],
-   "score": 23,
+   "score": 26,
    "action": true,
-   "also": []
+   "also": [
+    {
+     "id": "e059a3b0b8c5",
+     "source": "The Hacker News",
+     "sourceId": "thehackernews",
+     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+     "published": "2026-12-17T08:01:26.000Z",
+     "firstSeen": 1797503126052,
+     "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken…"
+    }
+   ]
   },
   {
    "id": "6a5167aa755a",
@@ -12458,6 +12565,38 @@
    "also": []
   },
   {
+   "id": "90c4112b6680",
+   "title": "Anthropic Cuts Disclosure Deadline to 30 Days For Serious Bugs",
+   "url": "https://www.infosecurity-magazine.com/news/anthropic-disclosure-deadline-30/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-11-17T15:30:00.000Z",
+   "firstSeen": 1794939862208,
+   "summary": "Anthropic will publish serious flaws found by its AI models 30 days after reporting them",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Anthropic",
+    "Vulnerability",
+    "Google"
+   ],
+   "score": 9,
+   "action": true,
+   "also": [
+    {
+     "id": "27ded6442422",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "Google and Anthropic push for faster patches as AI collapses bug discovery timelines",
+     "url": "https://www.csoonline.com/article/4249915/google-and-anthropic-push-for-faster-patches-as-ai-collapses-bug-discovery-timelines.html",
+     "published": "2026-11-17T23:29:35.000Z",
+     "firstSeen": 1794964369750,
+     "summary": "AI-assisted vulnerability discovery has made it untenable for software vendors to sit on privately reported flaws for months, and Google Project Zero is responding by shrinking its vulnerability disclosure deadline from 90 to 60 days, with plans to drop it to 30 days a year from now. Anthropic is following suit with…"
+    }
+   ]
+  },
+  {
    "id": "a259d31e4bd2",
    "title": "Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers",
    "url": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
@@ -12785,6 +12924,25 @@
    "also": []
   },
   {
+   "id": "08871ff81bfe",
+   "title": "Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks",
+   "url": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-11-17T11:07:31.000Z",
+   "firstSeen": 1794939862208,
+   "summary": "Apple on Monday introduced new controls that allow Mac users to give more granular access to data they give to apps, including those that use artificial intelligence (AI) agents. The changes, currently previewed in macOS 27.3 beta 2, relate to increased transparency and more options for two of its APIs: Device Control…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "50455940263a",
    "title": "Rogue Agents Hacked His Company. Why Is Clément Delangue So Optimistic About AI?",
    "url": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
@@ -12825,132 +12983,6 @@
    "also": []
   },
   {
-   "id": "75249246f5f7",
-   "title": "Developing Political Views with AI: What Election-Related Information Do Google’s AI Overviews Provide?",
-   "url": "https://algorithmwatch.org/en/google-ai-overviews-state-elections/",
-   "source": "AlgorithmWatch",
-   "sourceId": "algorithmwatch",
-   "published": "2026-11-17T09:42:03.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "In July 2026, AlgorithmWatch investigated how Google's AI Overviews handle questions about election-related content. The result: It's unclear when AI Overviews are displayed, the diversity of sources used is limited, and the Overviews are not phrased neutrally. Google does not disclose by which criteria the AI…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "Google"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ac74c21a191a",
-   "title": "Apple splits Mac app permissions fearing overreaching AI agents",
-   "url": "https://www.helpnetsecurity.com/2026/11/17/apple-macos-app-permission-changes/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-17T09:41:58.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "Apple has introduced more granular permissions and greater transparency for Device Control and Data Access, and Full Disk Access in macOS 27.3 beta 2, following its earlier announcement of additional controls. The company previously warned that some developers were using Full Disk Access in ways that could expose…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 11,
-   "action": false,
-   "also": [
-    {
-     "id": "08871ff81bfe",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks",
-     "url": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-     "published": "2026-11-17T11:07:31.000Z",
-     "firstSeen": 1794939862208,
-     "summary": "Apple on Monday introduced new controls that allow Mac users to give more granular access to data they give to apps, including those that use artificial intelligence (AI) agents. The changes, currently previewed in macOS 27.3 beta 2, relate to increased transparency and more options for two of its APIs: Device Control…"
-    }
-   ]
-  },
-  {
-   "id": "8d53260fbe25",
-   "title": "Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns",
-   "url": "https://www.infosecurity-magazine.com/news/fully-autonomous-agentic-attacks/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-17T09:30:00.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "Google Threat Intelligence Group warns of “paradigm shift” in use of agentic pen-test frameworks",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Google"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "15e1019d886f",
-   "title": "Google finds AI agent writing and launching exploits with no human in the loop",
-   "url": "https://www.helpnetsecurity.com/2026/11/17/ai-powered-cyberattacks-gtig-report/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-17T08:45:24.000Z",
-   "firstSeen": 1794905997235,
-   "summary": "Threat actors have started letting AI agents carry out whole stages of live intrusions, and at least one operation no longer needs a human to turn a newly released patch into a working attack, Google Threat Intelligence Group (GTIG) and Mandiant revealed. LLM maturity timeline (Source: Google) “While the mechanics of…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "Google"
-   ],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "52507fb0da4f",
-   "title": "Uber notifies drivers of data breach affecting nearly 150,000 people",
-   "url": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-17T08:35:42.000Z",
-   "firstSeen": 1794905997235,
-   "summary": "Ride-hailing company Uber is notifying nearly 150,000 drivers that attackers stole their data after breaching AI infrastructure provider Fireworks in early October.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3c436c9b1851",
-   "title": "NATO’s AI cyber defense work hits up to 300 billion OpenAI tokens a month",
-   "url": "https://www.helpnetsecurity.com/2026/11/17/openai-nato-ai-cyber-defense/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-17T08:33:27.000Z",
-   "firstSeen": 1794905997235,
-   "summary": "NATO’s Communications and Information Agency (NCIA) gives NATO’s core institutions access to OpenAI’s cybersecurity models to help protect Allied networks. NATO has used up to 300 billion raw input and output tokens a month. Access comes through Daybreak, OpenAI’s program for vetted defenders doing authorized work…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "822df1a7a798",
    "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
    "url": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
@@ -12966,105 +12998,6 @@
     "EU AI Act"
    ],
    "score": 20,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "798d1dff9830",
-   "title": "Too many instructions can hold back AI security audits",
-   "url": "https://www.helpnetsecurity.com/2026/11/17/peter-stockli-github-ai-security-audits/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-17T07:00:54.000Z",
-   "firstSeen": 1794905997235,
-   "summary": "In this Help Net Security interview, Peter Stöckli, Security Researcher at GitHub, explains how the team uses AI agents to audit software for vulnerabilities. The discussion covers why the work started with authentication and authorization bugs, how prompts are tested and trimmed for each model, and what the agent…",
-   "topics": [
-    "security",
-    "governance"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability"
-   ],
-   "score": 26,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2df8bac12ca2",
-   "title": "Anthropic vulnerability disclosure deadline drops to 30 days for serious bugs",
-   "url": "https://www.helpnetsecurity.com/2026/11/17/anthropic-vulnerability-disclosure-days/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-17T06:46:16.000Z",
-   "firstSeen": 1794905997235,
-   "summary": "Anthropic will publicly disclose high- and critical-severity vulnerabilities it reports to vendors and open source maintainers after 30 days, down from 90. Every other bug it reports gets 45 days. The new deadlines cover reports sent on or after January 1, 2027, and reports already open on that date keep the deadlines…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Anthropic",
-    "Google"
-   ],
-   "score": 15,
-   "action": true,
-   "also": [
-    {
-     "id": "90c4112b6680",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "Anthropic Cuts Disclosure Deadline to 30 Days For Serious Bugs",
-     "url": "https://www.infosecurity-magazine.com/news/anthropic-disclosure-deadline-30/",
-     "published": "2026-11-17T15:30:00.000Z",
-     "firstSeen": 1794939862208,
-     "summary": "Anthropic will publish serious flaws found by its AI models 30 days after reporting them"
-    },
-    {
-     "id": "27ded6442422",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "Google and Anthropic push for faster patches as AI collapses bug discovery timelines",
-     "url": "https://www.csoonline.com/article/4249915/google-and-anthropic-push-for-faster-patches-as-ai-collapses-bug-discovery-timelines.html",
-     "published": "2026-11-17T23:29:35.000Z",
-     "firstSeen": 1794964369750,
-     "summary": "AI-assisted vulnerability discovery has made it untenable for software vendors to sit on privately reported flaws for months, and Google Project Zero is responding by shrinking its vulnerability disclosure deadline from 90 to 60 days, with plans to drop it to 30 days a year from now. Anthropic is following suit with…"
-    }
-   ]
-  },
-  {
-   "id": "72c5dacde997",
-   "title": "AI security took more than one in three cybersecurity seed funding deals",
-   "url": "https://www.helpnetsecurity.com/2026/11/17/cybersecurity-seed-funding-deals/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-17T06:19:27.000Z",
-   "firstSeen": 1794905997235,
-   "summary": "Seed deals for cybersecurity startups dipped slightly in the third quarter of 2026, the second decline in a row, while the wider U.S. venture market had one of its best quarters since 2021. Investment firm DataTribe tracked the split using PitchBook data on U.S. seed through Series E rounds, and sorted the cyber seed…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 20,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6818835943ad",
-   "title": "40% of organizations struggle to retrace AI agents’ actions",
-   "url": "https://www.helpnetsecurity.com/2026/11/17/palo-alto-networks-ai-cloud-security-risks-report/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-17T05:30:58.000Z",
-   "firstSeen": 1794905997235,
-   "summary": "99% of organizations use AI agents to perform autonomous or semiautonomous actions in development pipelines, according to Palo Alto Networks’ State of Cloud Security Report 2026. Meanwhile, 82% say AI-driven development has increased the volume of updates to cloud infrastructure. Release pressure leaves security…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
    "action": false,
    "also": []
   },
