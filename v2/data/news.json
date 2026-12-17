@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T23:12:48.859Z",
+ "generatedAt": "2026-12-17T03:28:21.767Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 914,
+  "sourcesOk": 42,
+  "fetched": 904,
   "relevant": 763,
-  "stories": 650,
-  "duplicatesMerged": 113
+  "stories": 651,
+  "duplicatesMerged": 112
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1710
+   "ms": 1720
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 60
+   "ms": 73
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 798
+   "ms": 586
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 9,
-   "ms": 790
+   "ms": 1175
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 3,
    "kept": 3,
-   "ms": 436
+   "ms": 130
   },
   {
    "id": "euractiv",
@@ -62,16 +62,15 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1150
+   "ms": 1178
   },
   {
    "id": "edpb",
    "name": "EDPB",
    "url": "https://edpb.europa.eu/feed/news_en",
-   "ok": true,
-   "items": 10,
-   "kept": 10,
-   "ms": 1704
+   "ok": false,
+   "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+   "ms": 3063
   },
   {
    "id": "europarl",
@@ -80,7 +79,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 677
+   "ms": 438
   },
   {
    "id": "cnil",
@@ -89,7 +88,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1088
+   "ms": 1100
   },
   {
    "id": "nist",
@@ -98,7 +97,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 328
+   "ms": 380
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +106,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 122
+   "ms": 192
   },
   {
    "id": "cisa",
@@ -116,7 +115,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 375
+   "ms": 651
   },
   {
    "id": "fedscoop",
@@ -125,7 +124,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 53
+   "ms": 38
   },
   {
    "id": "nextgov",
@@ -134,7 +133,7 @@
    "ok": true,
    "items": 23,
    "kept": 23,
-   "ms": 359
+   "ms": 684
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +142,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 347
+   "ms": 567
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +150,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 324
+   "ms": 112
   },
   {
    "id": "verge-ai",
@@ -160,7 +159,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 88
+   "ms": 117
   },
   {
    "id": "ars-ai",
@@ -169,7 +168,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 251
+   "ms": 275
   },
   {
    "id": "wired-ai",
@@ -178,7 +177,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 262
+   "ms": 210
   },
   {
    "id": "guardian-ai",
@@ -186,7 +185,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 260
+   "ms": 226
   },
   {
    "id": "mittr-ai",
@@ -195,7 +194,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 313
+   "ms": 173
   },
   {
    "id": "register-ai",
@@ -204,7 +203,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 751
+   "ms": 642
   },
   {
    "id": "biometric",
@@ -213,7 +212,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 599
+   "ms": 569
   },
   {
    "id": "krebs",
@@ -222,7 +221,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 229
+   "ms": 346
   },
   {
    "id": "securityweek",
@@ -231,7 +230,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 248
+   "ms": 275
   },
   {
    "id": "wired-security",
@@ -240,7 +239,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 14
+   "ms": 11
   },
   {
    "id": "csoonline",
@@ -249,7 +248,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 180
+   "ms": 251
   },
   {
    "id": "infosecmag",
@@ -258,7 +257,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 241
+   "ms": 391
   },
   {
    "id": "helpnet",
@@ -267,7 +266,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 81
+   "ms": 209
   },
   {
    "id": "therecord",
@@ -276,7 +275,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 106
+   "ms": 385
   },
   {
    "id": "thehackernews",
@@ -285,7 +284,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 136
+   "ms": 549
   },
   {
    "id": "bleeping",
@@ -294,7 +293,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 63
+   "ms": 452
   },
   {
    "id": "darkreading",
@@ -303,7 +302,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 431
+   "ms": 943
   },
   {
    "id": "schneier",
@@ -312,7 +311,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 66
+   "ms": 353
   },
   {
    "id": "google-security",
@@ -321,7 +320,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 500
+   "ms": 1091
   },
   {
    "id": "msft-security",
@@ -330,7 +329,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3116
+   "ms": 2499
   },
   {
    "id": "aws-security",
@@ -339,7 +338,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 101
+   "ms": 334
   },
   {
    "id": "unit42",
@@ -348,7 +347,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 195
+   "ms": 303
   },
   {
    "id": "trailofbits",
@@ -357,7 +356,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 317
+   "ms": 843
   },
   {
    "id": "embracethered",
@@ -366,7 +365,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 86
+   "ms": 332
   },
   {
    "id": "owasp-genai",
@@ -375,7 +374,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 93
+   "ms": 327
   },
   {
    "id": "willison-pi",
@@ -384,7 +383,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 211
+   "ms": 370
   },
   {
    "id": "csa",
@@ -393,7 +392,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 637
+   "ms": 662
   },
   {
    "id": "openai",
@@ -402,7 +401,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 140
+   "ms": 201
   },
   {
    "id": "deepmind",
@@ -411,7 +410,7 @@
    "ok": true,
    "items": 40,
    "kept": 16,
-   "ms": 195
+   "ms": 302
   },
   {
    "id": "huggingface",
@@ -420,10 +419,71 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 104
+   "ms": 161
   }
  ],
  "items": [
+  {
+   "id": "cdbf8593e1b8",
+   "title": "Accelerating PQC migration on AWS",
+   "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+   "source": "AWS Security Blog",
+   "sourceId": "aws-security",
+   "published": "2026-12-17T01:58:49.000Z",
+   "firstSeen": 1797478101767,
+   "summary": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government’s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should transition to higher…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d0170e45ca90",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-17T01:34:34.000Z",
+   "firstSeen": 1797478101767,
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 23,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "6a5167aa755a",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-17T00:21:58.000Z",
+   "firstSeen": 1797478101767,
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "topics": [
+    "governance",
+    "research"
+   ],
+   "tags": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
   {
    "id": "ac34aef97c17",
    "title": "The Future of OAuth Threats",
@@ -527,7 +587,7 @@
    "sourceId": "techcrunch-ai",
    "published": "2026-12-16T20:48:54.000Z",
    "firstSeen": 1797462768859,
-   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
    "topics": [
     "regulation"
    ],
@@ -12872,6 +12932,25 @@
    "also": []
   },
   {
+   "id": "3c436c9b1851",
+   "title": "NATO’s AI cyber defense work hits up to 300 billion OpenAI tokens a month",
+   "url": "https://www.helpnetsecurity.com/2026/11/17/openai-nato-ai-cyber-defense/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-11-17T08:33:27.000Z",
+   "firstSeen": 1794905997235,
+   "summary": "NATO’s Communications and Information Agency (NCIA) gives NATO’s core institutions access to OpenAI’s cybersecurity models to help protect Allied networks. NATO has used up to 300 billion raw input and output tokens a month. Access comes through Daybreak, OpenAI’s program for vetted defenders doing authorized work…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "822df1a7a798",
    "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
    "url": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
@@ -12984,75 +13063,6 @@
    ],
    "tags": [
     "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4731372c39c3",
-   "title": "Strengthening NATO and allied cyber defenses with AI",
-   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-17T00:00:00.000Z",
-   "firstSeen": 1794905997235,
-   "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "OpenAI"
-   ],
-   "score": 11,
-   "action": false,
-   "also": [
-    {
-     "id": "3c436c9b1851",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "NATO’s AI cyber defense work hits up to 300 billion OpenAI tokens a month",
-     "url": "https://www.helpnetsecurity.com/2026/11/17/openai-nato-ai-cyber-defense/",
-     "published": "2026-11-17T08:33:27.000Z",
-     "firstSeen": 1794905997235,
-     "summary": "NATO’s Communications and Information Agency (NCIA) gives NATO’s core institutions access to OpenAI’s cybersecurity models to help protect Allied networks. NATO has used up to 300 billion raw input and output tokens a month. Access comes through Daybreak, OpenAI’s program for vetted defenders doing authorized work…"
-    }
-   ]
-  },
-  {
-   "id": "5c8e0ba9392c",
-   "title": "Introducing OpenAI for Chile",
-   "url": "https://openai.com/index/introducing-openai-for-chile",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-17T00:00:00.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f05bf77484fb",
-   "title": "Astra for Law leads in legal intelligence",
-   "url": "https://openai.com/index/astra-law-6-2",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-17T00:00:00.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "OpenAI"
    ],
    "score": 5,
    "action": false,
