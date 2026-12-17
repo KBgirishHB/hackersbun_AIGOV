@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-17T16:51:32.199Z",
+ "generatedAt": "2026-12-17T21:05:12.649Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 751,
-  "stories": 638,
-  "duplicatesMerged": 113
+  "fetched": 916,
+  "relevant": 743,
+  "stories": 631,
+  "duplicatesMerged": 112
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1102
+   "ms": 1149
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 111
+   "ms": 80
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 505
+   "ms": 655
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1039
+   "ms": 1043
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 3,
-   "kept": 3,
-   "ms": 170
+   "items": 5,
+   "kept": 5,
+   "ms": 1046
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1206
+   "ms": 742
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1307
+   "ms": 1413
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 623
+   "ms": 419
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 925
+   "ms": 963
   },
   {
    "id": "nist",
@@ -97,8 +97,8 @@
    "url": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 5,
-   "ms": 867
+   "kept": 6,
+   "ms": 110
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 212
+   "ms": 127
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 402
+   "ms": 378
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 338
+   "ms": 98
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 23,
    "kept": 23,
-   "ms": 293
+   "ms": 306
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 118
+   "ms": 337
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 184
+   "ms": 112
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 143
+   "ms": 123
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 275
+   "ms": 203
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 288
+   "ms": 148
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 220
+   "ms": 166
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 231
+   "ms": 177
   },
   {
    "id": "register-ai",
@@ -203,8 +203,8 @@
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
    "ok": true,
    "items": 40,
-   "kept": 4,
-   "ms": 621
+   "kept": 3,
+   "ms": 795
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 596
+   "ms": 563
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 319
+   "ms": 269
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 243
+   "ms": 304
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 198
+   "ms": 21
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 280
+   "ms": 1434
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 318
+   "ms": 302
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 251
+   "ms": 192
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 183
+   "ms": 339
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 399
+   "ms": 236
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 139
+   "ms": 223
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 681
+   "ms": 625
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 145
+   "ms": 190
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 850
+   "ms": 428
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2212
+   "ms": 1160
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 466
+   "ms": 222
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 229
+   "ms": 168
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 541
+   "ms": 442
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 354
+   "ms": 155
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 266
+   "ms": 84
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 543
+   "ms": 539
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 604
+   "ms": 587
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 113
+   "ms": 383
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 16,
-   "ms": 318
+   "ms": 689
   },
   {
    "id": "huggingface",
@@ -419,11 +419,139 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 38,
-   "ms": 113
+   "kept": 39,
+   "ms": 140
   }
  ],
  "items": [
+  {
+   "id": "ba2a6be76e4c",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-17T20:58:38.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "China"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3b38aa51c73a",
+   "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+   "source": "AWS Security Blog",
+   "sourceId": "aws-security",
+   "published": "2026-12-17T20:05:31.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and query results run in one AWS Region. Consider a national rooftop-solar subsidy program in India. Program analysts want to ask questions about enrollment…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "66a913f326e9",
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "source": "Biometric Update",
+   "sourceId": "biometric",
+   "published": "2026-12-17T19:50:23.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "A bipartisan House bill would require online platforms such as Hugging Face and GitHub to collect and retain personal information identifying people who upload or download certain AI models, extending identity verification requirements into the distribution of certain publicly available AI models. The legislation has…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "fcdcb6aa5f4c",
+   "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry",
+   "url": "https://www.lawfaremedia.org/article/ai-company-audits-under-illinois-law-could-raise-the-bar-for-the-industry",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-17T19:00:02.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "Illinois has become the first state with a law requiring frontier AI companies to retain auditors, a major step for AI oversight. Officials can take steps now to ensure audits are conducted with the depth and rigor needed to meaningfully reduce risk.",
+   "topics": [
+    "governance",
+    "regulation"
+   ],
+   "tags": [],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "801a8567538c",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-17T18:55:47.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "0e6a9ccaf856",
+   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+   "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+   "source": "WIRED AI",
+   "sourceId": "wired-ai",
+   "published": "2026-12-17T18:16:09.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "AI agents",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "eae27d37347f",
+   "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+   "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+   "source": "AWS Security Blog",
+   "sourceId": "aws-security",
+   "published": "2026-12-17T17:00:02.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet through DNS during a training run. That…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
   {
    "id": "d02a12c38297",
    "title": "When personal data intelligence becomes a tool for identity protection",
@@ -608,6 +736,26 @@
     "USA"
    ],
    "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "2f5f3b3d8532",
+   "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+   "source": "NIST",
+   "sourceId": "nist",
+   "published": "2026-12-17T12:00:00.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "NIST",
+    "Deepfakes"
+   ],
+   "score": 8,
    "action": false,
    "also": []
   },
@@ -837,6 +985,25 @@
     "AI agents"
    ],
    "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "854ac9c28242",
+   "title": "My Analysis of Anthropic's Recent Paper on Lattice-Based Encryption, and More",
+   "url": "https://cloudsecurityalliance.org/articles/my-analysis-of-anthropic-s-recent-paper-on-lattice-based-encryption-and-more",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-12-16T22:51:19.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "IntroductionOn November 30, 2026, Anthropic released four mathematical papers and accompanying Lean 4 formalizations reporting results discovered by an internal Claude research model. The most discussed result is a quantum algorithm targeting mathematical problems associated with structured lattice cryptography…",
+   "topics": [
+    "research"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 9,
    "action": false,
    "also": []
   },
@@ -3042,6 +3209,25 @@
    ],
    "tags": [],
    "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "366d3f389985",
+   "title": "SOC 2 + AIUC-1: Comprehensive Assurance for Agentic Software",
+   "url": "https://cloudsecurityalliance.org/articles/soc-2-aiuc-1-comprehensive-assurance-for-agentic-software",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-12-10T17:26:16.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "Cyber and AI risk assurance in a single examination to close the gap between traditional cyber assurance and the realities of autonomous AI. Developed in collaboration with the AICPA and AIUC and delivered by Schellman.If your company is deploying externally facing or high-impact AI agents that have access to data…",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 14,
    "action": false,
    "also": []
   },
@@ -7005,6 +7191,25 @@
    ],
    "tags": [],
    "score": 25,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "56aa91529d57",
+   "title": "Scanning AI Assets: Catching What SCA and SAST Might Miss",
+   "url": "https://cloudsecurityalliance.org/articles/scanning-ai-assets-catching-what-sca-and-sast-might-miss",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-12-01T22:35:17.000Z",
+   "firstSeen": 1797541512649,
+   "summary": "Your standard application security tools are designed to protect your software pipeline by checking third-party components for known vulnerabilities (via SCA), analyzing source code for security flaws (via SAST), and scanning for accidentally exposed credentials (using secret scanners).But if a developer drops a…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 10,
    "action": false,
    "also": []
   },
@@ -12430,361 +12635,6 @@
    ],
    "score": 6,
    "action": true,
-   "also": []
-  },
-  {
-   "id": "5651e433fd3f",
-   "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-   "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-17T21:00:55.000Z",
-   "firstSeen": 1794964369750,
-   "summary": "Instagram is filled with people posting deepfaked content - including, as of late, from one of Meta's most prominent executives. Earlier in November, Alexandr Wang, Meta's chief AI officer, shared a short clip to promote Muse, the company's consumer AI agent. In the AI-generated clip, Wang, Meta CEO Mark Zuckerberg…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes",
-    "AI agents",
-    "Meta"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f26685f52b40",
-   "title": "'TheMailer' Phishing Kit Puts AI in the Driver's Seat",
-   "url": "https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-17T20:58:13.000Z",
-   "firstSeen": 1794964369750,
-   "summary": "The commercial kit uses attacker-supplied AI models to personalize lures, evade spam filters, and scale campaigns to tens of thousands of targets.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Phishing"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9c22240ddf2c",
-   "title": "Securely exposing Amazon Bedrock AgentCore Runtime",
-   "url": "https://aws.amazon.com/blogs/security/securely-exposing-amazon-bedrock-agentcore-runtime/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-17T20:31:30.000Z",
-   "firstSeen": 1794964369750,
-   "summary": "Amazon Bedrock AgentCore Runtime delivers a secure serverless environment to deploy AI agents and tools at scale. When you start talking to your agent, the runtime launches a dedicated isolated session that runs in its own dedicated microVM with a completely sandboxed CPU, memory, and filesystem allocation. This…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 0,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "d28a709a9144",
-   "title": "MAESTRO Is Now the De Facto Industry Standard for Agentic AI Threat Modeling",
-   "url": "https://cloudsecurityalliance.org/articles/maestro-is-now-the-de-facto-industry-standard-for-agentic-ai-threat-modeling",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:09:53.000Z",
-   "firstSeen": 1796827149110,
-   "summary": "Verified MAESTRO adoption through SANS training; IriusRisk implementation; and AWS, Microsoft, and Cisco guidance. MAESTRO is now the de facto industry standard for agentic AI threat modeling. Security educators, threat-modeling vendors, cloud architects, and practitioners use the same seven-layer method. SANS teaches…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Microsoft"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "28a082845afa",
-   "title": "Testing AI Systems: Why Static Prompt Lists Miss What Really Matters",
-   "url": "https://cloudsecurityalliance.org/articles/testing-ai-systems-why-static-prompt-lists-miss-what-really-matters",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:09:27.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "In 2026, AI testing has become a recognized imperative for organizations deploying artificial intelligence systems. While many organizations now implement some form of security testing before AI deployment, a different picture emerges from the field: AI testing that is not tied to the specific system under test can…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "522ee6359c6c",
-   "title": "NIST Just Proved It: AI Security Can’t Be Solved With Rules",
-   "url": "https://cloudsecurityalliance.org/articles/nist-just-proved-it-ai-security-can-t-be-solved-with-rules",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:09:17.000Z",
-   "firstSeen": 1796747378977,
-   "summary": "NIST's latest research argues that no finite set of AI guardrails can defend against every adversarial prompt, reinforcing a fundamental shift in how organizations should approach AI security. This blog explores why static rules alone are insufficient, why behavior provides the only stable signal of risk, and what…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "NIST"
-   ],
-   "score": 24,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9cb168f7c428",
-   "title": "The DLP Visibility Gap: Can You Truly See GenAI Data Risks?",
-   "url": "https://cloudsecurityalliance.org/articles/the-dlp-visibility-gap-can-you-truly-see-genai-data-risks",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:09:10.000Z",
-   "firstSeen": 1796659394086,
-   "summary": "Generative AI (GenAI) has quickly become one of the biggest concerns for data security teams. Employees are using AI tools to summarize documents, write code, analyze information, and complete everyday tasks. But each interaction introduces another opportunity for sensitive data to leave the organization. Many…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7a3a9993ec3d",
-   "title": "AI Agents Have Never Had More Access. Most Teams Still Can't Tell You What Their Agents Will Do With It.",
-   "url": "https://cloudsecurityalliance.org/articles/ai-agents-have-never-had-more-access-most-teams-still-can-t-tell-you-what-their-agents-will-do-with-it",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:09:07.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Guardrails, model cards and safety benchmarks pile up with every release. Without attacking the agent the way it is actually deployed, none of it tells you what it can be tricked into doing. Every enterprise has handed its AI agents more access this year than it did last year, by a wide margin. Agents read inboxes…",
-   "topics": [
-    "security",
-    "governance"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "74771b929cb5",
-   "title": "The Problem of Re-defining Human Value in the Agentic Age",
-   "url": "https://cloudsecurityalliance.org/articles/the-problem-of-re-defining-human-value-in-the-agentic-age",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:08:43.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "As agentic AI systems take on more decision-making, human value is shifting from execution to judgement. This blog explores the challenges of maintaining oversight, resisting AI-driven influence, and making effective decisions in an age of autonomous agents, while examining how behavioral security can help…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ddd7b803c4fc",
-   "title": "When Valid Agent Actions Become a Security Incident: Governing AI Agents at Machine Speed",
-   "url": "https://cloudsecurityalliance.org/articles/when-valid-agent-actions-become-a-security-incident-governing-ai-agents-at-machine-speed",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:08:24.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "An AI agent can take a thousand actions before a person has time to read the first alert. That is useful when the agent is reconciling records, triaging incidents, or carrying out a tightly defined workflow. It is dangerous when a malfunctioning or manipulated agent can compound small, individually permitted actions…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b1a6d99f7b29",
-   "title": "When AI Finds Vulnerabilities Faster Than We Can Trust Them",
-   "url": "https://cloudsecurityalliance.org/articles/when-ai-finds-vulnerabilities-faster-than-we-can-trust-them",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:08:09.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "Lessons from CISA’s CVE Quality Era for AI-assisted vulnerability management In September 2026, CISA published CVE Program: Establishing a Quality Era Framework. CISA describes growing pressure from automated and AI-enabled technologies across the software lifecycle, including development, testing, vulnerability…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "USA"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6d65713dade8",
-   "title": "How Operationalizing AI Governance Helps Securely Scale Enterprise AI Adoption",
-   "url": "https://cloudsecurityalliance.org/articles/how-operationalizing-ai-governance-helps-securely-scale-enterprise-ai-adoption",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-17T20:08:04.000Z",
-   "firstSeen": 1795570320963,
-   "summary": "Key takeaways Runtime policy enforcement shifts enterprise AI governance from retrospective compliance audits into active, inline risk prevention. AI-powered exposure management unifies security visibility by tracking interconnected risks across workforce browser extensions, hosted foundation models, and connected…",
-   "topics": [
-    "governance",
-    "regulation"
-   ],
-   "tags": [],
-   "score": 28,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "566c9c2841c6",
-   "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
-   "url": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-17T18:38:37.000Z",
-   "firstSeen": 1794964369750,
-   "summary": "A compromised key issued to AI infrastructure provider Fireworks was used by threat actors to access Cursor data and credentials.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "52bb493a934d",
-   "title": "Researchers hijack Hugging Face account for popular Kokoro AI model",
-   "url": "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-17T18:21:24.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "A Lack of ownership verification on the Hugging Face platform allowed researchers to take control of Kokoro, a text-to-speech model used in projects from Google, NVIDIA, AMD, Intel, and Amazon Web Services.",
-   "topics": [
-    "research"
-   ],
-   "tags": [
-    "Google"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "d80884a9b39d",
-   "title": "AI Framework Autonomously Weaponized Flaws in Real Attacks, Google Says",
-   "url": "https://www.securityweek.com/ai-framework-autonomously-weaponized-flaws-in-real-attacks-google-says/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-17T18:16:17.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "Threat actors are deploying multi-agent offensive frameworks to increase the velocity of multi-stage intrusions.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Google",
-    "China"
-   ],
-   "score": 18,
-   "action": false,
-   "also": [
-    {
-     "id": "632d56b4741a",
-     "source": "The Record",
-     "sourceId": "therecord",
-     "title": "Chinese state group developing automated attack tool for cyber espionage, Google says",
-     "url": "https://therecord.media/chinese-state-group-developing-automated-attack-tool-espionage",
-     "published": "2026-11-17T18:50:00.000Z",
-     "firstSeen": 1794964369750,
-     "summary": "Google released its latest AI Threat Tracker report on Monday, writing that threat actors are rapidly evolving their use of artificial intelligence in attacks — now leaning more heavily on autonomous multi-agent offensive frameworks like Artex, CAIRN, CyberStrikeAI and PentAGI to execute multi-stage intrusions at…"
-    }
-   ]
-  },
-  {
-   "id": "3bfbae046d9e",
-   "title": "Security for the agentic era, powered by Microsoft Perception",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-11-17T18:14:00.000Z",
-   "firstSeen": 1794964369750,
-   "summary": "Read about updates to Microsoft Perception and the new Microsoft Security cyber stack to defend against threats, secure agents, and protect your digital estate.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Microsoft"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "8c158022355d",
-   "title": "Pedestal AI raises $4.7 million to agentify the supply chain",
-   "url": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-17T18:04:16.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "The company uses agentic AI to make supply chains faster and more reliable.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Supply chain"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "79095ef3e784",
-   "title": "Access to Generative AI: Privilege or Right?",
-   "url": "https://www.lawfaremedia.org/article/access-to-generative-ai--privilege-or-right",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-17T18:00:08.000Z",
-   "firstSeen": 1794939862208,
-   "summary": "Access to a nascent technology often begins as a privilege and changes to a right once lack of access starts preventing meaningful societal participation. This article examines whether generative artificial intelligence may be following this path.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
    "also": []
   },
   {
