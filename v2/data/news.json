@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-18T12:28:10.385Z",
+ "generatedAt": "2026-12-18T17:50:24.699Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 915,
-  "relevant": 750,
-  "stories": 638,
-  "duplicatesMerged": 112
+  "fetched": 895,
+  "relevant": 742,
+  "stories": 631,
+  "duplicatesMerged": 111
  },
  "sources": [
   {
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 865
+   "ms": 804
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 82
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 78
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 512
+   "ms": 478
   },
   {
    "id": "algorithmwatch",
@@ -43,8 +44,8 @@
    "url": "https://algorithmwatch.org/en/feed/",
    "ok": true,
    "items": 10,
-   "kept": 7,
-   "ms": 1252
+   "kept": 6,
+   "ms": 701
   },
   {
    "id": "lawfare",
@@ -53,7 +54,7 @@
    "ok": true,
    "items": 4,
    "kept": 4,
-   "ms": 168
+   "ms": 142
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1254
+   "ms": 472
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1990
+   "ms": 1118
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 728
+   "ms": 62
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1170
+   "ms": 404
   },
   {
    "id": "nist",
@@ -97,8 +98,8 @@
    "url": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 5,
-   "ms": 486
+   "kept": 6,
+   "ms": 75
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 233
+   "ms": 366
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 588
+   "ms": 309
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 527
+   "ms": 86
   },
   {
    "id": "nextgov",
@@ -134,7 +135,7 @@
    "ok": true,
    "items": 23,
    "kept": 23,
-   "ms": 518
+   "ms": 59
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 480
+   "ms": 43
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 197
+   "ms": 25
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 201
+   "ms": 18
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 419
+   "ms": 85
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 328
+   "ms": 21
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 327
+   "ms": 18
   },
   {
    "id": "mittr-ai",
@@ -195,16 +196,15 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 359
+   "ms": 24
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": true,
-   "items": 40,
-   "kept": 3,
-   "ms": 821
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 137
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 616
+   "ms": 348
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 341
+   "ms": 30
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 180
+   "ms": 64
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 17
+   "ms": 9
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 196
+   "ms": 27
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 367
+   "ms": 116
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 159
+   "ms": 18
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 140
+   "ms": 82
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 188
+   "ms": 252
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 196
+   "ms": 39
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 578
+   "ms": 1086
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 186
+   "ms": 22
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 445
+   "ms": 408
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1147
+   "ms": 2044
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 272
+   "ms": 57
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 178
+   "ms": 47
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 692
+   "ms": 176
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 169
+   "ms": 52
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 154
+   "ms": 19
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 161
+   "ms": 118
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 437
+   "ms": 295
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 137
+   "ms": 102
   },
   {
    "id": "deepmind",
@@ -410,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 16,
-   "ms": 181
+   "kept": 17,
+   "ms": 328
   },
   {
    "id": "huggingface",
@@ -419,11 +419,67 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 37,
-   "ms": 143
+   "kept": 38,
+   "ms": 34
   }
  ],
  "items": [
+  {
+   "id": "9886881b409d",
+   "title": "There Is No Such Thing as ‘China’ in the AI Race",
+   "url": "https://www.lawfaremedia.org/article/there-is-no-such-thing-as--china--in-the-ai-race",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-18T17:00:04.000Z",
+   "firstSeen": 1797616224699,
+   "summary": "Beijing, its ministries, and its AI labs disagree over chips, risks, and speed. Those fault lines give Washington its best leverage for safer AI.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "China"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d319e68c115c",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-18T15:00:10.000Z",
+   "firstSeen": 1797616224699,
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior.",
+   "topics": [
+    "security",
+    "regulation"
+   ],
+   "tags": [],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "83013e569c5b",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-18T14:36:17.000Z",
+   "firstSeen": 1797616224699,
+   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "Google"
+   ],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
   {
    "id": "5d0201e1e7e4",
    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
@@ -444,6 +500,23 @@
    "also": []
   },
   {
+   "id": "6b984eb5f203",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-18T12:02:23.000Z",
+   "firstSeen": 1797616224699,
+   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "31bbd4f38f38",
    "title": "AI Used to Recover Shredded Documents",
    "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
@@ -457,6 +530,23 @@
    ],
    "tags": [],
    "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3bf1f5477f95",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-18T11:25:19.000Z",
+   "firstSeen": 1797616224699,
+   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 14,
    "action": false,
    "also": []
   },
@@ -510,7 +600,7 @@
    "sourceId": "wired-ai",
    "published": "2026-12-18T10:30:00.000Z",
    "firstSeen": 1797596890385,
-   "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+   "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
    "topics": [
     "research"
    ],
@@ -1075,9 +1165,20 @@
     "NIST",
     "Deepfakes"
    ],
-   "score": 8,
+   "score": 11,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "ddede1ec93e5",
+     "source": "Nextgov/FCW",
+     "sourceId": "nextgov",
+     "title": "NIST looks to help forensic examiners distinguish deepfakes from real evidence",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nist-looks-help-forensic-examiners-distinguish-deepfakes-real-evidence/417889/",
+     "published": "2026-12-18T17:31:00.000Z",
+     "firstSeen": 1797616224699,
+     "summary": "The agency issued a request for information to learn more from examiners across the country on how they approach deepfake detection."
+    }
+   ]
   },
   {
    "id": "ea351dac6c63",
@@ -12490,47 +12591,6 @@
    "also": []
   },
   {
-   "id": "4185c44064e9",
-   "title": "Major AI platforms generated viable plans for terrorist attacks, GAO finds",
-   "url": "https://www.nextgov.com/artificial-intelligence/2026/11/major-ai-platforms-generated-viable-plans-terrorist-attacks-gao-finds/417305/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-11-18T17:34:00.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Safety guardrails on ChatGPT, Claude, Gemini and Grok failed to prevent federal investigators from developing detailed plans for attacks.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "Google",
-    "USA"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "94426b82eb61",
-   "title": "More banks say customers using AI agents are on their own — even if they get hacked",
-   "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-18T17:32:10.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Citi is the latest major financial institution to put the breaks on personal finance AI agents.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "9acdbd399d88",
    "title": "US senators urge White House AI chief to fix vulnerabilities after mass outages",
    "url": "https://www.theguardian.com/us-news/2026/nov/18/jay-clayton-ai-tech-outages-infrastructure",
@@ -12550,200 +12610,6 @@
    ],
    "score": 17,
    "action": false,
-   "also": []
-  },
-  {
-   "id": "1af6f89d2fe0",
-   "title": "Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-18T16:54:52.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Discovered using AI, the memory corruption vulnerability affects the OpenJDK runtime and could allow unauthenticated attackers to take over systems.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "be6a6173137e",
-   "title": "Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool",
-   "url": "https://www.wired.com/story/artex-ai-hacking-tools/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-18T16:35:24.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Artex and similar penetration testing tools allow newbie hackers to scan targeted systems for vulnerabilities and successfully wage attacks using prompts fed to chatbots.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 12,
-   "action": false,
-   "also": [
-    {
-     "id": "be6a6173137e",
-     "source": "WIRED Security",
-     "sourceId": "wired-security",
-     "title": "Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool",
-     "url": "https://www.wired.com/story/artex-ai-hacking-tools/",
-     "published": "2026-11-18T16:35:24.000Z",
-     "firstSeen": 1795024580090,
-     "summary": "Artex and similar penetration testing tools allow newbie hackers to scan targeted systems for vulnerabilities and successfully wage attacks using prompts fed to chatbots."
-    }
-   ]
-  },
-  {
-   "id": "dd1376193904",
-   "title": "Remember the frontier AI pause? Chip companies don’t either",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-18T15:44:02.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario Amodei called for slowing advances in the most powerful AI…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "OpenAI",
-    "Anthropic"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9f91b88b9af3",
-   "title": "VeroSecurity Raises $11 Million for AI Security Engineering Platform",
-   "url": "https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-18T15:30:42.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "AI Security Engineering is a new and essential security discipline now being brought into focus by VeroSecurity.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 18,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "00070fa5ca22",
-   "title": "Incode’s extends fraud protection to AI agents with biometric liveness",
-   "url": "https://www.biometricupdate.com/202611/incodes-extends-fraud-protection-to-ai-agents-with-biometric-liveness",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-11-18T15:17:30.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "AI agents are showing up to banks, commercial websites and online service portals on behalf of both legitimate customers and fraudsters, and often with equally valid credentials. To help businesses sort agents acting on behalf of legitimate users from agentic fraud attempts, Incode has introduced biometric Know Your…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "Biometrics"
-   ],
-   "score": 11,
-   "action": false,
-   "also": [
-    {
-     "id": "3c43d94ac466",
-     "source": "Biometric Update",
-     "sourceId": "biometric",
-     "title": "Incode extends fraud protection to AI agents with biometric liveness",
-     "url": "https://www.biometricupdate.com/202611/incode-extends-fraud-protection-to-ai-agents-with-biometric-liveness",
-     "published": "2026-11-18T15:17:30.000Z",
-     "firstSeen": 1795047107570,
-     "summary": "AI agents are showing up to banks, commercial websites and online service portals on behalf of both legitimate customers and fraudsters, and often with equally valid credentials. To help businesses sort agents acting on behalf of legitimate users from agentic fraud attempts, Incode has introduced biometric Know Your…"
-    }
-   ]
-  },
-  {
-   "id": "3aa6604f0fb6",
-   "title": "Suspicious Minds: Unmonitorable AI Undermines Accountability",
-   "url": "https://www.lawfaremedia.org/article/suspicious-minds--unmonitorable-ai-undermines-accountability",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-18T15:02:01.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Advances in AI capabilities cannot come at the expense of AI scrutability.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "641aff2186b5",
-   "title": "From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters",
-   "url": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-18T15:00:10.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Attackers are using deepfakes, helpdesk impersonation, and fake IT support requests to deceive employees and gain unauthorized access to corporate systems. Specops Software examines real-world attacks and explains how stronger identity verification can help organizations prevent social engineering threats.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6ad4d3b1fd53",
-   "title": "Most SecOps Leaders Are Changing the L1 Role as Agent Use Grows",
-   "url": "https://www.infosecurity-magazine.com/news/secops-changing-l1-role-as-agent/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-18T15:00:00.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Security leaders are rapidly redesigning SOCs for the AI agent era, with 74% already deploying the technology",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 1,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "728492443c99",
-   "title": "OX Security Launches OX Radar and Response Center to Show Companies Which Cyber Threats Actually Affect Them",
-   "url": "https://www.csoonline.com/article/4250228/ox-security-launches-ox-radar-and-response-center-to-show-companies-which-cyber-threats-actually-affect-them-2.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-18T14:54:07.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "New technology monitors critical vulnerabilities and supply chain threats, automatically assessing customer exposure and guiding remediation OX Security, a leader in AI-native application protection, today announced the launch of OX Radar and Response Center, giving security teams one place to track high-priority…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Supply chain",
-    "Vulnerability"
-   ],
-   "score": 10,
-   "action": true,
    "also": []
   },
   {
@@ -13041,25 +12907,6 @@
    ],
    "tags": [],
    "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3de04e6db3ca",
-   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
-   "url": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
-   "source": "EU AI Act Newsletter",
-   "sourceId": "aiact-newsletter",
-   "published": "2026-11-10T07:58:06.000Z",
-   "firstSeen": 1794604942068,
-   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "EU AI Act"
-   ],
-   "score": 26,
    "action": false,
    "also": []
   },
