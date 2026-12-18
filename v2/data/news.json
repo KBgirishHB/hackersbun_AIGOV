@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-18T05:48:49.863Z",
+ "generatedAt": "2026-12-18T12:28:10.385Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 916,
-  "relevant": 749,
-  "stories": 637,
+  "fetched": 915,
+  "relevant": 750,
+  "stories": 638,
   "duplicatesMerged": 112
  },
  "sources": [
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1283
+   "ms": 865
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 41
+   "ms": 82
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 572
+   "ms": 512
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1202
+   "ms": 1252
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 5,
-   "kept": 5,
-   "ms": 315
+   "items": 4,
+   "kept": 4,
+   "ms": 168
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1206
+   "ms": 1254
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2222
+   "ms": 1990
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 2197
+   "ms": 728
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1158
+   "ms": 1170
   },
   {
    "id": "nist",
@@ -97,8 +97,8 @@
    "url": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 6,
-   "ms": 234
+   "kept": 5,
+   "ms": 486
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 56
+   "ms": 233
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 614
+   "ms": 588
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 607
+   "ms": 527
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 23,
    "kept": 23,
-   "ms": 81
+   "ms": 518
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 128
+   "ms": 480
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 145
+   "ms": 197
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 241
+   "ms": 201
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 327
+   "ms": 419
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 228
+   "ms": 328
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 192
+   "ms": 327
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 650
+   "ms": 359
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 1163
+   "ms": 821
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 863
+   "ms": 616
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 631
+   "ms": 341
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 689
+   "ms": 180
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 7
+   "ms": 17
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 640
+   "ms": 196
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 354
+   "ms": 367
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 188
+   "ms": 159
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 171
+   "ms": 140
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 227
+   "ms": 188
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 146
+   "ms": 196
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 770
+   "ms": 578
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 72
+   "ms": 186
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 443
+   "ms": 445
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3139
+   "ms": 1147
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 280
+   "ms": 272
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 117
+   "ms": 178
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 323
+   "ms": 692
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 149
+   "ms": 169
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 277
+   "ms": 154
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 123
+   "ms": 161
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 336
+   "ms": 437
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 109
+   "ms": 137
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 16,
-   "ms": 129
+   "ms": 181
   },
   {
    "id": "huggingface",
@@ -420,10 +420,176 @@
    "ok": true,
    "items": 40,
    "kept": 37,
-   "ms": 123
+   "ms": 143
   }
  ],
  "items": [
+  {
+   "id": "5d0201e1e7e4",
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-18T12:20:42.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 2,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "31bbd4f38f38",
+   "title": "AI Used to Recover Shredded Documents",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2026-12-18T12:01:55.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "This technology isn’t new, but now it’s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "1a9721bb53dd",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-18T11:04:15.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Anthropic"
+   ],
+   "score": 14,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "f28aec6732d3",
+   "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-18T10:49:58.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data leakage and suspicious…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Prompt injection",
+    "Jailbreak",
+    "AI agents"
+   ],
+   "score": 21,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "88fc07a0b649",
+   "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+   "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+   "source": "WIRED AI",
+   "sourceId": "wired-ai",
+   "published": "2026-12-18T10:30:00.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+   "topics": [
+    "research"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a7f1870b3a83",
+   "title": "NIST wants forensic labs’ deepfake findings to stand up in court",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-18T10:01:21.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "NIST",
+    "Deepfakes"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "0cea213f30fc",
+   "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-18T09:50:34.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 18,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "4e6c4eb2fd22",
+   "title": "Employee Readiness for AI Cyber Threats Falls Short",
+   "url": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-12-18T09:45:00.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "0b17f4c1d1a9",
+   "title": "Attackers will know more about your software’s flaws than you do in 2027",
+   "url": "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-18T09:00:00.000Z",
+   "firstSeen": 1797596890385,
+   "summary": "AI has made it cheap and easy to find the flaws buried in an organization’s software. And after twenty years of layering code changes, open-source dependencies and new tools on top, many businesses understand very little about where these flaws actually lie. In 2027, that blind spot will become attackers’ biggest…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 3,
+   "action": false,
+   "also": []
+  },
   {
    "id": "7ee797825299",
    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -12578,159 +12744,6 @@
    ],
    "score": 10,
    "action": true,
-   "also": []
-  },
-  {
-   "id": "ef406a4eb2d7",
-   "title": "AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor",
-   "url": "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-18T12:15:00.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "TL;DR Attackers move first. On average, exploitation now starts before a patch exists (Mandiant M-Trends 2026). In 1H 2026, 23% of vulnerabilities VulnCheck added to its exploited list were hit on or before disclosure day. AI pentesting vendors aren't interchangeable. Most look convincing in a demo. The gaps show up…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 12,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "355fbebb7feb",
-   "title": "Microsoft Takes Perception Agentic Security Platform Out of Preview",
-   "url": "https://www.securityweek.com/microsoft-takes-perception-agentic-security-platform-out-of-preview/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-18T12:14:23.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Four blue team agents and the Recon Agent are now generally available, while integrations and vulnerability shielding are in preview.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability",
-    "Microsoft"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "892fa93f4043",
-   "title": "Quality Isn’t The Main Worry About AI Pentesting — Data Privacy and Production Safety Are",
-   "url": "https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-18T11:03:57.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "AI is speeding up how software is built, which means more code, more changes, and more chances for vulnerabilities to reach production. It's speeding up how attackers find and exploit them too, with time-to-exploit now down to a single day. Security testing has to keep up with both. AI pentesting has emerged as a way…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Privacy"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5675b059aefa",
-   "title": "Three AI Models Agree on Just One of 121 Potential Code Flaws",
-   "url": "https://www.infosecurity-magazine.com/news/ai-models-vulnerability-findings/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-18T10:00:00.000Z",
-   "firstSeen": 1795024580090,
-   "summary": "Echo tested Claude Mythos, GPT-5.6 Sol and GLM-5.3 on the same code and found little overlap",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "cd0232ca0b44",
-   "title": "Ubuntu AI security patches are here, if you’re willing to test them yourself",
-   "url": "https://www.helpnetsecurity.com/2026/11/18/ubuntu-ai-security-patches-edge-archive/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-18T08:47:50.000Z",
-   "firstSeen": 1794992478111,
-   "summary": "Canonical is letting Ubuntu Pro customers install security patches written by AI agents before its engineers finish reviewing and testing them. The patches come from Surge, a system Canonical built to fix known vulnerabilities in Ubuntu’s userspace software, meaning everything outside the operating system’s kernel…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability"
-   ],
-   "score": 20,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "eef5a054f878",
-   "title": "How organizations can secure their AI-generated code",
-   "url": "https://www.csoonline.com/article/3633403/how-organizations-can-secure-their-ai-code.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-18T08:25:00.000Z",
-   "firstSeen": 1794992478111,
-   "summary": "The IT manager didn’t know the company hired a “vibe coder” straight out of school. By the time they met a few months later, the new hire had already built a web application that operated with customer data and private contracts. The app ran under a domain the new hire controlled, stored data on Supabase’s free plan…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2842b57da90a",
-   "title": "THE HACK: How many cloud sovereignty tiers?",
-   "url": "https://www.rapporteur.com/news/the-hack-how-many-cloud-sovereignty-tiers/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-18T06:31:50.000Z",
-   "firstSeen": 1794992478111,
-   "summary": "In today's edition: AI safety, Kids Act, data transfers",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 3,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f6d4bc49afed",
-   "title": "Managing frontier AI risk: From training to deployment",
-   "url": "https://openai.com/index/managing-frontier-ai-risk",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-18T06:00:00.000Z",
-   "firstSeen": 1795047107570,
-   "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 10,
-   "action": false,
    "also": []
   },
   {
