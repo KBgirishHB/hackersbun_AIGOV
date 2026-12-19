@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-19T17:31:50.068Z",
+ "generatedAt": "2026-12-19T20:28:05.076Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 729,
-  "stories": 622,
+  "sourcesOk": 44,
+  "fetched": 933,
+  "relevant": 727,
+  "stories": 620,
   "duplicatesMerged": 107
  },
  "sources": [
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 993
+   "ms": 1132
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 64
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 146
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 587
+   "ms": 1076
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +45,16 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 957
+   "ms": 1068
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 2,
-   "kept": 2,
-   "ms": 169
+   "items": 1,
+   "kept": 1,
+   "ms": 562
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 932
+   "ms": 1070
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1301
+   "ms": 1699
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 400
+   "ms": 1241
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 866
+   "ms": 921
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 311
+   "ms": 78
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 139
+   "ms": 63
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 440
+   "ms": 352
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 76
+   "ms": 54
   },
   {
    "id": "nextgov",
@@ -134,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 351
+   "ms": 213
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 370
+   "ms": 94
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 158
+   "ms": 111
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 83
+   "ms": 105
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 280
+   "ms": 329
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 173
+   "ms": 84
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 202
+   "ms": 38
   },
   {
    "id": "mittr-ai",
@@ -195,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 232
+   "ms": 77
   },
   {
    "id": "register-ai",
@@ -204,7 +205,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 595
+   "ms": 509
   },
   {
    "id": "biometric",
@@ -213,7 +214,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 598
+   "ms": 616
   },
   {
    "id": "krebs",
@@ -222,7 +223,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 365
+   "ms": 135
   },
   {
    "id": "securityweek",
@@ -231,7 +232,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 174
+   "ms": 93
   },
   {
    "id": "wired-security",
@@ -240,7 +241,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 14
+   "ms": 16
   },
   {
    "id": "csoonline",
@@ -249,7 +250,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 194
+   "ms": 72
   },
   {
    "id": "infosecmag",
@@ -258,7 +259,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 234
+   "ms": 218
   },
   {
    "id": "helpnet",
@@ -267,7 +268,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 196
+   "ms": 39
   },
   {
    "id": "therecord",
@@ -276,7 +277,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 159
+   "ms": 152
   },
   {
    "id": "thehackernews",
@@ -285,7 +286,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 345
+   "ms": 363
   },
   {
    "id": "bleeping",
@@ -294,7 +295,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 153
+   "ms": 34
   },
   {
    "id": "darkreading",
@@ -303,7 +304,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 571
+   "ms": 1645
   },
   {
    "id": "schneier",
@@ -312,7 +313,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 160
+   "ms": 35
   },
   {
    "id": "google-security",
@@ -321,7 +322,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 557
+   "ms": 403
   },
   {
    "id": "msft-security",
@@ -330,7 +331,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1263
+   "ms": 3260
   },
   {
    "id": "aws-security",
@@ -339,7 +340,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 254
+   "ms": 77
   },
   {
    "id": "unit42",
@@ -348,7 +349,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 172
+   "ms": 137
   },
   {
    "id": "trailofbits",
@@ -357,7 +358,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 698
+   "ms": 342
   },
   {
    "id": "embracethered",
@@ -366,7 +367,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 227
+   "ms": 100
   },
   {
    "id": "owasp-genai",
@@ -375,7 +376,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 160
+   "ms": 73
   },
   {
    "id": "willison-pi",
@@ -384,7 +385,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 117
+   "ms": 672
   },
   {
    "id": "csa",
@@ -393,7 +394,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 673
+   "ms": 261
   },
   {
    "id": "openai",
@@ -402,7 +403,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 132
+   "ms": 115
   },
   {
    "id": "deepmind",
@@ -411,7 +412,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 198
+   "ms": 138
   },
   {
    "id": "huggingface",
@@ -420,7 +421,7 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 137
+   "ms": 107
   }
  ],
  "items": [
@@ -12283,44 +12284,6 @@
     "USA"
    ],
    "score": 15,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "bc1917f921c5",
-   "title": "Navigating Vulnerability Hysteria in the AI Era",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-19T19:46:44.000Z",
-   "firstSeen": 1795131882544,
-   "summary": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c7ce7d2e593f",
-   "title": "ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories",
-   "url": "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-19T18:47:58.000Z",
-   "firstSeen": 1795131882544,
-   "summary": "The easiest way to fool someone is to give them something they already expect. A job offer. A message about a service outage. A familiar app. Nothing looks strange at first. And that's the problem. This week's stories show how ordinary things are being used to steal data, spread malware, and get people to hand over…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Jailbreak"
-   ],
-   "score": 21,
    "action": false,
    "also": []
   },
