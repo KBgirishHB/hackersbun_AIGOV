@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-19T20:28:05.076Z",
+ "generatedAt": "2026-12-19T23:22:59.572Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 44,
-  "fetched": 933,
-  "relevant": 727,
-  "stories": 620,
+  "sourcesOk": 43,
+  "fetched": 893,
+  "relevant": 725,
+  "stories": 618,
   "duplicatesMerged": 107
  },
  "sources": [
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1132
+   "ms": 890
   },
   {
    "id": "aiact-newsletter",
@@ -27,7 +27,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 146
+   "ms": 65
   },
   {
    "id": "fli",
@@ -36,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 1076
+   "ms": 726
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1068
+   "ms": 808
   },
   {
    "id": "lawfare",
@@ -54,7 +54,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 562
+   "ms": 76
   },
   {
    "id": "euractiv",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1070
+   "ms": 720
   },
   {
    "id": "edpb",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1699
+   "ms": 1902
   },
   {
    "id": "europarl",
@@ -81,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 1241
+   "ms": 271
   },
   {
    "id": "cnil",
@@ -90,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 921
+   "ms": 693
   },
   {
    "id": "nist",
@@ -99,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 78
+   "ms": 254
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 63
+   "ms": 86
   },
   {
    "id": "cisa",
@@ -117,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 352
+   "ms": 381
   },
   {
    "id": "fedscoop",
@@ -126,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 54
+   "ms": 358
   },
   {
    "id": "nextgov",
@@ -135,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 213
+   "ms": 510
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 94
+   "ms": 39
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 111
+   "ms": 47
   },
   {
    "id": "verge-ai",
@@ -161,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 105
+   "ms": 36
   },
   {
    "id": "ars-ai",
@@ -170,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 329
+   "ms": 262
   },
   {
    "id": "wired-ai",
@@ -179,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 84
+   "ms": 43
   },
   {
    "id": "guardian-ai",
@@ -187,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 38
+   "ms": 40
   },
   {
    "id": "mittr-ai",
@@ -196,16 +196,15 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 77
+   "ms": 59
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": true,
-   "items": 40,
-   "kept": 3,
-   "ms": 509
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 382
   },
   {
    "id": "biometric",
@@ -214,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 616
+   "ms": 598
   },
   {
    "id": "krebs",
@@ -223,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 135
+   "ms": 138
   },
   {
    "id": "securityweek",
@@ -232,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 93
+   "ms": 63
   },
   {
    "id": "wired-security",
@@ -241,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 16
+   "ms": 15
   },
   {
    "id": "csoonline",
@@ -250,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 72
+   "ms": 54
   },
   {
    "id": "infosecmag",
@@ -259,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 218
+   "ms": 190
   },
   {
    "id": "helpnet",
@@ -268,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 39
+   "ms": 279
   },
   {
    "id": "therecord",
@@ -277,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 152
+   "ms": 140
   },
   {
    "id": "thehackernews",
@@ -286,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 363
+   "ms": 139
   },
   {
    "id": "bleeping",
@@ -304,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1645
+   "ms": 419
   },
   {
    "id": "schneier",
@@ -313,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 35
+   "ms": 33
   },
   {
    "id": "google-security",
@@ -322,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 403
+   "ms": 466
   },
   {
    "id": "msft-security",
@@ -331,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3260
+   "ms": 1205
   },
   {
    "id": "aws-security",
@@ -340,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 77
+   "ms": 88
   },
   {
    "id": "unit42",
@@ -349,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 137
+   "ms": 84
   },
   {
    "id": "trailofbits",
@@ -358,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 342
+   "ms": 303
   },
   {
    "id": "embracethered",
@@ -367,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 100
+   "ms": 64
   },
   {
    "id": "owasp-genai",
@@ -376,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 73
+   "ms": 84
   },
   {
    "id": "willison-pi",
@@ -385,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 672
+   "ms": 61
   },
   {
    "id": "csa",
@@ -394,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 261
+   "ms": 233
   },
   {
    "id": "openai",
@@ -403,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 115
+   "ms": 106
   },
   {
    "id": "deepmind",
@@ -412,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 138
+   "ms": 319
   },
   {
    "id": "huggingface",
@@ -421,10 +420,29 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 107
+   "ms": 127
   }
  ],
  "items": [
+  {
+   "id": "90ef26fb2ae0",
+   "title": "Germany opens door to foreign facial recognition providers under intelligence reforms",
+   "url": "https://www.biometricupdate.com/202612/germany-opens-door-to-foreign-facial-recognition-providers-under-intelligence-reforms",
+   "source": "Biometric Update",
+   "sourceId": "biometric",
+   "published": "2026-12-19T21:01:54.000Z",
+   "firstSeen": 1797722579572,
+   "summary": "Germany’s intelligence agencies could gain access to foreign commercial facial recognition capabilities of the kind offered by Clearview AI and PimEyes under newly approved legislation that explicitly permits biometric searches through providers outside the European Union, despite European restrictions on how facial…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "Biometrics"
+   ],
+   "score": 3,
+   "action": false,
+   "also": []
+  },
   {
    "id": "8cb777066a30",
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -12226,64 +12244,6 @@
     "AI agents"
    ],
    "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "08d593f2b276",
-   "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
-   "url": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-19T22:40:03.000Z",
-   "firstSeen": 1795131882544,
-   "summary": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "454c72a79b1f",
-   "title": "Your AWS Security, Identity, and Governance guide to re:Invent 2026",
-   "url": "https://aws.amazon.com/blogs/security/your-aws-security-identity-and-governance-guide-to-reinvent-2026/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-19T22:31:34.000Z",
-   "firstSeen": 1795131882544,
-   "summary": "The AWS Security, Identity, and Governance team invites you to join us at re:Invent in Las Vegas from November 30 to December 4, 2026. You know all too well that AI agents now act on their own across the systems you run, and that changes what identity, detection, network protection, and governance have to cover.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "75174755c442",
-   "title": "Lawmakers launch new AI safety caucus amid rising security concerns",
-   "url": "https://therecord.media/lawmakers-launch-new-ai-safety-caucus",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-19T21:19:00.000Z",
-   "firstSeen": 1795131882544,
-   "summary": "Seven of 26 founding members of the caucus are Republicans, a notable number given the White House’s steadfast opposition to regulating AI.",
-   "topics": [
-    "governance",
-    "regulation"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 15,
    "action": false,
    "also": []
   },
