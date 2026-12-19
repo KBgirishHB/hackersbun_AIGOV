@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-19T13:04:09.228Z",
+ "generatedAt": "2026-12-19T17:31:50.068Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 916,
-  "relevant": 732,
-  "stories": 624,
-  "duplicatesMerged": 108
+  "fetched": 914,
+  "relevant": 729,
+  "stories": 622,
+  "duplicatesMerged": 107
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1138
+   "ms": 993
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 47
+   "ms": 64
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 1055
+   "ms": 587
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1397
+   "ms": 957
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 4,
-   "kept": 4,
-   "ms": 195
+   "items": 2,
+   "kept": 2,
+   "ms": 169
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1172
+   "ms": 932
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 2088
+   "ms": 1301
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 311
+   "ms": 400
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1451
+   "ms": 866
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 209
+   "ms": 311
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 121
+   "ms": 139
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 631
+   "ms": 440
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 629
+   "ms": 76
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 430
+   "ms": 351
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 61
+   "ms": 370
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 34
+   "ms": 158
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 40
+   "ms": 83
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 378
+   "ms": 280
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 51
+   "ms": 173
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 37
+   "ms": 202
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 88
+   "ms": 232
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 935
+   "ms": 595
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 604
+   "ms": 598
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 71
+   "ms": 365
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 90
+   "ms": 174
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 7
+   "ms": 14
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 70
+   "ms": 194
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 224
+   "ms": 234
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 28
+   "ms": 196
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 100
+   "ms": 159
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 190
+   "ms": 345
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 124
+   "ms": 153
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 529
+   "ms": 571
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 126
+   "ms": 160
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 546
+   "ms": 557
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2062
+   "ms": 1263
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 127
+   "ms": 254
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 194
+   "ms": 172
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 159
+   "ms": 698
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 80
+   "ms": 227
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 100
+   "ms": 160
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 105
+   "ms": 117
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 263
+   "ms": 673
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 109
+   "ms": 132
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 136
+   "ms": 198
   },
   {
    "id": "huggingface",
@@ -420,10 +420,31 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 142
+   "ms": 137
   }
  ],
  "items": [
+  {
+   "id": "8cb777066a30",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-19T15:26:32.000Z",
+   "firstSeen": 1797701510068,
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
   {
    "id": "b2c31347aa52",
    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -12103,6 +12124,35 @@
    "also": []
   },
   {
+   "id": "fc69899c710d",
+   "title": "European Commission confirms AI-generated cyberattack disrupted its systems",
+   "url": "https://www.helpnetsecurity.com/2026/11/20/european-commission-ai-generated-cyberattack-publicly-available-tool/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-11-20T08:52:29.000Z",
+   "firstSeen": 1795190475160,
+   "summary": "The European Commission has confirmed it was hit by a cyberattack that misused a publicly available AI tool and forced the institution to take several of its applications offline. Commission spokesperson Thomas Regnier gave the confirmation at Thursday’s midday press briefing in Brussels. Politico was the first to…",
+   "topics": [
+    "incidents",
+    "regulation"
+   ],
+   "tags": [],
+   "score": 24,
+   "action": false,
+   "also": [
+    {
+     "id": "b13e411ec257",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
+     "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
+     "published": "2026-11-20T10:51:42.000Z",
+     "firstSeen": 1795190475160,
+     "summary": "The Commission took certain services offline to contain the incident, but it has no evidence of a data breach."
+    }
+   ]
+  },
+  {
    "id": "6eb7243e216d",
    "title": "Do AI’s mathematical advances put PKI under threat?",
    "url": "https://www.csoonline.com/article/4248694/do-ais-mathematical-advances-put-pki-under-threat.html",
@@ -12271,102 +12321,6 @@
     "Jailbreak"
    ],
    "score": 21,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "edda69bcd2fb",
-   "title": "Google Built a Giant ‘Mirror Dimension’ Internet to Test Its Chrome AI Agents",
-   "url": "https://www.wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents/",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "published": "2026-11-19T17:00:00.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "The company’s alternate-universe internet serves as a massive sandbox that allows the Chrome team to properly train AI browsing agents—without the risk of them going rogue.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Google"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1bff46fd0f63",
-   "title": "European Commission confirms cyberattack, says hackers used AI tool",
-   "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-19T15:15:00.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "POLITICO had reported CERT-EU had identified the attackers’ use of ARTEX, an open-source AI hacking platform that the FBI last week warned was being used both by criminals and state-sponsored groups.",
-   "topics": [
-    "security",
-    "incidents",
-    "regulation"
-   ],
-   "tags": [],
-   "score": 22,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3fc50a964d06",
-   "title": "European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline",
-   "url": "https://www.infosecurity-magazine.com/news/commission-ai-attack-systems/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-19T14:45:00.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "The European Commission said the attack targeted “individual systems”, with reports that attackers leveraged ARTEX in the campaign",
-   "topics": [
-    "security",
-    "regulation",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 27,
-   "action": false,
-   "also": [
-    {
-     "id": "fc69899c710d",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "European Commission confirms AI-generated cyberattack disrupted its systems",
-     "url": "https://www.helpnetsecurity.com/2026/11/20/european-commission-ai-generated-cyberattack-publicly-available-tool/",
-     "published": "2026-11-20T08:52:29.000Z",
-     "firstSeen": 1795190475160,
-     "summary": "The European Commission has confirmed it was hit by a cyberattack that misused a publicly available AI tool and forced the institution to take several of its applications offline. Commission spokesperson Thomas Regnier gave the confirmation at Thursday’s midday press briefing in Brussels. Politico was the first to…"
-    },
-    {
-     "id": "b13e411ec257",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
-     "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
-     "published": "2026-11-20T10:51:42.000Z",
-     "firstSeen": 1795190475160,
-     "summary": "The Commission took certain services offline to contain the incident, but it has no evidence of a data breach."
-    }
-   ]
-  },
-  {
-   "id": "d578bff2d649",
-   "title": "The Data Is the Target",
-   "url": "https://www.lawfaremedia.org/article/the-data-is-the-target",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-19T14:00:06.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "The rise of AI analysis based on large amounts of data opens the door to data corruption as a military strategy. However, this also has potentially profound implications for civilian usage of data.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 0,
    "action": false,
    "also": []
   },
