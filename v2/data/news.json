@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-19T01:09:22.302Z",
+ "generatedAt": "2026-12-19T06:52:15.053Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 925,
-  "relevant": 741,
-  "stories": 629,
-  "duplicatesMerged": 112
+  "fetched": 915,
+  "relevant": 738,
+  "stories": 627,
+  "duplicatesMerged": 111
  },
  "sources": [
   {
@@ -18,16 +18,15 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 908
+   "ms": 1134
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "kept": 3,
-   "ms": 87
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 50
   },
   {
    "id": "fli",
@@ -36,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 795
+   "ms": 554
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1183
+   "ms": 1074
   },
   {
    "id": "lawfare",
@@ -54,7 +53,7 @@
    "ok": true,
    "items": 3,
    "kept": 3,
-   "ms": 134
+   "ms": 1103
   },
   {
    "id": "euractiv",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 789
+   "ms": 610
   },
   {
    "id": "edpb",
@@ -72,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1488
+   "ms": 2000
   },
   {
    "id": "europarl",
@@ -81,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 808
+   "ms": 359
   },
   {
    "id": "cnil",
@@ -90,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 701
+   "ms": 1023
   },
   {
    "id": "nist",
@@ -99,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 6,
-   "ms": 231
+   "ms": 60
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 44
+   "ms": 118
   },
   {
    "id": "cisa",
@@ -117,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 367
+   "ms": 523
   },
   {
    "id": "fedscoop",
@@ -126,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 50
+   "ms": 555
   },
   {
    "id": "nextgov",
@@ -135,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 247
+   "ms": 813
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 42
+   "ms": 92
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 45
+   "ms": 216
   },
   {
    "id": "verge-ai",
@@ -161,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 42
+   "ms": 183
   },
   {
    "id": "ars-ai",
@@ -170,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 247
+   "ms": 549
   },
   {
    "id": "wired-ai",
@@ -179,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 50
+   "ms": 261
   },
   {
    "id": "guardian-ai",
@@ -187,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 28
+   "ms": 302
   },
   {
    "id": "mittr-ai",
@@ -196,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 49
+   "ms": 412
   },
   {
    "id": "register-ai",
@@ -205,15 +204,16 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 422
+   "ms": 872
   },
   {
    "id": "biometric",
    "name": "Biometric Update",
    "url": "https://www.biometricupdate.com/feed",
-   "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 10124
+   "ok": true,
+   "items": 10,
+   "kept": 10,
+   "ms": 813
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 129
+   "ms": 307
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 67
+   "ms": 247
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 14
+   "ms": 16
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 56
+   "ms": 383
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 192
+   "ms": 314
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 49
+   "ms": 117
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 132
+   "ms": 300
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 143
+   "ms": 314
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 55
+   "ms": 178
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 420
+   "ms": 607
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 35
+   "ms": 181
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 385
+   "ms": 657
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2198
+   "ms": 3165
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 84
+   "ms": 162
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 66
+   "ms": 107
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 425
+   "ms": 403
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 89
+   "ms": 190
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 68
+   "ms": 192
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 98
+   "ms": 719
   },
   {
    "id": "csa",
@@ -392,8 +392,8 @@
    "url": "https://cloudsecurityalliance.org/blog/feed/",
    "ok": true,
    "items": 20,
-   "kept": 20,
-   "ms": 180
+   "kept": 19,
+   "ms": 197
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 96
+   "ms": 106
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 80
+   "ms": 352
   },
   {
    "id": "huggingface",
@@ -420,7 +420,7 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 124
+   "ms": 166
   }
  ],
  "items": [
@@ -12450,50 +12450,21 @@
    "also": []
   },
   {
-   "id": "3ec495cbc7f2",
-   "title": "AI agents inherit employee access, and nobody’s watching how they use it",
-   "url": "https://www.helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report/",
+   "id": "3dfc63b9fe88",
+   "title": "Palo Alto Networks to acquire Applied Compute for $4.5 billion",
+   "url": "https://www.helpnetsecurity.com/2026/11/19/palo-alto-networks-acquires-applied-compute/",
    "source": "Help Net Security",
    "sourceId": "helpnet",
-   "published": "2026-11-19T05:00:37.000Z",
-   "firstSeen": 1795074539733,
-   "summary": "AI agents that employees build inside project trackers, CRMs and automation tools often run on the credentials of the person who created them and carry that person’s access to company data, according to Nudge Security. Source: Nudge Security The AI Adoption in Practice 2026 report draws on anonymized, aggregated…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "8100ae0fed45",
-   "title": "Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion",
-   "url": "https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-19T03:25:23.000Z",
-   "firstSeen": 1795074539733,
-   "summary": "The all-stock deal will give the cybersecurity company a platform for fine-tuning and running open-weight AI models in public and sovereign clouds.",
+   "published": "2026-11-19T10:23:41.000Z",
+   "firstSeen": 1795108542797,
+   "summary": "Palo Alto Networks will acquire Applied Compute, a platform for post-training and inference of open-weight AI models. The all-stock transaction is valued at $4.5 billion, subject to adjustments. The acquisition will bring Applied Compute’s platform and world-class AI research team to Palo Alto Networks to help…",
    "topics": [
     "security"
    ],
    "tags": [],
-   "score": 13,
+   "score": 7,
    "action": false,
    "also": [
-    {
-     "id": "3dfc63b9fe88",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "Palo Alto Networks to acquire Applied Compute for $4.5 billion",
-     "url": "https://www.helpnetsecurity.com/2026/11/19/palo-alto-networks-acquires-applied-compute/",
-     "published": "2026-11-19T10:23:41.000Z",
-     "firstSeen": 1795108542797,
-     "summary": "Palo Alto Networks will acquire Applied Compute, a platform for post-training and inference of open-weight AI models. The all-stock transaction is valued at $4.5 billion, subject to adjustments. The acquisition will bring Applied Compute’s platform and world-class AI research team to Palo Alto Networks to help…"
-    },
     {
      "id": "32293cb3a6d3",
      "source": "CSO Online",
@@ -12505,25 +12476,6 @@
      "summary": "Palo Alto Networks has agreed to buy Applied Compute in an all-stock deal valued at $4.5 billion, a move the company said will let it train, deploy and secure open-weight AI models for enterprises in the public cloud or in their own sovereign environments. “The acquisition will bring Applied Compute’s platform and…"
     }
    ]
-  },
-  {
-   "id": "005b85eec82e",
-   "title": "CSAI Foundation Announces Availability of RiskRubric to Help Enterprises Evaluate AI Risk",
-   "url": "https://cloudsecurityalliance.org/articles/csai-foundation-announces-availability-of-riskrubric-to-help-enterprises-evaluate-ai-risk",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-19T01:28:56.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "With support from Deloitte Italy, PointGuardAI, and Tumeryk, the platform brings comparable risk ratings to AI models and MCP servers SEATTLE – Nov. 23, 2026 — The Cloud Security Alliance (CSA), the world's leading not-for-profit organization committed to AI, cloud, and Zero Trust cybersecurity education, today…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "MCP"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
   },
   {
    "id": "58ffbf8bff15",
