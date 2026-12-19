@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-18T21:49:54.355Z",
+ "generatedAt": "2026-12-19T01:09:22.302Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 915,
-  "relevant": 738,
-  "stories": 626,
+  "fetched": 925,
+  "relevant": 741,
+  "stories": 629,
   "duplicatesMerged": 112
  },
  "sources": [
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1473
+   "ms": 908
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 105
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 87
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 546
+   "ms": 795
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1390
+   "ms": 1183
   },
   {
    "id": "lawfare",
@@ -53,7 +54,7 @@
    "ok": true,
    "items": 3,
    "kept": 3,
-   "ms": 298
+   "ms": 134
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 788
+   "ms": 789
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1752
+   "ms": 1488
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 1421
+   "ms": 808
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 692
+   "ms": 701
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 6,
-   "ms": 183
+   "ms": 231
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 315
+   "ms": 44
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 837
+   "ms": 367
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 632
+   "ms": 50
   },
   {
    "id": "nextgov",
@@ -134,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 805
+   "ms": 247
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 648
+   "ms": 42
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 190
+   "ms": 45
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 122
+   "ms": 42
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 336
+   "ms": 247
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 138
+   "ms": 50
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 211
+   "ms": 28
   },
   {
    "id": "mittr-ai",
@@ -195,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 177
+   "ms": 49
   },
   {
    "id": "register-ai",
@@ -204,16 +205,15 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 610
+   "ms": 422
   },
   {
    "id": "biometric",
    "name": "Biometric Update",
    "url": "https://www.biometricupdate.com/feed",
-   "ok": true,
-   "items": 10,
-   "kept": 10,
-   "ms": 540
+   "ok": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 10124
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 209
+   "ms": 129
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 183
+   "ms": 67
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 17
+   "ms": 14
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 170
+   "ms": 56
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 294
+   "ms": 192
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 100
+   "ms": 49
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 130
+   "ms": 132
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 227
+   "ms": 143
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 159
+   "ms": 55
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 511
+   "ms": 420
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 192
+   "ms": 35
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 420
+   "ms": 385
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1241
+   "ms": 2198
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 329
+   "ms": 84
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 111
+   "ms": 66
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 476
+   "ms": 425
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 156
+   "ms": 89
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 209
+   "ms": 68
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 618
+   "ms": 98
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 545
+   "ms": 180
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 206
+   "ms": 96
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 567
+   "ms": 80
   },
   {
    "id": "huggingface",
@@ -420,10 +420,104 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 100
+   "ms": 124
   }
  ],
  "items": [
+  {
+   "id": "2afd3b287ffb",
+   "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+   "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+   "source": "AWS Security Blog",
+   "sourceId": "aws-security",
+   "published": "2026-12-19T00:58:28.000Z",
+   "firstSeen": 1797642562302,
+   "summary": "Threat actors, including state-linked and financially motivated groups, need far less hands-on skill at the keyboard. They pass the intrusion to an orchestrator; a control layer that plans, routes and governs tasks across a team of AI agents and their tools. A planner agent decides what to try next, and worker agents…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "80085e4da92b",
+   "title": "Managing vulnerabilities across the software lifecycle on AWS",
+   "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
+   "source": "AWS Security Blog",
+   "sourceId": "aws-security",
+   "published": "2026-12-19T00:55:40.000Z",
+   "firstSeen": 1797642562302,
+   "summary": "On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), which directs federal civilian agencies to inventory their internet-facing systems, remove exposure they do not need, and use advanced AI and super intelligence (SI) models and tools to find, validate, and rank…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "USA"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "8a88199d40ea",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-18T23:43:27.000Z",
+   "firstSeen": 1797642562302,
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 19,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "54de01b15187",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "source": "Ars Technica AI",
+   "sourceId": "ars-ai",
+   "published": "2026-12-18T21:59:31.000Z",
+   "firstSeen": 1797642562302,
+   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "Google"
+   ],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d9e2ef96a124",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-18T21:36:22.000Z",
+   "firstSeen": 1797642562302,
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Critical infrastructure"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
   {
    "id": "2cbbb0dbf7a8",
    "title": "Darwinium appoints new CEO to drive US expansion, AI fraud prevention",
@@ -12428,45 +12522,6 @@
     "MCP"
    ],
    "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7d0ab9ba0e34",
-   "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
-   "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-18T23:45:00.000Z",
-   "firstSeen": 1795047107570,
-   "summary": "The Microsoft CEO downplayed the recent Outlook outage while noting that AI was causing both opportunities and new challenges for securing much of the connected world.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Critical infrastructure",
-    "Microsoft"
-   ],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7814732be520",
-   "title": "AI unearths ‘internet breaker’ flaws in Nginx web server",
-   "url": "https://www.csoonline.com/article/4250460/ai-unearths-internet-breaker-flaws-in-nginx-web-server.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-18T23:36:40.000Z",
-   "firstSeen": 1795047107570,
-   "summary": "Nginx, the web server estimated to power a third of the internet, has shipped fixes for multiple vulnerabilities, including a critical unauthenticated remote code execution flaw that puts millions of websites at risk and has existed in the code for over a decade. Researchers from several security firms independently…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 9,
    "action": false,
    "also": []
   },
