@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-19T06:52:15.053Z",
+ "generatedAt": "2026-12-19T13:04:09.228Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 915,
-  "relevant": 738,
-  "stories": 627,
-  "duplicatesMerged": 111
+  "fetched": 916,
+  "relevant": 732,
+  "stories": 624,
+  "duplicatesMerged": 108
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1134
+   "ms": 1138
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 50
+   "ms": 47
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 554
+   "ms": 1055
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1074
+   "ms": 1397
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 3,
-   "kept": 3,
-   "ms": 1103
+   "items": 4,
+   "kept": 4,
+   "ms": 195
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 610
+   "ms": 1172
   },
   {
    "id": "edpb",
@@ -70,8 +70,8 @@
    "url": "https://edpb.europa.eu/feed/news_en",
    "ok": true,
    "items": 10,
-   "kept": 10,
-   "ms": 2000
+   "kept": 8,
+   "ms": 2088
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 359
+   "ms": 311
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1023
+   "ms": 1451
   },
   {
    "id": "nist",
@@ -97,8 +97,8 @@
    "url": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 6,
-   "ms": 60
+   "kept": 5,
+   "ms": 209
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 118
+   "ms": 121
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 523
+   "ms": 631
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 555
+   "ms": 629
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 813
+   "ms": 430
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 92
+   "ms": 61
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 216
+   "ms": 34
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 183
+   "ms": 40
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 549
+   "ms": 378
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 261
+   "ms": 51
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 302
+   "ms": 37
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 412
+   "ms": 88
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 872
+   "ms": 935
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 813
+   "ms": 604
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 307
+   "ms": 71
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 247
+   "ms": 90
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 16
+   "ms": 7
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 383
+   "ms": 70
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 314
+   "ms": 224
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 117
+   "ms": 28
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 300
+   "ms": 100
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 314
+   "ms": 190
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 178
+   "ms": 124
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 607
+   "ms": 529
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 181
+   "ms": 126
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 657
+   "ms": 546
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3165
+   "ms": 2062
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 162
+   "ms": 127
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 107
+   "ms": 194
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 403
+   "ms": 159
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 190
+   "ms": 80
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 192
+   "ms": 100
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 719
+   "ms": 105
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 197
+   "ms": 263
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 106
+   "ms": 109
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 352
+   "ms": 136
   },
   {
    "id": "huggingface",
@@ -420,10 +420,29 @@
    "ok": true,
    "items": 40,
    "kept": 36,
-   "ms": 166
+   "ms": 142
   }
  ],
  "items": [
+  {
+   "id": "b2c31347aa52",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-19T06:57:04.000Z",
+   "firstSeen": 1797685449228,
+   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Meta"
+   ],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
   {
    "id": "2afd3b287ffb",
    "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
@@ -12276,81 +12295,42 @@
    "also": []
   },
   {
-   "id": "d578bff2d649",
-   "title": "The Data Is the Target",
-   "url": "https://www.lawfaremedia.org/article/the-data-is-the-target",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-19T14:00:06.000Z",
+   "id": "1bff46fd0f63",
+   "title": "European Commission confirms cyberattack, says hackers used AI tool",
+   "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-11-19T15:15:00.000Z",
    "firstSeen": 1795108542797,
-   "summary": "The rise of AI analysis based on large amounts of data opens the door to data corruption as a military strategy. However, this also has potentially profound implications for civilian usage of data.",
+   "summary": "POLITICO had reported CERT-EU had identified the attackers’ use of ARTEX, an open-source AI hacking platform that the FBI last week warned was being used both by criminals and state-sponsored groups.",
    "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 0,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f1934ed2834c",
-   "title": "Credential stealer slipped into Microsoft’s official Python agent framework",
-   "url": "https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-19T12:53:44.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "Two releases of Microsoft’s official agent-framework package on the Python Package Index (PyPI) carried code that steals cloud and CI/CD credentials from developers’ systems. Agent Framework is Microsoft’s open-source toolkit for building AI agents and running them in workflows. Three supply chain security companies…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Supply chain",
-    "Microsoft"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ccf9a90ac017",
-   "title": "European Commission confirms AI-boosted cyberattack",
-   "url": "https://www.rapporteur.com/news/european-commission-confirms-ai-boosted-cyberattack/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-19T12:43:34.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "A spokesperson on Thursday could not say whether the attacks were over",
-   "topics": [
+    "security",
     "incidents",
-    "regulation",
-    "security"
+    "regulation"
    ],
    "tags": [],
-   "score": 34,
+   "score": 22,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3fc50a964d06",
+   "title": "European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline",
+   "url": "https://www.infosecurity-magazine.com/news/commission-ai-attack-systems/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-11-19T14:45:00.000Z",
+   "firstSeen": 1795108542797,
+   "summary": "The European Commission said the attack targeted “individual systems”, with reports that attackers leveraged ARTEX in the campaign",
+   "topics": [
+    "security",
+    "regulation",
+    "incidents"
+   ],
+   "tags": [],
+   "score": 27,
    "action": false,
    "also": [
-    {
-     "id": "3fc50a964d06",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline",
-     "url": "https://www.infosecurity-magazine.com/news/commission-ai-attack-systems/",
-     "published": "2026-11-19T14:45:00.000Z",
-     "firstSeen": 1795108542797,
-     "summary": "The European Commission said the attack targeted “individual systems”, with reports that attackers leveraged ARTEX in the campaign"
-    },
-    {
-     "id": "1bff46fd0f63",
-     "source": "The Record",
-     "sourceId": "therecord",
-     "title": "European Commission confirms cyberattack, says hackers used AI tool",
-     "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai",
-     "published": "2026-11-19T15:15:00.000Z",
-     "firstSeen": 1795108542797,
-     "summary": "POLITICO had reported CERT-EU had identified the attackers’ use of ARTEX, an open-source AI hacking platform that the FBI last week warned was being used both by criminals and state-sponsored groups."
-    },
     {
      "id": "fc69899c710d",
      "source": "Help Net Security",
@@ -12374,40 +12354,19 @@
    ]
   },
   {
-   "id": "849be49b4bc0",
-   "title": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself",
-   "url": "https://www.wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-19T12:00:00.000Z",
+   "id": "d578bff2d649",
+   "title": "The Data Is the Target",
+   "url": "https://www.lawfaremedia.org/article/the-data-is-the-target",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-11-19T14:00:06.000Z",
    "firstSeen": 1795108542797,
-   "summary": "Investors betting a barnstorming $107 billion will weigh whether the company’s AI safety strategy and growing public anger toward data centers could impact its growth.",
+   "summary": "The rise of AI analysis based on large amounts of data opens the door to data corruption as a military strategy. However, this also has potentially profound implications for civilian usage of data.",
    "topics": [
     "governance"
    ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b5051828c89d",
-   "title": "The Governance Gap in Open-Weight AI and What to Do About It",
-   "url": "https://www.securityweek.com/the-governance-gap-in-open-weight-ai-and-what-to-do-about-it/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-19T12:00:00.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "Lower costs, data privacy, and greater control are driving open-weight AI adoption, but many organizations are not addressing the risks that come with it.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "Privacy"
-   ],
-   "score": 9,
+   "tags": [],
+   "score": 0,
    "action": false,
    "also": []
   },
@@ -12429,53 +12388,6 @@
    "score": 4,
    "action": false,
    "also": []
-  },
-  {
-   "id": "50970f217287",
-   "title": "A Fifth of UK Employees Share Passwords with AI",
-   "url": "https://www.infosecurity-magazine.com/news/fifth-uk-employees-share-passwords/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-19T10:30:00.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "Dashlane research reveals UK workers are sharing passwords with AI tools and granting access to sensitive data, raising major enterprise security concerns",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "UK"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3dfc63b9fe88",
-   "title": "Palo Alto Networks to acquire Applied Compute for $4.5 billion",
-   "url": "https://www.helpnetsecurity.com/2026/11/19/palo-alto-networks-acquires-applied-compute/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-19T10:23:41.000Z",
-   "firstSeen": 1795108542797,
-   "summary": "Palo Alto Networks will acquire Applied Compute, a platform for post-training and inference of open-weight AI models. The all-stock transaction is valued at $4.5 billion, subject to adjustments. The acquisition will bring Applied Compute’s platform and world-class AI research team to Palo Alto Networks to help…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": [
-    {
-     "id": "32293cb3a6d3",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "Palo Alto Networks bets $4.5B on enterprise AI with Applied Compute acquisition",
-     "url": "https://www.csoonline.com/article/4250669/palo-alto-networks-bets-4-5b-on-enterprise-ai-with-applied-compute-acquisition.html",
-     "published": "2026-11-19T11:36:10.000Z",
-     "firstSeen": 1795108542797,
-     "summary": "Palo Alto Networks has agreed to buy Applied Compute in an all-stock deal valued at $4.5 billion, a move the company said will let it train, deploy and secure open-weight AI models for enterprises in the public cloud or in their own sovereign environments. “The acquisition will bring Applied Compute’s platform and…"
-    }
-   ]
   },
   {
    "id": "58ffbf8bff15",
