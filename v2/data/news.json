@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-20T19:31:27.221Z",
+ "generatedAt": "2026-12-20T22:42:42.017Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 42,
-  "fetched": 889,
-  "relevant": 703,
-  "stories": 599,
+  "sourcesOk": 44,
+  "fetched": 933,
+  "relevant": 701,
+  "stories": 597,
   "duplicatesMerged": 104
  },
  "sources": [
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1053
+   "ms": 969
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 40
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 157
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 451
+   "ms": 538
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 963
+   "ms": 1002
   },
   {
    "id": "lawfare",
@@ -53,7 +54,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 164
+   "ms": 145
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 968
+   "ms": 864
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1667
+   "ms": 2091
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 267
+   "ms": 409
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 921
+   "ms": 733
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 220
+   "ms": 348
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 156
+   "ms": 86
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 557
+   "ms": 359
   },
   {
    "id": "fedscoop",
@@ -125,15 +126,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 547
+   "ms": 72
   },
   {
    "id": "nextgov",
    "name": "Nextgov/FCW",
    "url": "https://www.nextgov.com/rss/all/",
-   "ok": false,
-   "error": "ETIMEDOUT",
-   "ms": 496
+   "ok": true,
+   "items": 24,
+   "kept": 24,
+   "ms": 486
   },
   {
    "id": "techcrunch-ai",
@@ -142,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 67
+   "ms": 322
   },
   {
    "id": "venturebeat-ai",
@@ -150,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 52
+   "ms": 50
   },
   {
    "id": "verge-ai",
@@ -159,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 55
+   "ms": 34
   },
   {
    "id": "ars-ai",
@@ -168,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 130
+   "ms": 272
   },
   {
    "id": "wired-ai",
@@ -177,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 58
+   "ms": 46
   },
   {
    "id": "guardian-ai",
@@ -185,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 111
+   "ms": 29
   },
   {
    "id": "mittr-ai",
@@ -194,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 86
+   "ms": 48
   },
   {
    "id": "register-ai",
@@ -203,7 +205,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 569
+   "ms": 903
   },
   {
    "id": "biometric",
@@ -212,7 +214,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 453
+   "ms": 581
   },
   {
    "id": "krebs",
@@ -221,7 +223,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 136
+   "ms": 156
   },
   {
    "id": "securityweek",
@@ -230,7 +232,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 176
+   "ms": 88
   },
   {
    "id": "wired-security",
@@ -239,7 +241,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 11
+   "ms": 13
   },
   {
    "id": "csoonline",
@@ -248,7 +250,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 150
+   "ms": 82
   },
   {
    "id": "infosecmag",
@@ -257,7 +259,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 269
+   "ms": 182
   },
   {
    "id": "helpnet",
@@ -266,7 +268,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 213
+   "ms": 39
   },
   {
    "id": "therecord",
@@ -275,7 +277,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 197
+   "ms": 149
   },
   {
    "id": "thehackernews",
@@ -284,7 +286,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 204
+   "ms": 138
   },
   {
    "id": "bleeping",
@@ -293,7 +295,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 133
+   "ms": 41
   },
   {
    "id": "darkreading",
@@ -302,7 +304,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 470
+   "ms": 1487
   },
   {
    "id": "schneier",
@@ -311,7 +313,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 95
+   "ms": 35
   },
   {
    "id": "google-security",
@@ -320,7 +322,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 335
+   "ms": 378
   },
   {
    "id": "msft-security",
@@ -329,7 +331,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1134
+   "ms": 1183
   },
   {
    "id": "aws-security",
@@ -338,7 +340,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 150
+   "ms": 108
   },
   {
    "id": "unit42",
@@ -347,7 +349,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 96
+   "ms": 76
   },
   {
    "id": "trailofbits",
@@ -356,7 +358,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 187
+   "ms": 368
   },
   {
    "id": "embracethered",
@@ -365,7 +367,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 70
+   "ms": 134
   },
   {
    "id": "owasp-genai",
@@ -374,7 +376,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 117
+   "ms": 68
   },
   {
    "id": "willison-pi",
@@ -383,7 +385,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 141
+   "ms": 736
   },
   {
    "id": "csa",
@@ -392,7 +394,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 705
+   "ms": 239
   },
   {
    "id": "openai",
@@ -401,7 +403,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 116
+   "ms": 93
   },
   {
    "id": "deepmind",
@@ -410,7 +412,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 120
+   "ms": 179
   },
   {
    "id": "huggingface",
@@ -419,10 +421,49 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 96
+   "ms": 116
   }
  ],
  "items": [
+  {
+   "id": "d7e7d7b50a25",
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-20T21:05:06.000Z",
+   "firstSeen": 1797806562017,
+   "summary": "The House could take up the bill on Monday.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "223e249bd1b3",
+   "title": "Senate leaves Trump’s pick for national cyber director unconfirmed",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417913/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-20T18:35:08.000Z",
+   "firstSeen": 1797806562017,
+   "summary": "Senators adjourned early Sunday without confirming Kirsten Davies to the National Cyber Director role. Confirmation next year may be trickier. The critical cyber office will not have Senate-confirmed leadership even as AI-driven attacks occur with alarming frequency.",
+   "topics": [
+    "regulation",
+    "security"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
   {
    "id": "f0bece45969c",
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -11742,80 +11783,6 @@
     "AI agents"
    ],
    "score": 1,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "20a007824550",
-   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-   "source": "Ars Technica AI",
-   "sourceId": "ars-ai",
-   "published": "2026-11-20T20:59:08.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-   "topics": [
-    "security",
-    "research"
-   ],
-   "tags": [
-    "Supply chain",
-    "Privacy"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e84904715c7f",
-   "title": "US companies’ use of Chinese open weight AI draws rebuke from House chairmen",
-   "url": "https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-20T20:25:00.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "An investigation led by the House Homeland Security Committee focused on the dangers of U.S. companies using lower-cost open weight AI models for certain projects.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "China"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "de1ab31a81dd",
-   "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-   "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-20T19:53:41.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-   "topics": [
-    "research"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "795fe2e99c6d",
-   "title": "House members launch bipartisan AI safety and innovation caucus",
-   "url": "https://www.nextgov.com/artificial-intelligence/2026/11/house-members-launch-bipartisan-ai-safety-and-innovation-caucus/417374/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-11-20T17:39:00.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "Reps. George Whitesides, D-Calif., Don Beyer, D-Va., and Nathaniel Moran, R-Texas, will lead the new AI caucus.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 10,
    "action": false,
    "also": []
   },
