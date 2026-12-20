@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-20T02:15:45.859Z",
+ "generatedAt": "2026-12-20T08:40:56.584Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 893,
-  "relevant": 725,
-  "stories": 618,
+  "sourcesOk": 42,
+  "fetched": 883,
+  "relevant": 721,
+  "stories": 614,
   "duplicatesMerged": 107
  },
  "sources": [
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 935
+   "ms": 999
   },
   {
    "id": "aiact-newsletter",
@@ -27,7 +27,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 73
+   "ms": 66
   },
   {
    "id": "fli",
@@ -36,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 883
+   "ms": 582
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1249
+   "ms": 1353
   },
   {
    "id": "lawfare",
@@ -54,7 +54,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 124
+   "ms": 163
   },
   {
    "id": "euractiv",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 861
+   "ms": 939
   },
   {
    "id": "edpb",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1832
+   "ms": 2140
   },
   {
    "id": "europarl",
@@ -81,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 875
+   "ms": 608
   },
   {
    "id": "cnil",
@@ -90,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 787
+   "ms": 896
   },
   {
    "id": "nist",
@@ -99,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 289
+   "ms": 391
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 64
+   "ms": 58
   },
   {
    "id": "cisa",
@@ -117,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 372
+   "ms": 346
   },
   {
    "id": "fedscoop",
@@ -126,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 116
+   "ms": 335
   },
   {
    "id": "nextgov",
@@ -135,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 208
+   "ms": 796
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 53
+   "ms": 51
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 78
+   "ms": 59
   },
   {
    "id": "verge-ai",
@@ -161,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 31
+   "ms": 36
   },
   {
    "id": "ars-ai",
@@ -170,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 253
+   "ms": 280
   },
   {
    "id": "wired-ai",
@@ -179,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 40
+   "ms": 45
   },
   {
    "id": "guardian-ai",
@@ -187,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 26
+   "ms": 28
   },
   {
    "id": "mittr-ai",
@@ -196,24 +196,23 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 54
+   "ms": 42
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
    "ok": false,
-   "error": "not an RSS/Atom feed",
-   "ms": 444
+   "error": "HTTP 403",
+   "ms": 447
   },
   {
    "id": "biometric",
    "name": "Biometric Update",
    "url": "https://www.biometricupdate.com/feed",
-   "ok": true,
-   "items": 10,
-   "kept": 10,
-   "ms": 685
+   "ok": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 10481
   },
   {
    "id": "krebs",
@@ -231,7 +230,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 57
+   "ms": 80
   },
   {
    "id": "wired-security",
@@ -240,7 +239,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 10
+   "ms": 12
   },
   {
    "id": "csoonline",
@@ -249,7 +248,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 91
+   "ms": 60
   },
   {
    "id": "infosecmag",
@@ -258,7 +257,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 228
+   "ms": 180
   },
   {
    "id": "helpnet",
@@ -267,7 +266,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 58
+   "ms": 29
   },
   {
    "id": "therecord",
@@ -276,7 +275,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 128
+   "ms": 121
   },
   {
    "id": "thehackernews",
@@ -285,7 +284,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 341
+   "ms": 185
   },
   {
    "id": "bleeping",
@@ -303,7 +302,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 235
+   "ms": 362
   },
   {
    "id": "schneier",
@@ -312,7 +311,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 33
+   "ms": 43
   },
   {
    "id": "google-security",
@@ -321,7 +320,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 472
+   "ms": 522
   },
   {
    "id": "msft-security",
@@ -330,7 +329,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3224
+   "ms": 3094
   },
   {
    "id": "aws-security",
@@ -339,7 +338,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 109
+   "ms": 80
   },
   {
    "id": "unit42",
@@ -348,7 +347,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 71
+   "ms": 76
   },
   {
    "id": "trailofbits",
@@ -357,7 +356,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 257
+   "ms": 457
   },
   {
    "id": "embracethered",
@@ -366,7 +365,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 89
+   "ms": 150
   },
   {
    "id": "owasp-genai",
@@ -375,7 +374,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 60
+   "ms": 79
   },
   {
    "id": "willison-pi",
@@ -384,7 +383,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 85
+   "ms": 735
   },
   {
    "id": "csa",
@@ -393,7 +392,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 150
+   "ms": 270
   },
   {
    "id": "openai",
@@ -402,7 +401,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 108
+   "ms": 85
   },
   {
    "id": "deepmind",
@@ -411,7 +410,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 154
+   "ms": 700
   },
   {
    "id": "huggingface",
@@ -420,7 +419,7 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 125
+   "ms": 122
   }
  ],
  "items": [
@@ -12170,82 +12169,6 @@
      "summary": "The Commission took certain services offline to contain the incident, but it has no evidence of a data breach."
     }
    ]
-  },
-  {
-   "id": "6eb7243e216d",
-   "title": "Do AI’s mathematical advances put PKI under threat?",
-   "url": "https://www.csoonline.com/article/4248694/do-ais-mathematical-advances-put-pki-under-threat.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-20T08:25:00.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "Warnings by a leading cryptographer that industry-wide public-key cryptography could fail because of advances in AI has sparked a debate in the security community. In a series of post on X, Johns Hopkins cryptographer Matthew Green warned that existing public-key cryptography systems were at risk because machines have…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6a53792281cb",
-   "title": "THE HACK: Capitals remix satellite services law",
-   "url": "https://www.rapporteur.com/news/the-hack-capitals-remix-satellite-services-law/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-20T08:13:42.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "In today's edition: AI agents, Commission cyberattack, Kids Act",
-   "topics": [
-    "regulation",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f77d253b7654",
-   "title": "Your AI red team may be finding the same prompt injection thousands of times",
-   "url": "https://www.helpnetsecurity.com/2026/11/20/ai-prompt-injection-red-team/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-20T06:30:20.000Z",
-   "firstSeen": 1795157873331,
-   "summary": "AI agents retrained on a bigger pile of prompt injection attacks came out easier to hijack in three of four tests run by researchers at the University of Waterloo, Zhejiang University and KTH Royal Institute of Technology. The automated red-teaming tool that found more working attacks produced the weaker defense…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Prompt injection",
-    "AI agents"
-   ],
-   "score": 25,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b3f2380a8fb6",
-   "title": "AI agent API security hasn’t caught up with agents already running in production",
-   "url": "https://www.helpnetsecurity.com/2026/11/20/ai-agent-api-security-production/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-20T05:30:11.000Z",
-   "firstSeen": 1795157873331,
-   "summary": "Postman asked nearly 9,000 developers, architects and executives how they’re handling AI agents, and the answers tell a familiar story. Companies put the new thing to work first and left the question of who holds the keys for later. A quarter of the organizations that answered already have agents calling their APIs in…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
   },
   {
    "id": "c87ed1e122d9",
