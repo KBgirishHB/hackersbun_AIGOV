@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-20T15:11:22.388Z",
+ "generatedAt": "2026-12-20T19:31:27.221Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 42,
-  "fetched": 883,
-  "relevant": 711,
-  "stories": 605,
-  "duplicatesMerged": 106
+  "fetched": 889,
+  "relevant": 703,
+  "stories": 599,
+  "duplicatesMerged": 104
  },
  "sources": [
   {
@@ -18,16 +18,15 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 880
+   "ms": 1053
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "kept": 3,
-   "ms": 71
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 40
   },
   {
    "id": "fli",
@@ -36,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 676
+   "ms": 451
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 788
+   "ms": 963
   },
   {
    "id": "lawfare",
@@ -54,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 110
+   "ms": 164
   },
   {
    "id": "euractiv",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 672
+   "ms": 968
   },
   {
    "id": "edpb",
@@ -72,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1421
+   "ms": 1667
   },
   {
    "id": "europarl",
@@ -81,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 266
+   "ms": 267
   },
   {
    "id": "cnil",
@@ -90,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 707
+   "ms": 921
   },
   {
    "id": "nist",
@@ -99,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 202
+   "ms": 220
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 81
+   "ms": 156
   },
   {
    "id": "cisa",
@@ -117,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 350
+   "ms": 557
   },
   {
    "id": "fedscoop",
@@ -126,16 +125,15 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 52
+   "ms": 547
   },
   {
    "id": "nextgov",
    "name": "Nextgov/FCW",
    "url": "https://www.nextgov.com/rss/all/",
-   "ok": true,
-   "items": 24,
-   "kept": 24,
-   "ms": 451
+   "ok": false,
+   "error": "ETIMEDOUT",
+   "ms": 496
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +142,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 44
+   "ms": 67
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +150,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 48
+   "ms": 52
   },
   {
    "id": "verge-ai",
@@ -161,7 +159,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 36
+   "ms": 55
   },
   {
    "id": "ars-ai",
@@ -170,7 +168,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 247
+   "ms": 130
   },
   {
    "id": "wired-ai",
@@ -179,7 +177,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 38
+   "ms": 58
   },
   {
    "id": "guardian-ai",
@@ -187,7 +185,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 29
+   "ms": 111
   },
   {
    "id": "mittr-ai",
@@ -196,23 +194,25 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 46
+   "ms": 86
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 212
+   "ok": true,
+   "items": 40,
+   "kept": 3,
+   "ms": 569
   },
   {
    "id": "biometric",
    "name": "Biometric Update",
    "url": "https://www.biometricupdate.com/feed",
-   "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 10387
+   "ok": true,
+   "items": 10,
+   "kept": 10,
+   "ms": 453
   },
   {
    "id": "krebs",
@@ -221,7 +221,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 117
+   "ms": 136
   },
   {
    "id": "securityweek",
@@ -230,7 +230,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 58
+   "ms": 176
   },
   {
    "id": "wired-security",
@@ -239,7 +239,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 12
+   "ms": 11
   },
   {
    "id": "csoonline",
@@ -248,7 +248,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 52
+   "ms": 150
   },
   {
    "id": "infosecmag",
@@ -257,7 +257,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 183
+   "ms": 269
   },
   {
    "id": "helpnet",
@@ -266,7 +266,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 63
+   "ms": 213
   },
   {
    "id": "therecord",
@@ -275,7 +275,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 127
+   "ms": 197
   },
   {
    "id": "thehackernews",
@@ -284,7 +284,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 383
+   "ms": 204
   },
   {
    "id": "bleeping",
@@ -293,7 +293,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 70
+   "ms": 133
   },
   {
    "id": "darkreading",
@@ -302,7 +302,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 472
+   "ms": 470
   },
   {
    "id": "schneier",
@@ -311,7 +311,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 36
+   "ms": 95
   },
   {
    "id": "google-security",
@@ -320,7 +320,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 510
+   "ms": 335
   },
   {
    "id": "msft-security",
@@ -329,7 +329,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3181
+   "ms": 1134
   },
   {
    "id": "aws-security",
@@ -338,7 +338,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 77
+   "ms": 150
   },
   {
    "id": "unit42",
@@ -347,7 +347,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 81
+   "ms": 96
   },
   {
    "id": "trailofbits",
@@ -356,7 +356,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 315
+   "ms": 187
   },
   {
    "id": "embracethered",
@@ -365,7 +365,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 56
+   "ms": 70
   },
   {
    "id": "owasp-genai",
@@ -374,7 +374,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 51
+   "ms": 117
   },
   {
    "id": "willison-pi",
@@ -383,7 +383,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 652
+   "ms": 141
   },
   {
    "id": "csa",
@@ -392,7 +392,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 291
+   "ms": 705
   },
   {
    "id": "openai",
@@ -401,7 +401,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 120
+   "ms": 116
   },
   {
    "id": "deepmind",
@@ -410,7 +410,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 119
+   "ms": 120
   },
   {
    "id": "huggingface",
@@ -419,10 +419,27 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 121
+   "ms": 96
   }
  ],
  "items": [
+  {
+   "id": "f0bece45969c",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-20T17:26:34.000Z",
+   "firstSeen": 1797795087221,
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
   {
    "id": "90ef26fb2ae0",
    "title": "Germany opens door to foreign facial recognition providers under intelligence reforms",
@@ -11559,6 +11576,59 @@
    "also": []
   },
   {
+   "id": "368a1d5dd765",
+   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+   "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-11-21T11:03:17.000Z",
+   "firstSeen": 1795261150647,
+   "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability",
+    "China"
+   ],
+   "score": 37,
+   "action": true,
+   "also": [
+    {
+     "id": "dbfd183ac9e0",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
+     "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
+     "published": "2026-11-21T12:08:50.000Z",
+     "firstSeen": 1795287806174,
+     "summary": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability."
+    },
+    {
+     "id": "aafe3ee95ad9",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "Open-source AI pentesting framework Cairn keeps turning up in real-world attacks",
+     "url": "https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/",
+     "published": "2026-11-23T10:49:38.000Z",
+     "firstSeen": 1795471119112,
+     "summary": "Autonomous AI agents run by a Chinese-nexus threat actor spent nearly a full day failing to break into university servers, then found and exploited a zero-day in an open-source medical imaging AI application and gained a foothold. The agents ran on Cairn, an open-source AI penetration testing framework, with little…"
+    },
+    {
+     "id": "1b47cf23ac6e",
+     "source": "Dark Reading",
+     "sourceId": "darkreading",
+     "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+     "published": "2026-11-23T16:17:21.000Z",
+     "firstSeen": 1795471119112,
+     "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app."
+    }
+   ]
+  },
+  {
    "id": "a4338c510ae0",
    "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
    "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
@@ -11733,79 +11803,6 @@
    "also": []
   },
   {
-   "id": "00df0f8fbfaf",
-   "title": "Enhancing Border Biosecurity in the Age of AI-Enabled Biology",
-   "url": "https://www.lawfaremedia.org/article/enhancing-border-biosecurity-in-the-age-of-ai-enabled-biology",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-20T19:00:00.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "U.S. border agents can seize suspect biological material but lack standard protocols to identify it. AI-enabled biology raises the stakes.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5479dcd9758c",
-   "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-   "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-20T18:51:43.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "Bell Canada has confirmed that an \"agentic\" threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 15,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a317ff86762e",
-   "title": "In Security, Words Matter as Much as Tools — Maybe More",
-   "url": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-20T18:35:40.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 3,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b7974de56b1d",
-   "title": "identifAI secures €2.5M EU grant for deepfake detection technology",
-   "url": "https://www.biometricupdate.com/202611/identifai-secures-e2-5m-eu-grant-for-deepfake-detection-technology",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-11-20T18:22:13.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "Italian deepfake detection firm identifAI is among 35 companies selected for a €2.5 million grant through the European Innovation Council (EIC) Accelerator, with the possibility of up to €10 million in additional equity investment, subject to an assessment by the EIC Fund. The selection followed a competitive…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "795fe2e99c6d",
    "title": "House members launch bipartisan AI safety and innovation caucus",
    "url": "https://www.nextgov.com/artificial-intelligence/2026/11/house-members-launch-bipartisan-ai-safety-and-innovation-caucus/417374/",
@@ -11819,139 +11816,6 @@
    ],
    "tags": [],
    "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "48d45fb8c7b8",
-   "title": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
-   "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-20T17:30:13.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "Amazon Threat Intelligence is sharing findings from an investigation into a Chinese-nexus threat actor using autonomous AI agents to conduct hacking operations with minimal human involvement. The actor gave the agents a simple goal: “obtain shell access.” During the campaign, the agents found a zero-day in an…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability",
-    "China"
-   ],
-   "score": 12,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "05420df6b34b",
-   "title": "Amazon says Chinese hackers used Cairn AI tool to discover apparent zero-day during attack on university",
-   "url": "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-20T17:30:00.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "A China-linked threat actor used the open source AI penetration testing tool Cairn to persistently attack two universities, and in one case, possibly discover a zero-day bug, researchers said.",
-   "topics": [
-    "security",
-    "incidents",
-    "research"
-   ],
-   "tags": [
-    "Vulnerability",
-    "China",
-    "AI agents"
-   ],
-   "score": 43,
-   "action": true,
-   "also": [
-    {
-     "id": "fe6a4b4c53b3",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-     "published": "2026-11-20T17:30:00.000Z",
-     "firstSeen": 1795214136671,
-     "summary": "Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application."
-    },
-    {
-     "id": "368a1d5dd765",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-     "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-     "published": "2026-11-21T11:03:17.000Z",
-     "firstSeen": 1795261150647,
-     "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's…"
-    },
-    {
-     "id": "dbfd183ac9e0",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-     "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-     "published": "2026-11-21T12:08:50.000Z",
-     "firstSeen": 1795287806174,
-     "summary": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability."
-    },
-    {
-     "id": "aafe3ee95ad9",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "Open-source AI pentesting framework Cairn keeps turning up in real-world attacks",
-     "url": "https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/",
-     "published": "2026-11-23T10:49:38.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "Autonomous AI agents run by a Chinese-nexus threat actor spent nearly a full day failing to break into university servers, then found and exploited a zero-day in an open-source medical imaging AI application and gained a foothold. The agents ran on Cairn, an open-source AI penetration testing framework, with little…"
-    },
-    {
-     "id": "1b47cf23ac6e",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-     "published": "2026-11-23T16:17:21.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app."
-    }
-   ]
-  },
-  {
-   "id": "5b42b88c1d53",
-   "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-   "url": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-20T17:04:04.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b15f7b58a2d9",
-   "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-   "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-20T16:58:16.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an…",
-   "topics": [
-    "security",
-    "research"
-   ],
-   "tags": [],
-   "score": 11,
    "action": false,
    "also": []
   },
