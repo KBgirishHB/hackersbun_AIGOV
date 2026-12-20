@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-20T08:40:56.584Z",
+ "generatedAt": "2026-12-20T15:11:22.388Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 42,
   "fetched": 883,
-  "relevant": 721,
-  "stories": 614,
-  "duplicatesMerged": 107
+  "relevant": 711,
+  "stories": 605,
+  "duplicatesMerged": 106
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 999
+   "ms": 880
   },
   {
    "id": "aiact-newsletter",
@@ -27,7 +27,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 66
+   "ms": 71
   },
   {
    "id": "fli",
@@ -36,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 582
+   "ms": 676
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1353
+   "ms": 788
   },
   {
    "id": "lawfare",
@@ -54,7 +54,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 163
+   "ms": 110
   },
   {
    "id": "euractiv",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 939
+   "ms": 672
   },
   {
    "id": "edpb",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 2140
+   "ms": 1421
   },
   {
    "id": "europarl",
@@ -81,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 608
+   "ms": 266
   },
   {
    "id": "cnil",
@@ -90,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 896
+   "ms": 707
   },
   {
    "id": "nist",
@@ -99,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 391
+   "ms": 202
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 58
+   "ms": 81
   },
   {
    "id": "cisa",
@@ -117,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 346
+   "ms": 350
   },
   {
    "id": "fedscoop",
@@ -126,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 335
+   "ms": 52
   },
   {
    "id": "nextgov",
@@ -135,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 796
+   "ms": 451
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 51
+   "ms": 44
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 59
+   "ms": 48
   },
   {
    "id": "verge-ai",
@@ -170,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 280
+   "ms": 247
   },
   {
    "id": "wired-ai",
@@ -179,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 45
+   "ms": 38
   },
   {
    "id": "guardian-ai",
@@ -187,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 28
+   "ms": 29
   },
   {
    "id": "mittr-ai",
@@ -196,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 42
+   "ms": 46
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 447
+   "ms": 212
   },
   {
    "id": "biometric",
@@ -212,7 +212,7 @@
    "url": "https://www.biometricupdate.com/feed",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 10481
+   "ms": 10387
   },
   {
    "id": "krebs",
@@ -221,7 +221,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 130
+   "ms": 117
   },
   {
    "id": "securityweek",
@@ -230,7 +230,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 80
+   "ms": 58
   },
   {
    "id": "wired-security",
@@ -248,7 +248,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 60
+   "ms": 52
   },
   {
    "id": "infosecmag",
@@ -257,7 +257,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 180
+   "ms": 183
   },
   {
    "id": "helpnet",
@@ -266,7 +266,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 29
+   "ms": 63
   },
   {
    "id": "therecord",
@@ -275,7 +275,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 121
+   "ms": 127
   },
   {
    "id": "thehackernews",
@@ -284,7 +284,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 185
+   "ms": 383
   },
   {
    "id": "bleeping",
@@ -293,7 +293,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 35
+   "ms": 70
   },
   {
    "id": "darkreading",
@@ -302,7 +302,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 362
+   "ms": 472
   },
   {
    "id": "schneier",
@@ -311,7 +311,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 43
+   "ms": 36
   },
   {
    "id": "google-security",
@@ -320,7 +320,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 522
+   "ms": 510
   },
   {
    "id": "msft-security",
@@ -329,7 +329,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3094
+   "ms": 3181
   },
   {
    "id": "aws-security",
@@ -338,7 +338,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 80
+   "ms": 77
   },
   {
    "id": "unit42",
@@ -347,7 +347,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 76
+   "ms": 81
   },
   {
    "id": "trailofbits",
@@ -356,7 +356,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 457
+   "ms": 315
   },
   {
    "id": "embracethered",
@@ -365,7 +365,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 150
+   "ms": 56
   },
   {
    "id": "owasp-genai",
@@ -374,7 +374,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 79
+   "ms": 51
   },
   {
    "id": "willison-pi",
@@ -383,7 +383,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 735
+   "ms": 652
   },
   {
    "id": "csa",
@@ -392,7 +392,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 270
+   "ms": 291
   },
   {
    "id": "openai",
@@ -401,7 +401,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 85
+   "ms": 120
   },
   {
    "id": "deepmind",
@@ -410,7 +410,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 700
+   "ms": 119
   },
   {
    "id": "huggingface",
@@ -419,7 +419,7 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 122
+   "ms": 121
   }
  ],
  "items": [
@@ -11956,118 +11956,6 @@
    "also": []
   },
   {
-   "id": "8cf9105afb93",
-   "title": "The D.C. Circuit Curbed Pro-executive Panels Before. Is Anthropic’s Case Next?",
-   "url": "https://www.lawfaremedia.org/article/the-d.c.-circuit-curbed-pro-executive-panels-before.-is-anthropic-s-case-next",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-20T15:00:07.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "In three major cases since 2018, the D.C. Circuit has reversed rulings that sided with the executive. That record suggests the full court will likely rehear Anthropic’s challenge to its Pentagon blacklisting.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f59538d1fc19",
-   "title": "In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit",
-   "url": "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-20T14:56:23.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "Noteworthy stories that might have slipped under the radar: EU adds NoName057(16) to cyber sanctions list, malware targets CACs left in personal computers, Gemini agents targeted Epoch AI.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Google"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5e957fb43dfd",
-   "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
-   "url": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-20T13:51:30.000Z",
-   "firstSeen": 1795397479075,
-   "summary": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "AI agents",
-    "Microsoft"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "47a0352eb161",
-   "title": "Phew! Some Regulatory Relief for AI Hacks",
-   "url": "https://www.lawfaremedia.org/article/phew!-some-regulatory-relief-for-ai-hacks",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-20T13:00:02.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "The latest edition of the Seriously Risky Business cybersecurity newsletter, now on Lawfare.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7fa1bbdb2364",
-   "title": "Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday",
-   "url": "https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-20T12:38:55.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "Experts commented on whether AI-accelerated patching played a role, the need for tested rollback plans, and the fragility of interconnected systems.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c38030e1dcbf",
-   "title": "The Path to AI Autonomy in the SOC",
-   "url": "https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-20T12:00:00.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. In 12 months from now, 60% expect to be comfortable at that level…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "4c0d1a56f773",
    "title": "Don’t blame cyber-attacks for recent outages. The real villain is the US economy | Bruce Schneier",
    "url": "https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy",
@@ -12083,23 +11971,6 @@
     "Microsoft"
    ],
    "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "94947b3124bb",
-   "title": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-   "url": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-20T10:38:22.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "SonicWall has urged all customers still running Generation 6 firewalls to retire and replace them immediately and stop exposing the devices on the internet edge, citing security risks fueled by AI-assisted attacks. \"Attackers now use automation and AI to find and exploit unsupported edge devices faster than ever,\"…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 5,
    "action": false,
    "also": []
   },
@@ -12121,54 +11992,6 @@
    "score": 7,
    "action": false,
    "also": []
-  },
-  {
-   "id": "f95f85f27561",
-   "title": "Combatting adversarial distillation",
-   "url": "https://openai.com/index/combatting-adversarial-distillation",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-11-20T10:00:00.000Z",
-   "firstSeen": 1795214136671,
-   "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "fc69899c710d",
-   "title": "European Commission confirms AI-generated cyberattack disrupted its systems",
-   "url": "https://www.helpnetsecurity.com/2026/11/20/european-commission-ai-generated-cyberattack-publicly-available-tool/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-20T08:52:29.000Z",
-   "firstSeen": 1795190475160,
-   "summary": "The European Commission has confirmed it was hit by a cyberattack that misused a publicly available AI tool and forced the institution to take several of its applications offline. Commission spokesperson Thomas Regnier gave the confirmation at Thursday’s midday press briefing in Brussels. Politico was the first to…",
-   "topics": [
-    "incidents",
-    "regulation"
-   ],
-   "tags": [],
-   "score": 24,
-   "action": false,
-   "also": [
-    {
-     "id": "b13e411ec257",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "European Commission Confirms AI-Assisted Cyberattack Disrupted Services",
-     "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
-     "published": "2026-11-20T10:51:42.000Z",
-     "firstSeen": 1795190475160,
-     "summary": "The Commission took certain services offline to contain the incident, but it has no evidence of a data breach."
-    }
-   ]
   },
   {
    "id": "c87ed1e122d9",
