@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-19T23:22:59.572Z",
+ "generatedAt": "2026-12-20T02:15:45.859Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 890
+   "ms": 935
   },
   {
    "id": "aiact-newsletter",
@@ -27,7 +27,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 65
+   "ms": 73
   },
   {
    "id": "fli",
@@ -36,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 726
+   "ms": 883
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 808
+   "ms": 1249
   },
   {
    "id": "lawfare",
@@ -54,7 +54,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 76
+   "ms": 124
   },
   {
    "id": "euractiv",
@@ -63,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 720
+   "ms": 861
   },
   {
    "id": "edpb",
@@ -72,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1902
+   "ms": 1832
   },
   {
    "id": "europarl",
@@ -81,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 271
+   "ms": 875
   },
   {
    "id": "cnil",
@@ -90,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 693
+   "ms": 787
   },
   {
    "id": "nist",
@@ -99,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 254
+   "ms": 289
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 86
+   "ms": 64
   },
   {
    "id": "cisa",
@@ -117,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 381
+   "ms": 372
   },
   {
    "id": "fedscoop",
@@ -126,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 358
+   "ms": 116
   },
   {
    "id": "nextgov",
@@ -135,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 510
+   "ms": 208
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 39
+   "ms": 53
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 47
+   "ms": 78
   },
   {
    "id": "verge-ai",
@@ -161,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 36
+   "ms": 31
   },
   {
    "id": "ars-ai",
@@ -170,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 262
+   "ms": 253
   },
   {
    "id": "wired-ai",
@@ -179,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 43
+   "ms": 40
   },
   {
    "id": "guardian-ai",
@@ -187,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 40
+   "ms": 26
   },
   {
    "id": "mittr-ai",
@@ -196,15 +196,15 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 59
+   "ms": 54
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
    "ok": false,
-   "error": "HTTP 403",
-   "ms": 382
+   "error": "not an RSS/Atom feed",
+   "ms": 444
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 598
+   "ms": 685
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 138
+   "ms": 130
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 63
+   "ms": 57
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 15
+   "ms": 10
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 54
+   "ms": 91
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 190
+   "ms": 228
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 279
+   "ms": 58
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 140
+   "ms": 128
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 139
+   "ms": 341
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 34
+   "ms": 35
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 419
+   "ms": 235
   },
   {
    "id": "schneier",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 466
+   "ms": 472
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1205
+   "ms": 3224
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 88
+   "ms": 109
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 84
+   "ms": 71
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 303
+   "ms": 257
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 64
+   "ms": 89
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 84
+   "ms": 60
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 61
+   "ms": 85
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 233
+   "ms": 150
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 106
+   "ms": 108
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 319
+   "ms": 154
   },
   {
    "id": "huggingface",
@@ -419,8 +419,8 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 36,
-   "ms": 127
+   "kept": 34,
+   "ms": 125
   }
  ],
  "items": [
