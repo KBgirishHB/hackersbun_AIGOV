@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-21T08:43:06.716Z",
+ "generatedAt": "2026-12-21T18:49:38.782Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 913,
-  "relevant": 705,
-  "stories": 601,
-  "duplicatesMerged": 104
+  "fetched": 914,
+  "relevant": 716,
+  "stories": 617,
+  "duplicatesMerged": 99
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1022
+   "ms": 1723
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 75
+   "ms": 61
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 563
+   "ms": 587
   },
   {
    "id": "algorithmwatch",
@@ -43,17 +43,17 @@
    "url": "https://algorithmwatch.org/en/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6,
-   "ms": 1006
+   "kept": 7,
+   "ms": 1165
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 1,
-   "kept": 1,
-   "ms": 297
+   "items": 2,
+   "kept": 2,
+   "ms": 178
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1498
+   "ms": 649
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 2187
+   "ms": 1670
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 2139
+   "ms": 381
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1445
+   "ms": 1102
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 967
+   "ms": 279
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 759
+   "ms": 140
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 824
+   "ms": 695
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 483
+   "ms": 134
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 551
+   "ms": 584
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 536
+   "ms": 567
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 388
+   "ms": 563
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 426
+   "ms": 134
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 627
+   "ms": 337
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 187
+   "ms": 236
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 206
+   "ms": 233
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 226
+   "ms": 210
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 746
+   "ms": 552
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 606
+   "ms": 481
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 4,
-   "ms": 359
+   "ms": 233
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 164
+   "ms": 111
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 17
+   "ms": 19
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 202
+   "ms": 143
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 282
+   "ms": 188
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 180
+   "ms": 97
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 292
+   "ms": 200
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 346
+   "ms": 215
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 165
+   "ms": 126
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 639
+   "ms": 396
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 167
+   "ms": 133
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 680
+   "ms": 606
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2115
+   "ms": 3281
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 206
+   "ms": 154
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 210
+   "ms": 168
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 509
+   "ms": 464
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 281
+   "ms": 174
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 117
+   "ms": 114
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 486
+   "ms": 466
   },
   {
    "id": "csa",
@@ -392,8 +392,8 @@
    "url": "https://cloudsecurityalliance.org/blog/feed/",
    "ok": true,
    "items": 20,
-   "kept": 19,
-   "ms": 726
+   "kept": 20,
+   "ms": 702
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 122
+   "ms": 171
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 589
+   "ms": 295
   },
   {
    "id": "huggingface",
@@ -419,11 +419,339 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 34,
-   "ms": 126
+   "kept": 35,
+   "ms": 107
   }
  ],
  "items": [
+  {
+   "id": "93a874c72f02",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-21T16:59:49.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft",
+    "Meta"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "c7dc4f359399",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-21T15:10:41.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "50aa9455e703",
+   "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-21T14:34:12.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents",
+    "China"
+   ],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "1d09b95a294b",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-21T14:34:10.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "topics": [
+    "research"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9f1e93143d68",
+   "title": "South Korea says smart glasses should alert bystanders during real-time AI analysis",
+   "url": "https://www.biometricupdate.com/202612/south-korea-says-smart-glasses-should-alert-bystanders-during-real-time-ai-analysis",
+   "source": "Biometric Update",
+   "sourceId": "biometric",
+   "published": "2026-12-21T14:33:02.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "South Korea’s privacy regulator says people should be able to tell when smart glasses use AI to analyze their surroundings in real time, even when the devices aren’t saving photos or video. The position raises questions about Google’s newly released intelligent eyewear, which allows its Gemini AI assistant to analyze…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "Privacy",
+    "Google"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "38e2884c6c87",
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-21T14:00:00.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "0a5e1da9f8f0",
+   "title": "Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks",
+   "url": "https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-12-21T14:00:00.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Microsoft moved its quantum-safe target up two years, warning AI may expose cryptographic flaws",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "cd4886e78d49",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-21T12:29:54.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Supply chain"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "b82df7bc182e",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-21T12:21:36.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an…",
+   "topics": [
+    "research"
+   ],
+   "tags": [
+    "Google"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "db3ba07d3af6",
+   "title": "Meta Spies on Muse Conversations",
+   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2026-12-21T12:02:10.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Meta"
+   ],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "5dda018bb8b3",
+   "title": "Nadella warns AI could impose a ‘permanent tax’ on cyber defense",
+   "url": "https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-21T11:50:49.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Microsoft CEO Satya Nadella has warned that each new frontier AI model could force businesses to spend more on cyber defense just to stay as secure as they were, and has called for a multi-model defense system priced at the cost of compute. Nadella set out the argument in a post on his personal blog titled, “The…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "195aae191f87",
+   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+   "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-21T11:30:35.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 1,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "0320fab56f4a",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-21T11:30:00.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "NIST",
+    "Anthropic"
+   ],
+   "score": 1,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "d986849c42d5",
+   "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
+   "url": "https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-21T11:25:33.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Attackers have pushed fraudulent websites above software vendors’ official pages in Microsoft’s Bing search results to trick users of AI and developer tools into running malicious commands, according to Push Security. The attackers created fake installation pages for at least 12 software tools, including OpenAI’s…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI",
+    "Microsoft"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "58cbaa74fae5",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-21T11:17:50.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d3a5c1b4ec4f",
+   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+   "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-21T11:14:11.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "eeedd11e3ccc",
+   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+   "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-21T11:05:15.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
   {
    "id": "87eec73a1466",
    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
@@ -1793,6 +2121,26 @@
     "Anthropic"
    ],
    "score": 13,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "5b717114c7a7",
+   "title": "The 2026 Agentic Cyber Awards Showcase the Best Open-Source AI Agents, Skills, and MCP Servers for Security Teams",
+   "url": "https://cloudsecurityalliance.org/articles/the-2026-agentic-cyber-awards-showcase-the-best-open-source-ai-agents-skills-and-mcp-servers-for-security-teams",
+   "source": "Cloud Security Alliance",
+   "sourceId": "csa",
+   "published": "2026-12-16T23:07:30.000Z",
+   "firstSeen": 1797878978782,
+   "summary": "TL;DRThe 2026 Agentic Cyber Awards, presented by the CyberAgents Exchange, showcase the year’s best open-source AI agents, skills, and MCP servers for security teams. Defenders have built and battle-tested each one, with all the source code available to read before you run it. Key takeawaysThe 2026 Agentic Cyber…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "MCP"
+   ],
+   "score": 10,
    "action": false,
    "also": []
   },
@@ -8407,6 +8755,25 @@
    "also": []
   },
   {
+   "id": "9520787ff5b0",
+   "title": "Anthropic research raises questions about security of post-quantum encryption",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-01T15:13:00.000Z",
+   "firstSeen": 1796140141467,
+   "summary": "The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "3e35ab866778",
    "title": "Why the Service Desk Must Rethink Identity Verification",
    "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
@@ -9044,20 +9411,9 @@
    "tags": [
     "Anthropic"
    ],
-   "score": 10,
+   "score": 6,
    "action": false,
-   "also": [
-    {
-     "id": "9520787ff5b0",
-     "source": "Nextgov/FCW",
-     "sourceId": "nextgov",
-     "title": "Anthropic research raises questions about security of post-quantum encryption",
-     "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
-     "published": "2026-12-01T15:13:00.000Z",
-     "firstSeen": 1796140141467,
-     "summary": "The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography."
-    }
-   ]
+   "also": []
   },
   {
    "id": "8be2f6ff2c12",
@@ -11465,6 +11821,39 @@
    ]
   },
   {
+   "id": "aafe3ee95ad9",
+   "title": "Open-source AI pentesting framework Cairn keeps turning up in real-world attacks",
+   "url": "https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-11-23T10:49:38.000Z",
+   "firstSeen": 1795471119112,
+   "summary": "Autonomous AI agents run by a Chinese-nexus threat actor spent nearly a full day failing to break into university servers, then found and exploited a zero-day in an open-source medical imaging AI application and gained a foothold. The agents ran on Cairn, an open-source AI penetration testing framework, with little…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability",
+    "China"
+   ],
+   "score": 24,
+   "action": true,
+   "also": [
+    {
+     "id": "1b47cf23ac6e",
+     "source": "Dark Reading",
+     "sourceId": "darkreading",
+     "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+     "published": "2026-11-23T16:17:21.000Z",
+     "firstSeen": 1795471119112,
+     "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app."
+    }
+   ]
+  },
+  {
    "id": "d94cbe558320",
    "title": "Clever AI prompt ideas every security leader should steal",
    "url": "https://www.csoonline.com/article/4248701/clever-ai-prompt-ideas-every-security-leader-should-steal.html",
@@ -11590,6 +11979,58 @@
    "also": []
   },
   {
+   "id": "7e54a7c994cd",
+   "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
+   "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-11-22T15:15:25.000Z",
+   "firstSeen": 1795381163665,
+   "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Google",
+    "AI agents",
+    "Privacy"
+   ],
+   "score": 14,
+   "action": false,
+   "also": [
+    {
+     "id": "e52eea4fd6c5",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "Signal blocks AI assistants from peeking at your private messages",
+     "url": "https://www.helpnetsecurity.com/2026/11/23/signal-blocks-ai-assistants-screenshots/",
+     "published": "2026-11-23T08:53:49.000Z",
+     "firstSeen": 1795426816936,
+     "summary": "Signal, the encrypted messaging app, is restricting AI assistants built into mobile operating systems from capturing the content of users’ conversations. The protections target Siri AI on iOS 27 and AI assistants on supported Android devices, including Google’s Gemini. These assistants can read the phone’s screen to…"
+    },
+    {
+     "id": "f7303c9e3f53",
+     "source": "Infosecurity Magazine",
+     "sourceId": "infosecmag",
+     "title": "Signal Moves to Block iOS and Android AI Agents From Reading Chats",
+     "url": "https://www.infosecurity-magazine.com/news/signal-blocks-ai-agents-reading/",
+     "published": "2026-11-23T15:00:00.000Z",
+     "firstSeen": 1795471119112,
+     "summary": "Signal moved to shield chats from built-in AI agents and pressed platform makers for an opt-out"
+    },
+    {
+     "id": "1deb60b86f89",
+     "source": "The Record",
+     "sourceId": "therecord",
+     "title": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
+     "url": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems",
+     "published": "2026-11-23T18:37:00.000Z",
+     "firstSeen": 1795471119112,
+     "summary": "Google’s Gemini Intelligence and Apple's Siri AI \"are changing this environment in a way that’s making it increasingly hostile to privacy,\" Signal said."
+    }
+   ]
+  },
+  {
    "id": "7af6ef49db49",
    "title": "Will fragile bipartisanship on AI survive the silly season, or is parliament heading for a holiday meltdown? | Josh Butler",
    "url": "https://www.theguardian.com/australia-news/2026/nov/23/will-fragile-bipartisanship-on-ai-survive-silly-season-or-is-parliament-heading-for-a-holiday-meltdown-the-agenda",
@@ -11660,75 +12101,6 @@
    "also": []
   },
   {
-   "id": "bf1435a49462",
-   "title": "Building resilience into digital identity takes on new urgency",
-   "url": "https://www.biometricupdate.com/202611/building-resilience-into-digital-identity-takes-on-new-urgency",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-11-21T16:28:13.000Z",
-   "firstSeen": 1795287806174,
-   "summary": "Businesses and governments around the world are working to make biometric and digital identity systems more resilient, and the urgency is growing. As biometric and identity data become more valuable, cyberattacks and emerging challenges around AI agents are putting digital infrastructure under increasing pressure, as…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "Biometrics"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2510882eddbd",
-   "title": "Dutch tests find smart glasses privacy safeguards fail in practice",
-   "url": "https://www.biometricupdate.com/202611/dutch-tests-find-smart-glasses-privacy-safeguards-fail-in-practice",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-11-21T16:20:59.000Z",
-   "firstSeen": 1795287806174,
-   "summary": "The Dutch Data Protection Authority, known as Autoriteit Persoonsgegevens (AP), examined six AI camera glasses sold in the Netherlands and found recording indicators that could be obscured without stopping the camera, security weaknesses that could expose recordings or camera controls to nearby attackers, and…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "Privacy"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e1b8fc0783f5",
-   "title": "The Outages Are Just Getting Started",
-   "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-21T13:00:00.000Z",
-   "firstSeen": 1795287806174,
-   "summary": "AI is forcing companies to patch their systems faster as attackers race to exploit newly discovered vulnerabilities. Welcome to internet outage hell.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 10,
-   "action": false,
-   "also": [
-    {
-     "id": "e1b8fc0783f5",
-     "source": "WIRED Security",
-     "sourceId": "wired-security",
-     "title": "The Outages Are Just Getting Started",
-     "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-     "published": "2026-11-21T13:00:00.000Z",
-     "firstSeen": 1795287806174,
-     "summary": "AI is forcing companies to patch their systems faster as attackers race to exploit newly discovered vulnerabilities. Welcome to internet outage hell."
-    }
-   ]
-  },
-  {
    "id": "53768aa51ecd",
    "title": "Negotiations on Slaughterbots conclude with frustration: We must take the issue elsewhere.",
    "url": "https://futureoflife.org/statement/negotiations-on-slaughterbots-conclude-with-frustration/",
@@ -11744,121 +12116,6 @@
    "score": 0,
    "action": false,
    "also": []
-  },
-  {
-   "id": "368a1d5dd765",
-   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-   "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-21T11:03:17.000Z",
-   "firstSeen": 1795261150647,
-   "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability",
-    "China"
-   ],
-   "score": 37,
-   "action": true,
-   "also": [
-    {
-     "id": "dbfd183ac9e0",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-     "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-     "published": "2026-11-21T12:08:50.000Z",
-     "firstSeen": 1795287806174,
-     "summary": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability."
-    },
-    {
-     "id": "aafe3ee95ad9",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "Open-source AI pentesting framework Cairn keeps turning up in real-world attacks",
-     "url": "https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/",
-     "published": "2026-11-23T10:49:38.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "Autonomous AI agents run by a Chinese-nexus threat actor spent nearly a full day failing to break into university servers, then found and exploited a zero-day in an open-source medical imaging AI application and gained a foothold. The agents ran on Cairn, an open-source AI penetration testing framework, with little…"
-    },
-    {
-     "id": "1b47cf23ac6e",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-     "published": "2026-11-23T16:17:21.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app."
-    }
-   ]
-  },
-  {
-   "id": "a4338c510ae0",
-   "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
-   "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-21T08:49:20.000Z",
-   "firstSeen": 1795261150647,
-   "summary": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is \"incomplete.\" The feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Google",
-    "Privacy"
-   ],
-   "score": 17,
-   "action": false,
-   "also": [
-    {
-     "id": "7e54a7c994cd",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-     "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-     "published": "2026-11-22T15:15:25.000Z",
-     "firstSeen": 1795381163665,
-     "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices."
-    },
-    {
-     "id": "e52eea4fd6c5",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "Signal blocks AI assistants from peeking at your private messages",
-     "url": "https://www.helpnetsecurity.com/2026/11/23/signal-blocks-ai-assistants-screenshots/",
-     "published": "2026-11-23T08:53:49.000Z",
-     "firstSeen": 1795426816936,
-     "summary": "Signal, the encrypted messaging app, is restricting AI assistants built into mobile operating systems from capturing the content of users’ conversations. The protections target Siri AI on iOS 27 and AI assistants on supported Android devices, including Google’s Gemini. These assistants can read the phone’s screen to…"
-    },
-    {
-     "id": "f7303c9e3f53",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "Signal Moves to Block iOS and Android AI Agents From Reading Chats",
-     "url": "https://www.infosecurity-magazine.com/news/signal-blocks-ai-agents-reading/",
-     "published": "2026-11-23T15:00:00.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "Signal moved to shield chats from built-in AI agents and pressed platform makers for an opt-out"
-    },
-    {
-     "id": "1deb60b86f89",
-     "source": "The Record",
-     "sourceId": "therecord",
-     "title": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
-     "url": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems",
-     "published": "2026-11-23T18:37:00.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "Google’s Gemini Intelligence and Apple's Siri AI \"are changing this environment in a way that’s making it increasingly hostile to privacy,\" Signal said."
-    }
-   ]
   },
   {
    "id": "4c0d1a56f773",
