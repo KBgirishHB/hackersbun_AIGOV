@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-20T22:42:42.017Z",
+ "generatedAt": "2026-12-21T01:57:26.120Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 44,
-  "fetched": 933,
-  "relevant": 701,
-  "stories": 597,
+  "sourcesOk": 43,
+  "fetched": 913,
+  "relevant": 699,
+  "stories": 595,
   "duplicatesMerged": 104
  },
  "sources": [
@@ -18,16 +18,15 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 969
+   "ms": 1012
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "kept": 3,
-   "ms": 157
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 58
   },
   {
    "id": "fli",
@@ -36,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 538
+   "ms": 578
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1002
+   "ms": 965
   },
   {
    "id": "lawfare",
@@ -54,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 145
+   "ms": 169
   },
   {
    "id": "euractiv",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 864
+   "ms": 1089
   },
   {
    "id": "edpb",
@@ -72,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 2091
+   "ms": 1948
   },
   {
    "id": "europarl",
@@ -81,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 409
+   "ms": 713
   },
   {
    "id": "cnil",
@@ -90,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 733
+   "ms": 1360
   },
   {
    "id": "nist",
@@ -99,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 348
+   "ms": 574
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 86
+   "ms": 289
   },
   {
    "id": "cisa",
@@ -117,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 359
+   "ms": 692
   },
   {
    "id": "fedscoop",
@@ -126,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 72
+   "ms": 208
   },
   {
    "id": "nextgov",
@@ -135,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 486
+   "ms": 554
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 322
+   "ms": 146
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 50
+   "ms": 446
   },
   {
    "id": "verge-ai",
@@ -161,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 34
+   "ms": 189
   },
   {
    "id": "ars-ai",
@@ -170,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 272
+   "ms": 615
   },
   {
    "id": "wired-ai",
@@ -179,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 46
+   "ms": 361
   },
   {
    "id": "guardian-ai",
@@ -187,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 29
+   "ms": 273
   },
   {
    "id": "mittr-ai",
@@ -196,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 48
+   "ms": 205
   },
   {
    "id": "register-ai",
@@ -205,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 903
+   "ms": 603
   },
   {
    "id": "biometric",
@@ -214,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 581
+   "ms": 681
   },
   {
    "id": "krebs",
@@ -222,8 +221,8 @@
    "url": "https://krebsonsecurity.com/feed/",
    "ok": true,
    "items": 10,
-   "kept": 5,
-   "ms": 156
+   "kept": 4,
+   "ms": 247
   },
   {
    "id": "securityweek",
@@ -232,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 88
+   "ms": 245
   },
   {
    "id": "wired-security",
@@ -241,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 13
+   "ms": 19
   },
   {
    "id": "csoonline",
@@ -250,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 82
+   "ms": 347
   },
   {
    "id": "infosecmag",
@@ -259,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 182
+   "ms": 267
   },
   {
    "id": "helpnet",
@@ -268,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 39
+   "ms": 105
   },
   {
    "id": "therecord",
@@ -277,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 149
+   "ms": 275
   },
   {
    "id": "thehackernews",
@@ -286,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 138
+   "ms": 512
   },
   {
    "id": "bleeping",
@@ -295,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 41
+   "ms": 155
   },
   {
    "id": "darkreading",
@@ -304,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1487
+   "ms": 848
   },
   {
    "id": "schneier",
@@ -313,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 35
+   "ms": 205
   },
   {
    "id": "google-security",
@@ -322,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 378
+   "ms": 708
   },
   {
    "id": "msft-security",
@@ -331,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1183
+   "ms": 3224
   },
   {
    "id": "aws-security",
@@ -340,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 108
+   "ms": 166
   },
   {
    "id": "unit42",
@@ -349,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 76
+   "ms": 127
   },
   {
    "id": "trailofbits",
@@ -358,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 368
+   "ms": 465
   },
   {
    "id": "embracethered",
@@ -367,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 134
+   "ms": 236
   },
   {
    "id": "owasp-genai",
@@ -376,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 68
+   "ms": 271
   },
   {
    "id": "willison-pi",
@@ -385,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 736
+   "ms": 155
   },
   {
    "id": "csa",
@@ -394,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 239
+   "ms": 236
   },
   {
    "id": "openai",
@@ -403,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 93
+   "ms": 92
   },
   {
    "id": "deepmind",
@@ -412,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 179
+   "ms": 328
   },
   {
    "id": "huggingface",
@@ -421,10 +420,29 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 116
+   "ms": 164
   }
  ],
  "items": [
+  {
+   "id": "4f4515fab133",
+   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-20T23:12:25.000Z",
+   "firstSeen": 1797818246120,
+   "summary": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
   {
    "id": "d7e7d7b50a25",
    "title": "US Senate passes new chip export controls",
@@ -11730,61 +11748,6 @@
      "summary": "Google’s Gemini Intelligence and Apple's Siri AI \"are changing this environment in a way that’s making it increasingly hostile to privacy,\" Signal said."
     }
    ]
-  },
-  {
-   "id": "bd4311c8e03b",
-   "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
-   "url": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-21T01:31:23.000Z",
-   "firstSeen": 1795426816936,
-   "summary": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3a215ca51f5a",
-   "title": "Cops Are Pushing Extremely Corny ‘Grand Theft Auto 6’ Slop",
-   "url": "https://www.wired.com/story/cops-are-being-extremely-corny-about-gta-vi/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-20T23:24:02.000Z",
-   "firstSeen": 1795231530479,
-   "summary": "The blockbuster game makes no secret of its contempt for law enforcement. Real police departments using it to recruit new members and scold the public apparently didn’t get the memo.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9c4799f092af",
-   "title": "Scope down permissions of existing sessions using AWS STS GetScopedCredentials",
-   "url": "https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-20T22:57:22.000Z",
-   "firstSeen": 1795231530479,
-   "summary": "When you build AI agents, you often want each agent or sub-agent to have only the permissions its tasks require, rather than the full permissions of the session that started it. GetScopedCredentials is a new AWS Security Token Service (AWS STS) API that you can use to scope down the permissions of existing temporary…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 1,
-   "action": false,
-   "also": []
   },
   {
    "id": "4c0d1a56f773",
