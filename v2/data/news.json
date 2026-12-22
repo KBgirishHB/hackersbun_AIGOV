@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-22T07:53:55.634Z",
+ "generatedAt": "2026-12-22T15:44:50.837Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 915,
-  "relevant": 731,
-  "stories": 629,
-  "duplicatesMerged": 102
+  "fetched": 895,
+  "relevant": 749,
+  "stories": 646,
+  "duplicatesMerged": 103
  },
  "sources": [
   {
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1292
+   "ms": 1319
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 122
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 156
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 888
+   "ms": 963
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1151
+   "ms": 1124
   },
   {
    "id": "lawfare",
@@ -53,7 +54,7 @@
    "ok": true,
    "items": 3,
    "kept": 3,
-   "ms": 196
+   "ms": 118
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1039
+   "ms": 719
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1984
+   "ms": 1304
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 477
+   "ms": 346
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 722
+   "ms": 616
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 262
+   "ms": 186
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 383
+   "ms": 58
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 355
+   "ms": 364
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 130
+   "ms": 63
   },
   {
    "id": "nextgov",
@@ -134,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 304
+   "ms": 714
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 174
+   "ms": 40
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 256
+   "ms": 49
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 175
+   "ms": 115
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 387
+   "ms": 245
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 261
+   "ms": 43
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 235
+   "ms": 42
   },
   {
    "id": "mittr-ai",
@@ -195,16 +196,15 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 277
+   "ms": 60
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": true,
-   "items": 40,
-   "kept": 3,
-   "ms": 2233
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 354
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 789
+   "ms": 622
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 413
+   "ms": 126
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 402
+   "ms": 53
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 20
+   "ms": 11
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 332
+   "ms": 78
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 515
+   "ms": 195
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 326
+   "ms": 64
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 359
+   "ms": 119
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 360
+   "ms": 409
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 322
+   "ms": 54
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 815
+   "ms": 420
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 289
+   "ms": 47
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 772
+   "ms": 597
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3362
+   "ms": 3186
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 405
+   "ms": 88
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 374
+   "ms": 130
   },
   {
    "id": "trailofbits",
@@ -356,8 +356,8 @@
    "url": "https://blog.trailofbits.com/feed/",
    "ok": true,
    "items": 20,
-   "kept": 3,
-   "ms": 1215
+   "kept": 4,
+   "ms": 366
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 352
+   "ms": 63
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 203
+   "ms": 96
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 241
+   "ms": 66
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 861
+   "ms": 292
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 420
+   "ms": 113
   },
   {
    "id": "deepmind",
@@ -410,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 14,
-   "ms": 370
+   "kept": 15,
+   "ms": 158
   },
   {
    "id": "huggingface",
@@ -420,10 +420,294 @@
    "ok": true,
    "items": 40,
    "kept": 35,
-   "ms": 387
+   "ms": 108
   }
  ],
  "items": [
+  {
+   "id": "ca36a35be7bd",
+   "title": "Abstract introduces real-time detection and response for AI-driven threats",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-22T14:34:10.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "e022389caf51",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
+   "sourceId": "deepmind",
+   "published": "2026-12-22T14:02:46.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "AI agents",
+    "Google"
+   ],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "c60e349fb9a9",
+   "title": "National security memo shows Washington wants AI to fix its cybersecurity problems",
+   "url": "https://fedscoop.com/national-security-memo-shows-washington-wants-ai-to-fix-its-cybersecurity-problems/",
+   "source": "FedScoop",
+   "sourceId": "fedscoop",
+   "published": "2026-12-22T14:00:00.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "NSPM-19 gives federal agencies deadlines for inventorying and pushes them to think beyond the immediate charge of addressing vulnerabilities.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "USA"
+   ],
+   "score": 10,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "1ed83c7f772a",
+   "title": "Airia expands AI control plane with agent identity and delegation controls",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-22T13:33:50.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3a20e031773b",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-22T13:33:18.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "Meta"
+   ],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "c20e08c4410d",
+   "title": "Brava Voyage brings real-world SecOps to the CTF arena",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-22T13:00:15.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 2,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "78de54c73bff",
+   "title": "Microsoft CEO warns AI could drive up the price of staying safe",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-22T12:27:55.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post. “As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns. He…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "67f3ae6119ed",
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-22T12:19:00.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "e54418a22dcb",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-22T12:01:04.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI",
+    "Anthropic",
+    "Google"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "90e571844d16",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-22T12:00:00.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 20,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9b6e221f1825",
+   "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-22T11:20:48.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, expanding their capabilities in software development, vulnerability discovery, and analysis. The company delayed the general release of Opus 5.6 to strengthen safeguards against misuse. Customers participating in Anthropic’s Cyber Verification Program found that…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Anthropic"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "0b373355a65a",
+   "title": "AI agents don’t take holidays, cyber agencies warn",
+   "url": "https://www.rapporteur.com/news/ai-agents-dont-take-holidays-cyber-agencies-warn/",
+   "source": "Euractiv",
+   "sourceId": "euractiv",
+   "published": "2026-12-22T11:18:48.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "The rise of agentic AI has heightened the cyber threat in 2026",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "ae4cf39ed284",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-22T11:11:31.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3f9a845d69a8",
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-22T10:50:26.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "aaae631926f1",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-22T09:44:41.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
   {
    "id": "85e3d41fa6da",
    "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
@@ -572,6 +856,23 @@
     "OpenAI"
    ],
    "score": 17,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "02301f9b67e7",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-21T23:18:38.000Z",
+   "firstSeen": 1797954290837,
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [],
+   "score": 18,
    "action": false,
    "also": []
   },
@@ -809,9 +1110,20 @@
     "AI agents",
     "Supply chain"
    ],
-   "score": 7,
+   "score": 10,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "54ec49e873c8",
+     "source": "Infosecurity Magazine",
+     "sourceId": "infosecmag",
+     "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+     "url": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+     "published": "2026-12-22T14:00:00.000Z",
+     "firstSeen": 1797954290837,
+     "summary": "Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer"
+    }
+   ]
   },
   {
    "id": "b82df7bc182e",
@@ -1122,9 +1434,30 @@
     "Vulnerability",
     "OpenAI"
    ],
-   "score": 4,
+   "score": 17,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "782f937bb02a",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+     "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+     "published": "2026-12-22T09:30:18.000Z",
+     "firstSeen": 1797954290837,
+     "summary": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s…"
+    },
+    {
+     "id": "8e42c35a20f2",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+     "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+     "published": "2026-12-22T13:47:29.000Z",
+     "firstSeen": 1797954290837,
+     "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches."
+    }
+   ]
   },
   {
    "id": "4f4515fab133",
@@ -11954,6 +12287,27 @@
    "also": []
   },
   {
+   "id": "1deb60b86f89",
+   "title": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
+   "url": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-11-23T18:37:00.000Z",
+   "firstSeen": 1795471119112,
+   "summary": "Google’s Gemini Intelligence and Apple's Siri AI \"are changing this environment in a way that’s making it increasingly hostile to privacy,\" Signal said.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Privacy",
+    "Google"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "59171f43c4d6",
    "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
    "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
@@ -12158,6 +12512,37 @@
    ]
   },
   {
+   "id": "e52eea4fd6c5",
+   "title": "Signal blocks AI assistants from peeking at your private messages",
+   "url": "https://www.helpnetsecurity.com/2026/11/23/signal-blocks-ai-assistants-screenshots/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-11-23T08:53:49.000Z",
+   "firstSeen": 1795426816936,
+   "summary": "Signal, the encrypted messaging app, is restricting AI assistants built into mobile operating systems from capturing the content of users’ conversations. The protections target Siri AI on iOS 27 and AI assistants on supported Android devices, including Google’s Gemini. These assistants can read the phone’s screen to…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Google",
+    "AI agents"
+   ],
+   "score": 7,
+   "action": false,
+   "also": [
+    {
+     "id": "f7303c9e3f53",
+     "source": "Infosecurity Magazine",
+     "sourceId": "infosecmag",
+     "title": "Signal Moves to Block iOS and Android AI Agents From Reading Chats",
+     "url": "https://www.infosecurity-magazine.com/news/signal-blocks-ai-agents-reading/",
+     "published": "2026-11-23T15:00:00.000Z",
+     "firstSeen": 1795471119112,
+     "summary": "Signal moved to shield chats from built-in AI agents and pressed platform makers for an opt-out"
+    }
+   ]
+  },
+  {
    "id": "d94cbe558320",
    "title": "Clever AI prompt ideas every security leader should steal",
    "url": "https://www.csoonline.com/article/4248701/clever-ai-prompt-ideas-every-security-leader-should-steal.html",
@@ -12281,58 +12666,6 @@
    "score": 4,
    "action": false,
    "also": []
-  },
-  {
-   "id": "7e54a7c994cd",
-   "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-   "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-22T15:15:25.000Z",
-   "firstSeen": 1795381163665,
-   "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Google",
-    "AI agents",
-    "Privacy"
-   ],
-   "score": 14,
-   "action": false,
-   "also": [
-    {
-     "id": "e52eea4fd6c5",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "Signal blocks AI assistants from peeking at your private messages",
-     "url": "https://www.helpnetsecurity.com/2026/11/23/signal-blocks-ai-assistants-screenshots/",
-     "published": "2026-11-23T08:53:49.000Z",
-     "firstSeen": 1795426816936,
-     "summary": "Signal, the encrypted messaging app, is restricting AI assistants built into mobile operating systems from capturing the content of users’ conversations. The protections target Siri AI on iOS 27 and AI assistants on supported Android devices, including Google’s Gemini. These assistants can read the phone’s screen to…"
-    },
-    {
-     "id": "f7303c9e3f53",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "Signal Moves to Block iOS and Android AI Agents From Reading Chats",
-     "url": "https://www.infosecurity-magazine.com/news/signal-blocks-ai-agents-reading/",
-     "published": "2026-11-23T15:00:00.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "Signal moved to shield chats from built-in AI agents and pressed platform makers for an opt-out"
-    },
-    {
-     "id": "1deb60b86f89",
-     "source": "The Record",
-     "sourceId": "therecord",
-     "title": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
-     "url": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems",
-     "published": "2026-11-23T18:37:00.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "Google’s Gemini Intelligence and Apple's Siri AI \"are changing this environment in a way that’s making it increasingly hostile to privacy,\" Signal said."
-    }
-   ]
   },
   {
    "id": "7af6ef49db49",
