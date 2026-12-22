@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-22T15:44:50.837Z",
+ "generatedAt": "2026-12-22T21:22:18.732Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 895,
-  "relevant": 749,
-  "stories": 646,
-  "duplicatesMerged": 103
+  "fetched": 915,
+  "relevant": 761,
+  "stories": 657,
+  "duplicatesMerged": 104
  },
  "sources": [
   {
@@ -18,16 +18,15 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1319
+   "ms": 1251
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "kept": 3,
-   "ms": 156
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 87
   },
   {
    "id": "fli",
@@ -36,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 963
+   "ms": 1090
   },
   {
    "id": "algorithmwatch",
@@ -45,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1124
+   "ms": 1081
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 3,
-   "kept": 3,
-   "ms": 118
+   "items": 4,
+   "kept": 4,
+   "ms": 248
   },
   {
    "id": "euractiv",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 719
+   "ms": 1085
   },
   {
    "id": "edpb",
@@ -72,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1304
+   "ms": 1870
   },
   {
    "id": "europarl",
@@ -81,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 346
+   "ms": 444
   },
   {
    "id": "cnil",
@@ -90,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 616
+   "ms": 991
   },
   {
    "id": "nist",
@@ -99,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 186
+   "ms": 262
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 58
+   "ms": 127
   },
   {
    "id": "cisa",
@@ -117,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 364
+   "ms": 555
   },
   {
    "id": "fedscoop",
@@ -126,16 +125,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 63
+   "ms": 504
   },
   {
    "id": "nextgov",
    "name": "Nextgov/FCW",
    "url": "https://www.nextgov.com/rss/all/",
    "ok": true,
-   "items": 24,
-   "kept": 24,
-   "ms": 714
+   "items": 23,
+   "kept": 23,
+   "ms": 387
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 40
+   "ms": 114
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 49
+   "ms": 194
   },
   {
    "id": "verge-ai",
@@ -161,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 115
+   "ms": 150
   },
   {
    "id": "ars-ai",
@@ -170,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 245
+   "ms": 436
   },
   {
    "id": "wired-ai",
@@ -179,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 43
+   "ms": 149
   },
   {
    "id": "guardian-ai",
@@ -187,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 42
+   "ms": 75
   },
   {
    "id": "mittr-ai",
@@ -196,15 +195,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 60
+   "ms": 77
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 354
+   "ok": true,
+   "items": 40,
+   "kept": 3,
+   "ms": 1077
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 622
+   "ms": 583
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 126
+   "ms": 177
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 53
+   "ms": 257
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 11
+   "ms": 8
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 78
+   "ms": 255
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 195
+   "ms": 246
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 64
+   "ms": 105
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 119
+   "ms": 562
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 409
+   "ms": 347
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 54
+   "ms": 234
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 420
+   "ms": 402
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 47
+   "ms": 178
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 597
+   "ms": 450
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3186
+   "ms": 2175
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 88
+   "ms": 140
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 130
+   "ms": 145
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 366
+   "ms": 463
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 63
+   "ms": 98
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 96
+   "ms": 80
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 66
+   "ms": 749
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 292
+   "ms": 484
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 113
+   "ms": 129
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 15,
-   "ms": 158
+   "ms": 71
   },
   {
    "id": "huggingface",
@@ -420,10 +420,202 @@
    "ok": true,
    "items": 40,
    "kept": 35,
-   "ms": 108
+   "ms": 131
   }
  ],
  "items": [
+  {
+   "id": "480f18d8fa73",
+   "title": "White House tells agencies to enforce existing laws on AI",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-22T20:29:00.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "A Trump administration memo highlights four broad AI risks, including cyberattacks and threats to national security.",
+   "topics": [
+    "regulation",
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a330cd10e70e",
+   "title": "UK lawmakers warn AI agents could overwhelm public services",
+   "url": "https://www.biometricupdate.com/202612/uk-lawmakers-warn-ai-agents-could-overwhelm-public-services",
+   "source": "Biometric Update",
+   "sourceId": "biometric",
+   "published": "2026-12-22T20:13:40.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "The risks of sophisticated cyberattacks are the AI threat du jour, but lawmakers in the UK have also raised concerns about the impact of AI agents on public services, and on interactions between the public and government institutions more generally Issues around authentication, authorization and fraud contribute to…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "AI agents",
+    "UK"
+   ],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "1fbef41b6250",
+   "title": "What AI Chip Tracking Can (and Cannot) Do",
+   "url": "https://www.lawfaremedia.org/article/what-ai-chip-tracking-can-(and-cannot)-do",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-22T19:01:02.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "The Commerce Department is poised to require location verification for AI chips. Here’s how the agency can do it well.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d19833d391cb",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-22T18:50:58.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "db2b277b7818",
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "published": "2026-12-22T18:00:43.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Anthropic"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "84a96f19c3d3",
+   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "source": "Ars Technica AI",
+   "sourceId": "ars-ai",
+   "published": "2026-12-22T17:20:26.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA",
+    "China"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9455d65962ff",
+   "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
+   "url": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-22T17:01:17.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents. More than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still carried the loader…",
+   "topics": [
+    "research"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "99b0dbf4023a",
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-22T16:20:00.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "UK"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "34e04886ac67",
+   "title": "Scaling Laws: Tenn. AG Jonathan Skrmetti on the Role of AGs in Governing AI",
+   "url": "https://www.lawfaremedia.org/article/scaling-laws--tenn.-ag-jonathan-skrmetti-on-the-role-of-ags-in-governing-ai",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-22T16:11:04.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "Tennessee Attorney General Jonathan Skrmetti joins Kevin Frazier, Director of the AI Innovation and Law Program at the University of Texas, for a conversation on how AGs have historically attempted to fill regulatory gaps posed by powerful corporations via common law authorities and why those powers are relevant now…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "c4d011464c06",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-22T14:53:38.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a…",
+   "topics": [
+    "security",
+    "research"
+   ],
+   "tags": [
+    "Supply chain"
+   ],
+   "score": 17,
+   "action": false,
+   "also": []
+  },
   {
    "id": "ca36a35be7bd",
    "title": "Abstract introduces real-time detection and response for AI-driven threats",
@@ -613,6 +805,27 @@
    "tags": [],
    "score": 20,
    "action": false,
+   "also": []
+  },
+  {
+   "id": "98ce8ee2d169",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "sourceId": "cisa",
+   "published": "2026-12-22T12:00:00.000Z",
+   "firstSeen": 1797974538732,
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "Vulnerability",
+    "USA"
+   ],
+   "score": 17,
+   "action": true,
    "also": []
   },
   {
@@ -861,13 +1074,13 @@
   },
   {
    "id": "02301f9b67e7",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
    "source": "Dark Reading",
    "sourceId": "darkreading",
    "published": "2026-12-21T23:18:38.000Z",
    "firstSeen": 1797954290837,
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "topics": [
     "governance"
    ],
@@ -1104,13 +1317,14 @@
    "firstSeen": 1797878978782,
    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the…",
    "topics": [
-    "security"
+    "security",
+    "incidents"
    ],
    "tags": [
     "AI agents",
     "Supply chain"
    ],
-   "score": 10,
+   "score": 16,
    "action": false,
    "also": [
     {
@@ -1122,6 +1336,16 @@
      "published": "2026-12-22T14:00:00.000Z",
      "firstSeen": 1797954290837,
      "summary": "Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer"
+    },
+    {
+     "id": "fae380829a2f",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+     "published": "2026-12-22T16:32:08.000Z",
+     "firstSeen": 1797974538732,
+     "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions."
     }
    ]
   },
