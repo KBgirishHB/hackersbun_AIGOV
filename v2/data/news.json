@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-21T18:49:38.782Z",
+ "generatedAt": "2026-12-22T01:16:46.418Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 716,
-  "stories": 617,
-  "duplicatesMerged": 99
+  "fetched": 915,
+  "relevant": 725,
+  "stories": 623,
+  "duplicatesMerged": 102
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1723
+   "ms": 1657
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 61
+   "ms": 118
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 587
+   "ms": 620
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1165
+   "ms": 1011
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 2,
-   "kept": 2,
-   "ms": 178
+   "items": 3,
+   "kept": 3,
+   "ms": 291
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 649
+   "ms": 1276
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1670
+   "ms": 1692
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 381
+   "ms": 550
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1102
+   "ms": 891
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 279
+   "ms": 336
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 140
+   "ms": 130
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 695
+   "ms": 381
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 134
+   "ms": 382
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 584
+   "ms": 538
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 567
+   "ms": 104
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 563
+   "ms": 270
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 134
+   "ms": 264
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 337
+   "ms": 490
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 236
+   "ms": 275
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 233
+   "ms": 162
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 210
+   "ms": 158
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 552
+   "ms": 654
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 481
+   "ms": 578
   },
   {
    "id": "krebs",
@@ -221,8 +221,8 @@
    "url": "https://krebsonsecurity.com/feed/",
    "ok": true,
    "items": 10,
-   "kept": 4,
-   "ms": 233
+   "kept": 5,
+   "ms": 218
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 111
+   "ms": 179
   },
   {
    "id": "wired-security",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 143
+   "ms": 174
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 188
+   "ms": 245
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 97
+   "ms": 126
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 200
+   "ms": 151
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 215
+   "ms": 224
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 126
+   "ms": 179
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 396
+   "ms": 964
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 133
+   "ms": 166
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 606
+   "ms": 551
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3281
+   "ms": 2288
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 154
+   "ms": 369
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 168
+   "ms": 152
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 464
+   "ms": 784
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 174
+   "ms": 309
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 114
+   "ms": 224
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 466
+   "ms": 650
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 702
+   "ms": 644
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 171
+   "ms": 155
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 295
+   "ms": 197
   },
   {
    "id": "huggingface",
@@ -420,10 +420,89 @@
    "ok": true,
    "items": 40,
    "kept": 35,
-   "ms": 107
+   "ms": 138
   }
  ],
  "items": [
+  {
+   "id": "865ec757f404",
+   "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+   "url": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-22T00:33:35.000Z",
+   "firstSeen": 1797902206418,
+   "summary": "OpenAI released GPT‑6.2 Cyber, “our strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches,” the company said. The AI giant is also expanding access to three of its most capable general-purpose models with “fewer refusals for cybersecurity tasks like…",
+   "topics": [
+    "security",
+    "governance"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 17,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "842c0fde9b6e",
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+   "source": "Unit 42",
+   "sourceId": "unit42",
+   "published": "2026-12-21T22:15:05.000Z",
+   "firstSeen": 1797902206418,
+   "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6fae1c84754f",
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "source": "WIRED AI",
+   "sourceId": "wired-ai",
+   "published": "2026-12-21T21:52:38.000Z",
+   "firstSeen": 1797902206418,
+   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA",
+    "China"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "d925f1748bc0",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-21T19:02:59.000Z",
+   "firstSeen": 1797902206418,
+   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "USA",
+    "China"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
   {
    "id": "93a874c72f02",
    "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
@@ -441,6 +520,27 @@
     "Meta"
    ],
    "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "dbc25de11210",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "source": "Microsoft Security Blog",
+   "sourceId": "msft-security",
+   "published": "2026-12-21T16:48:41.000Z",
+   "firstSeen": 1797902206418,
+   "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents",
+    "Microsoft"
+   ],
+   "score": 12,
    "action": false,
    "also": []
   },
@@ -486,7 +586,7 @@
   },
   {
    "id": "1d09b95a294b",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
    "source": "TechCrunch AI",
    "sourceId": "techcrunch-ai",
@@ -854,12 +954,44 @@
    "firstSeen": 1797842586716,
    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's…",
    "topics": [
-    "incidents"
+    "incidents",
+    "security"
    ],
    "tags": [
     "OpenAI"
    ],
-   "score": 8,
+   "score": 11,
+   "action": false,
+   "also": [
+    {
+     "id": "73cdf6d3d1fe",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+     "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+     "published": "2026-12-21T21:02:55.000Z",
+     "firstSeen": 1797902206418,
+     "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding."
+    }
+   ]
+  },
+  {
+   "id": "18e0e10eb88a",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI News",
+   "sourceId": "openai",
+   "published": "2026-12-21T00:00:00.000Z",
+   "firstSeen": 1797902206418,
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "OpenAI"
+   ],
+   "score": 4,
    "action": false,
    "also": []
   },
@@ -895,11 +1027,33 @@
     "regulation"
    ],
    "tags": [
-    "USA"
+    "USA",
+    "China"
    ],
-   "score": 5,
+   "score": 19,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "50674d854d10",
+     "source": "The Verge AI",
+     "sourceId": "verge-ai",
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "published": "2026-12-21T23:05:26.000Z",
+     "firstSeen": 1797902206418,
+     "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip"
+    },
+    {
+     "id": "3e79e7c91694",
+     "source": "Nextgov/FCW",
+     "sourceId": "nextgov",
+     "title": "Congress passes AI chip export controls package",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/",
+     "published": "2026-12-21T23:33:00.000Z",
+     "firstSeen": 1797902206418,
+     "summary": "The legislation gained momentum following allegations of chip smuggling to China and scrutiny of the Commerce Department’s export control oversight."
+    }
+   ]
   },
   {
    "id": "223e249bd1b3",
@@ -4880,6 +5034,25 @@
     "EU AI Act"
    ],
    "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "46745bb6ce37",
+   "title": "Firmware Vulnerability Research With Codex",
+   "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "source": "OpenAI News",
+   "sourceId": "openai",
+   "published": "2026-12-10T00:00:00.000Z",
+   "firstSeen": 1797902206418,
+   "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 6,
    "action": false,
    "also": []
   },
@@ -12080,23 +12253,6 @@
    ],
    "tags": [],
    "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1e3df34338e1",
-   "title": "The UN fails to agree on rules regulating ‘killer robots’",
-   "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-21T20:03:37.000Z",
-   "firstSeen": 1795304717833,
-   "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruitless week of negotiations. According to…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 6,
    "action": false,
    "also": []
   },
