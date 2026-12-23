@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-22T21:22:18.732Z",
+ "generatedAt": "2026-12-23T01:39:32.956Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 915,
   "relevant": 761,
-  "stories": 657,
-  "duplicatesMerged": 104
+  "stories": 656,
+  "duplicatesMerged": 105
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1251
+   "ms": 1312
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 87
+   "ms": 88
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 1090
+   "ms": 608
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1081
+   "ms": 3164
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 4,
    "kept": 4,
-   "ms": 248
+   "ms": 178
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1085
+   "ms": 1249
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1870
+   "ms": 1733
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 444
+   "ms": 645
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 991
+   "ms": 1159
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 262
+   "ms": 1136
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 127
+   "ms": 636
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 555
+   "ms": 584
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 504
+   "ms": 255
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 23,
    "kept": 23,
-   "ms": 387
+   "ms": 537
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 114
+   "ms": 326
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 194
+   "ms": 378
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 150
+   "ms": 376
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 436
+   "ms": 634
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 149
+   "ms": 237
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 75
+   "ms": 297
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 77
+   "ms": 292
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 1077
+   "ms": 1335
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 583
+   "ms": 779
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 177
+   "ms": 344
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 257
+   "ms": 414
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 8
+   "ms": 10
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 255
+   "ms": 345
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 246
+   "ms": 479
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 105
+   "ms": 359
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 562
+   "ms": 361
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 347
+   "ms": 358
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 234
+   "ms": 318
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 402
+   "ms": 2696
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 178
+   "ms": 166
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 450
+   "ms": 472
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2175
+   "ms": 1217
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 140
+   "ms": 172
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 145
+   "ms": 107
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 463
+   "ms": 1476
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 98
+   "ms": 107
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 80
+   "ms": 81
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 749
+   "ms": 126
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 484
+   "ms": 512
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 129
+   "ms": 128
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 15,
-   "ms": 71
+   "ms": 68
   },
   {
    "id": "huggingface",
@@ -419,11 +419,28 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 35,
-   "ms": 131
+   "kept": 34,
+   "ms": 90
   }
  ],
  "items": [
+  {
+   "id": "ea438957bd29",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-22T22:54:35.000Z",
+   "firstSeen": 1797989972956,
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
   {
    "id": "480f18d8fa73",
    "title": "White House tells agencies to enforce existing laws on AI",
@@ -9616,25 +9633,6 @@
    "also": []
   },
   {
-   "id": "9520787ff5b0",
-   "title": "Anthropic research raises questions about security of post-quantum encryption",
-   "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-12-01T15:13:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "3e35ab866778",
    "title": "Why the Service Desk Must Rethink Identity Verification",
    "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
@@ -10272,9 +10270,20 @@
    "tags": [
     "Anthropic"
    ],
-   "score": 6,
+   "score": 10,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "9520787ff5b0",
+     "source": "Nextgov/FCW",
+     "sourceId": "nextgov",
+     "title": "Anthropic research raises questions about security of post-quantum encryption",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
+     "published": "2026-12-01T15:13:00.000Z",
+     "firstSeen": 1796140141467,
+     "summary": "The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography."
+    }
+   ]
   },
   {
    "id": "8be2f6ff2c12",
@@ -12849,26 +12858,6 @@
    ],
    "tags": [],
    "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f3678109e4b7",
-   "title": "Google’s semantic governance policies can block an AI agent’s tool call before it runs",
-   "url": "https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-23T00:27:25.000Z",
-   "firstSeen": 1795397479075,
-   "summary": "Google lets enterprises put a checkpoint in front of an AI agent‘s actions. Semantic governance policies, in Preview on the Gemini platform, look at each tool call the agent’s model proposes and block it before it runs if the call doesn’t match the user’s request or breaks a company rule. The check sits outside the…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "AI agents",
-    "Google"
-   ],
-   "score": 8,
    "action": false,
    "also": []
   },
