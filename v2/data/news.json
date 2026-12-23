@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-23T08:39:24.356Z",
+ "generatedAt": "2026-12-23T16:28:12.988Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 915,
-  "relevant": 762,
-  "stories": 657,
-  "duplicatesMerged": 105
+  "fetched": 914,
+  "relevant": 767,
+  "stories": 663,
+  "duplicatesMerged": 104
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1390
+   "ms": 1101
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 87
+   "ms": 60
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 1333
+   "ms": 1049
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1327
+   "ms": 1044
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 4,
-   "kept": 4,
-   "ms": 1328
+   "items": 3,
+   "kept": 3,
+   "ms": 259
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1347
+   "ms": 775
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1775
+   "ms": 1413
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 625
+   "ms": 410
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1238
+   "ms": 737
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 58
+   "ms": 347
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 119
+   "ms": 158
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 508
+   "ms": 468
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 192
+   "ms": 191
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 23,
    "kept": 23,
-   "ms": 435
+   "ms": 424
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 162
+   "ms": 322
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 226
+   "ms": 360
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 239
+   "ms": 119
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 575
+   "ms": 274
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 294
+   "ms": 144
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 122
+   "ms": 86
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 287
+   "ms": 76
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 1181
+   "ms": 493
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 621
+   "ms": 403
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 262
+   "ms": 223
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 151
+   "ms": 167
   },
   {
    "id": "wired-security",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 286
+   "ms": 150
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 274
+   "ms": 308
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 182
+   "ms": 129
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 333
+   "ms": 175
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 305
+   "ms": 290
   },
   {
    "id": "bleeping",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 459
+   "ms": 626
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 245
+   "ms": 110
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 541
+   "ms": 511
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1169
+   "ms": 2434
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 197
+   "ms": 219
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 162
+   "ms": 183
   },
   {
    "id": "trailofbits",
@@ -356,8 +356,8 @@
    "url": "https://blog.trailofbits.com/feed/",
    "ok": true,
    "items": 20,
-   "kept": 4,
-   "ms": 460
+   "kept": 5,
+   "ms": 648
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 117
+   "ms": 180
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 210
+   "ms": 222
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 8133
+   "ms": 537
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 253
+   "ms": 643
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 95
+   "ms": 194
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 15,
-   "ms": 176
+   "ms": 301
   },
   {
    "id": "huggingface",
@@ -420,10 +420,215 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 166
+   "ms": 100
   }
  ],
  "items": [
+  {
+   "id": "a0021b374b56",
+   "title": "How to Design Judicial Review of AI Shutdown Orders",
+   "url": "https://www.lawfaremedia.org/article/how-to-design-judicial-review-of-ai-shutdown-orders",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-23T16:19:10.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Judicial review is what determines the balance between safety and executive power. It’s critical for AI statutes to get the details right.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "64f098b300e1",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-23T16:07:21.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it…",
+   "topics": [
+    "governance",
+    "research"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 15,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "5145b1dd5fa6",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "source": "Ars Technica AI",
+   "sourceId": "ars-ai",
+   "published": "2026-12-23T16:01:07.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "f5d297427959",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-23T15:29:06.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 15,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "af7746d6efd6",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-23T15:00:10.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability"
+   ],
+   "score": 22,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "dba06e916164",
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-23T13:49:52.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "a506fa1ec534",
+   "title": "Precise Biometrics upgrades biometric security key technology as demand grows",
+   "url": "https://www.biometricupdate.com/202612/precise-biometrics-upgrades-biometric-security-key-technology-as-demand-grows",
+   "source": "Biometric Update",
+   "sourceId": "biometric",
+   "published": "2026-12-23T13:16:47.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Demand for biometric security keys and other hardware tokens is rising due to the cyber threats posed by AI, Precise Biometrics says, prompting the company to launch a version of its FPC AllKey Ultra enhanced with support for a wider range of applications. The launch comes on the heels of Precise announcing an order…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Biometrics"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6cee1fe96071",
+   "title": "Anthropic’s Offer to Fund Biology Research",
+   "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2026-12-23T12:01:00.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "265fbbac2f3c",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-23T09:34:17.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 26,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "9dcd189b9587",
+   "title": "Duke University and CMU Restrict Online Access After AI Attacks",
+   "url": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-12-23T09:15:00.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "3cf864ba183d",
+   "title": "Google DeepMind adds security checks between AI agents and their actions",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-23T09:06:57.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Prompt injection",
+    "AI agents",
+    "Google"
+   ],
+   "score": 15,
+   "action": false,
+   "also": []
+  },
   {
    "id": "b80427562bdd",
    "title": "AI is compounding security debt and orgs will pay for it in breaches",
@@ -550,6 +755,25 @@
    ],
    "tags": [],
    "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "36f0da5a3a3c",
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-22T21:30:16.000Z",
+   "firstSeen": 1798043292988,
+   "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 2,
    "action": false,
    "also": []
   },
@@ -741,9 +965,20 @@
    "tags": [
     "Supply chain"
    ],
-   "score": 18,
+   "score": 21,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "6f585d6ef811",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
+     "url": "https://www.csoonline.com/article/4264866/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials.html",
+     "published": "2026-12-23T11:01:12.000Z",
+     "firstSeen": 1798043292988,
+     "summary": "A malicious version of PyMilvus, the official Python SDK for Zilliz’s open-source Milvus vector database, put cloud, source code and AI tool credentials at risk after attackers published it through the project’s own release pipeline, security researchers have warned. The compromised release version PyMilvus 3.0.6…"
+    }
+   ]
   },
   {
    "id": "ca36a35be7bd",
@@ -1006,12 +1241,34 @@
    "firstSeen": 1797954290837,
    "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.",
    "topics": [
-    "incidents"
+    "incidents",
+    "security"
    ],
    "tags": [],
-   "score": 12,
+   "score": 18,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "56c5d6c28282",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+     "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+     "published": "2026-12-23T09:18:19.000Z",
+     "firstSeen": 1798043292988,
+     "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and…"
+    },
+    {
+     "id": "4fe8179007d1",
+     "source": "Infosecurity Magazine",
+     "sourceId": "infosecmag",
+     "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
+     "url": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
+     "published": "2026-12-23T10:00:00.000Z",
+     "firstSeen": 1798043292988,
+     "summary": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack"
+    }
+   ]
   },
   {
    "id": "3f9a845d69a8",
@@ -9745,6 +10002,25 @@
    "also": []
   },
   {
+   "id": "9520787ff5b0",
+   "title": "Anthropic research raises questions about security of post-quantum encryption",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
+   "source": "Nextgov/FCW",
+   "sourceId": "nextgov",
+   "published": "2026-12-01T15:13:00.000Z",
+   "firstSeen": 1796140141467,
+   "summary": "The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "3e35ab866778",
    "title": "Why the Service Desk Must Rethink Identity Verification",
    "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
@@ -10254,23 +10530,6 @@
    "also": []
   },
   {
-   "id": "cfab0a40b0ad",
-   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-30T22:09:52.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "0e5be7798eec",
    "title": "HHS tests AI in FOIA processing, launches ‘radical transparency’ website",
    "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/",
@@ -10382,20 +10641,9 @@
    "tags": [
     "Anthropic"
    ],
-   "score": 10,
+   "score": 6,
    "action": false,
-   "also": [
-    {
-     "id": "9520787ff5b0",
-     "source": "Nextgov/FCW",
-     "sourceId": "nextgov",
-     "title": "Anthropic research raises questions about security of post-quantum encryption",
-     "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
-     "published": "2026-12-01T15:13:00.000Z",
-     "firstSeen": 1796140141467,
-     "summary": "The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography."
-    }
-   ]
+   "also": []
   },
   {
    "id": "8be2f6ff2c12",
@@ -10870,9 +11118,20 @@
     "incidents"
    ],
    "tags": [],
-   "score": 15,
+   "score": 18,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "cfab0a40b0ad",
+     "source": "Dark Reading",
+     "sourceId": "darkreading",
+     "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+     "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+     "published": "2026-11-30T22:09:52.000Z",
+     "firstSeen": 1796081832462,
+     "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
+    }
+   ]
   },
   {
    "id": "048e658fb01c",
@@ -12653,6 +12912,26 @@
    "also": []
   },
   {
+   "id": "cd90cefad542",
+   "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-11-23T18:26:47.000Z",
+   "firstSeen": 1795471119112,
+   "summary": "In separate but similar lawsuits filed on Monday, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones accused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of its X social media platform and Grok AI features. The…",
+   "topics": [
+    "regulation",
+    "incidents"
+   ],
+   "tags": [
+    "Deepfakes"
+   ],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "59171f43c4d6",
    "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
    "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
@@ -12707,185 +12986,6 @@
    "score": 0,
    "action": false,
    "also": []
-  },
-  {
-   "id": "66c995b9f126",
-   "title": "Bots Hide Behind AI Agent Names to Hunt for Secrets",
-   "url": "https://www.infosecurity-magazine.com/news/secrethunting-trafficai-agent/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-23T16:00:00.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "Cequence found bots using AI agent names to probe for secrets as agents moved from reading to acting",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "347c6f67c506",
-   "title": "AI Agents Are Creating a Shared Responsibility Gap",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-23T15:00:10.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "AI agents operate across multiple platforms, creating security gaps when no single vendor can see or control their actions. Token Security examines the shared responsibility problem and explains how organizations can better manage agent identities, permissions, and accountability.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f4caa62b08c0",
-   "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
-   "url": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-23T12:16:20.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "Dragos uncovered undetected intrusions at three AI inference providers using nearly two million prompts sent to AI services.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "88d7ef484c05",
-   "title": "Humans Have Rights. Machines Do Not.",
-   "url": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
-   "source": "Schneier on Security",
-   "sourceId": "schneier",
-   "published": "2026-11-23T12:00:54.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "This essay originally appeared in Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 2,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "75efb8653c9a",
-   "title": "States Sue SpaceX Over Grok Deepfakes",
-   "url": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/",
-   "source": "WIRED AI",
-   "sourceId": "wired-ai",
-   "published": "2026-11-23T11:00:00.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "The attorneys general of Oregon and Virginia are suing several of Elon Musk’s companies, alleging they implemented weak safeguards against sexualized imagery of real people, including children.",
-   "topics": [
-    "incidents",
-    "regulation"
-   ],
-   "tags": [
-    "Deepfakes"
-   ],
-   "score": 19,
-   "action": false,
-   "also": [
-    {
-     "id": "75efb8653c9a",
-     "source": "WIRED Security",
-     "sourceId": "wired-security",
-     "title": "States Sue SpaceX Over Grok Deepfakes",
-     "url": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/",
-     "published": "2026-11-23T11:00:00.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "The attorneys general of Oregon and Virginia are suing several of Elon Musk’s companies, alleging they implemented weak safeguards against sexualized imagery of real people, including children."
-    },
-    {
-     "id": "cd90cefad542",
-     "source": "The Verge AI",
-     "sourceId": "verge-ai",
-     "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-     "published": "2026-11-23T18:26:47.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "In separate but similar lawsuits filed on Monday, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones accused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of its X social media platform and Grok AI features. The…"
-    }
-   ]
-  },
-  {
-   "id": "aafe3ee95ad9",
-   "title": "Open-source AI pentesting framework Cairn keeps turning up in real-world attacks",
-   "url": "https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-23T10:49:38.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "Autonomous AI agents run by a Chinese-nexus threat actor spent nearly a full day failing to break into university servers, then found and exploited a zero-day in an open-source medical imaging AI application and gained a foothold. The agents ran on Cairn, an open-source AI penetration testing framework, with little…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability",
-    "China"
-   ],
-   "score": 24,
-   "action": true,
-   "also": [
-    {
-     "id": "1b47cf23ac6e",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-     "published": "2026-11-23T16:17:21.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app."
-    }
-   ]
-  },
-  {
-   "id": "e52eea4fd6c5",
-   "title": "Signal blocks AI assistants from peeking at your private messages",
-   "url": "https://www.helpnetsecurity.com/2026/11/23/signal-blocks-ai-assistants-screenshots/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-23T08:53:49.000Z",
-   "firstSeen": 1795426816936,
-   "summary": "Signal, the encrypted messaging app, is restricting AI assistants built into mobile operating systems from capturing the content of users’ conversations. The protections target Siri AI on iOS 27 and AI assistants on supported Android devices, including Google’s Gemini. These assistants can read the phone’s screen to…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Google",
-    "AI agents"
-   ],
-   "score": 7,
-   "action": false,
-   "also": [
-    {
-     "id": "f7303c9e3f53",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "Signal Moves to Block iOS and Android AI Agents From Reading Chats",
-     "url": "https://www.infosecurity-magazine.com/news/signal-blocks-ai-agents-reading/",
-     "published": "2026-11-23T15:00:00.000Z",
-     "firstSeen": 1795471119112,
-     "summary": "Signal moved to shield chats from built-in AI agents and pressed platform makers for an opt-out"
-    }
-   ]
   },
   {
    "id": "56fbfd2ae3a3",
