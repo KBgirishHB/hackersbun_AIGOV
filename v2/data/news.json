@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-23T16:28:12.988Z",
+ "generatedAt": "2026-12-23T21:28:32.623Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 767,
-  "stories": 663,
-  "duplicatesMerged": 104
+  "fetched": 915,
+  "relevant": 763,
+  "stories": 657,
+  "duplicatesMerged": 106
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1101
+   "ms": 1531
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 60
+   "ms": 59
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 1049
+   "ms": 528
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1044
+   "ms": 1374
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 3,
    "kept": 3,
-   "ms": 259
+   "ms": 477
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 775
+   "ms": 1379
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1413
+   "ms": 2179
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 410
+   "ms": 696
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 737
+   "ms": 1314
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 347
+   "ms": 253
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 158
+   "ms": 259
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 468
+   "ms": 661
   },
   {
    "id": "fedscoop",
@@ -125,16 +125,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 191
+   "ms": 673
   },
   {
    "id": "nextgov",
    "name": "Nextgov/FCW",
    "url": "https://www.nextgov.com/rss/all/",
    "ok": true,
-   "items": 23,
-   "kept": 23,
-   "ms": 424
+   "items": 24,
+   "kept": 24,
+   "ms": 939
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 322
+   "ms": 135
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 360
+   "ms": 110
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 119
+   "ms": 174
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 274
+   "ms": 430
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 144
+   "ms": 223
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 86
+   "ms": 85
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 76
+   "ms": 249
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 493
+   "ms": 699
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 403
+   "ms": 666
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 223
+   "ms": 328
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 167
+   "ms": 187
   },
   {
    "id": "wired-security",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 150
+   "ms": 259
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 308
+   "ms": 340
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 129
+   "ms": 112
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 175
+   "ms": 259
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 290
+   "ms": 238
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 182
+   "ms": 106
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 626
+   "ms": 558
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 110
+   "ms": 221
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 511
+   "ms": 709
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2434
+   "ms": 3158
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 219
+   "ms": 227
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 183
+   "ms": 162
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 648
+   "ms": 491
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 180
+   "ms": 279
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 222
+   "ms": 250
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 537
+   "ms": 721
   },
   {
    "id": "csa",
@@ -392,8 +392,8 @@
    "url": "https://cloudsecurityalliance.org/blog/feed/",
    "ok": true,
    "items": 20,
-   "kept": 20,
-   "ms": 643
+   "kept": 19,
+   "ms": 265
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 194
+   "ms": 118
   },
   {
    "id": "deepmind",
@@ -410,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 15,
-   "ms": 301
+   "kept": 14,
+   "ms": 201
   },
   {
    "id": "huggingface",
@@ -420,10 +420,101 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 100
+   "ms": 177
   }
  ],
  "items": [
+  {
+   "id": "cbbdf7873d21",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-23T19:36:16.000Z",
+   "firstSeen": 1798061312623,
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Anthropic"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "e82f32faab49",
+   "title": "How to fight AI with AI",
+   "url": "https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-23T18:23:27.000Z",
+   "firstSeen": 1798061312623,
+   "summary": "Threats have an unfair advantage. Today’s security operations center (SOC) was designed for a different era, where the adversary was human, moved at human speed, and made human mistakes. Today, AI-powered adversaries operate by different rules, unhindered by time, fatigue, or cognitive bandwidth. Modern SOC teams…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "b904231ae732",
+   "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
+   "url": "https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-23T18:14:26.000Z",
+   "firstSeen": 1798061312623,
+   "summary": "Melbourne-based Village Roadshow Limited, a premier entertainment conglomerate, is no stranger to complex IT infrastructure and security challenges. Its subsidiary, Village Roadshow Theme Parks, operates major Gold Coast attractions like Warner Bros. Movie World and Sea World and manages Village Roadshow Studios…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9e5b7c596c82",
+   "title": "Transform your traditional SOC into a proactive agentic security force",
+   "url": "https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-23T18:05:22.000Z",
+   "firstSeen": 1798061312623,
+   "summary": "Every morning, the analysts in your security operations center (SOC) arrive, ready to handle the cyber thieves. It’s valiant work, critical to your organization’s success. So why does it increasingly feel like riding horseback onto the battlefield holding old-fashioned rifles while the enemy fires laser-guided…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "203b946e798d",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-23T16:43:29.000Z",
+   "firstSeen": 1798061312623,
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [],
+   "score": 16,
+   "action": false,
+   "also": []
+  },
   {
    "id": "a0021b374b56",
    "title": "How to Design Judicial Review of AI Shutdown Orders",
@@ -601,12 +692,24 @@
    "firstSeen": 1798043292988,
    "summary": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
    "topics": [
-    "security"
+    "security",
+    "incidents"
    ],
    "tags": [],
-   "score": 7,
+   "score": 16,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "c375246206f1",
+     "source": "Dark Reading",
+     "sourceId": "darkreading",
+     "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+     "published": "2026-12-23T20:00:16.000Z",
+     "firstSeen": 1798061312623,
+     "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
+    }
+   ]
   },
   {
    "id": "3cf864ba183d",
@@ -794,9 +897,20 @@
    "tags": [
     "USA"
    ],
-   "score": 14,
+   "score": 17,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "8f4ce8a8f245",
+     "source": "FedScoop",
+     "sourceId": "fedscoop",
+     "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+     "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+     "published": "2026-12-23T20:35:45.000Z",
+     "firstSeen": 1798061312623,
+     "summary": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government."
+    }
+   ]
   },
   {
    "id": "a330cd10e70e",
@@ -12778,213 +12892,6 @@
    ],
    "score": 26,
    "action": true,
-   "also": []
-  },
-  {
-   "id": "a4d8b2dc98ce",
-   "title": "How to Mitigate the Risk from AI-Generated Apps Built by Your 'Citizen Coder' Employees",
-   "url": "https://cloudsecurityalliance.org/articles/how-to-mitigate-the-risk-from-ai-generated-apps-built-by-your-citizen-coder-employees",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-23T21:26:19.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "TL; DR AI tools let non-technical employees build workplace apps in minutes with natural language prompts. While these AI-generated apps boost productivity, they can create severe security and data risks. In this blog, we’re sharing how to adopt a structured governance framework that allows “citizen coders” to build…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "d64356d92cb4",
-   "title": "Zero Trust or Zero Day: Rebalancing the Attacker–Defender Equation in the AI Era",
-   "url": "https://cloudsecurityalliance.org/articles/zero-trust-or-zero-day-rebalancing-the-attacker-defender-equation-in-the-ai-era",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-11-23T21:25:20.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "A summary of Chapter 3 of Cyber Resilience at Machine Speed: The Zero Trust Model for the AI Era. Security practitioners have long repeated that an attacker only has to succeed once, while a defender has to succeed every time. In Chapter 3 of John Kindervag's new anthology, CSA Chief Analyst Rich Mogull argues that…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 12,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "3ebe8b7e0dc8",
-   "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
-   "url": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-23T21:21:42.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 18,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ab72516e7420",
-   "title": "Introducing API and AI security on AWS, from discovery to protection",
-   "url": "https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-23T20:25:17.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "APIs have run digital businesses for more than a decade. For a while, there seemed to be nothing new left to say about them. That changed in 2026, when AI endpoints joined them. Teams now run large language model (LLM) inference endpoints, Model Context Protocol (MCP) servers, and Agent2Agent (A2A) servers beside…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "MCP"
-   ],
-   "score": 18,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "8add0bb597e2",
-   "title": "OpenRouter drops AI providers over leaked prompts and secrets",
-   "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-23T20:00:20.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "OpenRouter removed three AI providers from its platform after discovering that they had violated their stated data-handling policies and exposed sensitive data.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "642c6d1268d6",
-   "title": "Inside the Black Market for America’s Artificial Intelligence",
-   "url": "https://www.lawfaremedia.org/article/inside-the-black-market-for-america-s-artificial-intelligence",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-11-23T19:00:03.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "A network of resellers illegally sell China access to top American AI models. Washington has the tools to go after them.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "China"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1deb60b86f89",
-   "title": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
-   "url": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-23T18:37:00.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "Google’s Gemini Intelligence and Apple's Siri AI \"are changing this environment in a way that’s making it increasingly hostile to privacy,\" Signal said.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Privacy",
-    "Google"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "cd90cefad542",
-   "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-23T18:26:47.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "In separate but similar lawsuits filed on Monday, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones accused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of its X social media platform and Grok AI features. The…",
-   "topics": [
-    "regulation",
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes"
-   ],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "59171f43c4d6",
-   "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-   "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-23T18:12:22.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "USA",
-    "China"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "13443cbc9fa9",
-   "title": "CrowdStrike to purchase Zscaler for $43.9 billion",
-   "url": "https://therecord.media/crowdstrike-zscaler",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-23T17:14:00.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "“We see a path to become the largest AI safety and security company the world has ever seen,” CrowdStrike CEO George Kurtz said.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "189b7f6b88b5",
-   "title": "Protect identity data with point-in-time recovery in Amazon Cognito",
-   "url": "https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-23T16:43:50.000Z",
-   "firstSeen": 1795471119112,
-   "summary": "Amazon Cognito helps you implement secure sign-in and access control for users, microservices, and AI agents in minutes. Many of you rely on it for some of the most critical data you operate: the identities and attributes your applications use to authenticate and authorize every request. Recently, we launched…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 0,
-   "action": false,
    "also": []
   },
   {
