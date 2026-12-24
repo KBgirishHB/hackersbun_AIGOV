@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-24T16:19:29.002Z",
+ "generatedAt": "2026-12-24T21:25:54.819Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 755,
-  "stories": 652,
+  "sourcesOk": 42,
+  "fetched": 902,
+  "relevant": 752,
+  "stories": 649,
   "duplicatesMerged": 103
  },
  "sources": [
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1270
+   "ms": 1078
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 95
+   "ms": 35
   },
   {
    "id": "fli",
@@ -35,25 +35,24 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 551
+   "ms": 603
   },
   {
    "id": "algorithmwatch",
    "name": "AlgorithmWatch",
    "url": "https://algorithmwatch.org/en/feed/",
-   "ok": true,
-   "items": 10,
-   "kept": 6,
-   "ms": 1184
+   "ok": false,
+   "error": "ETIMEDOUT",
+   "ms": 1007
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 2,
-   "kept": 2,
-   "ms": 230
+   "items": 0,
+   "kept": 0,
+   "ms": 241
   },
   {
    "id": "euractiv",
@@ -62,7 +61,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1179
+   "ms": 1184
   },
   {
    "id": "edpb",
@@ -71,7 +70,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1786
+   "ms": 1505
   },
   {
    "id": "europarl",
@@ -80,7 +79,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 542
+   "ms": 279
   },
   {
    "id": "cnil",
@@ -89,7 +88,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1084
+   "ms": 980
   },
   {
    "id": "nist",
@@ -98,7 +97,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 270
+   "ms": 138
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +106,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 145
+   "ms": 207
   },
   {
    "id": "cisa",
@@ -116,7 +115,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 622
+   "ms": 624
   },
   {
    "id": "fedscoop",
@@ -125,7 +124,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 88
+   "ms": 64
   },
   {
    "id": "nextgov",
@@ -134,7 +133,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 605
+   "ms": 469
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +142,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 655
+   "ms": 434
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +150,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 103
+   "ms": 45
   },
   {
    "id": "verge-ai",
@@ -160,7 +159,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 139
+   "ms": 32
   },
   {
    "id": "ars-ai",
@@ -169,7 +168,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 341
+   "ms": 349
   },
   {
    "id": "wired-ai",
@@ -178,7 +177,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 297
+   "ms": 67
   },
   {
    "id": "guardian-ai",
@@ -186,7 +185,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 272
+   "ms": 110
   },
   {
    "id": "mittr-ai",
@@ -195,7 +194,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 271
+   "ms": 110
   },
   {
    "id": "register-ai",
@@ -204,7 +203,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 710
+   "ms": 1002
   },
   {
    "id": "biometric",
@@ -213,7 +212,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 591
+   "ms": 666
   },
   {
    "id": "krebs",
@@ -222,7 +221,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 309
+   "ms": 155
   },
   {
    "id": "securityweek",
@@ -231,7 +230,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 159
+   "ms": 125
   },
   {
    "id": "wired-security",
@@ -240,7 +239,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 15
+   "ms": 7
   },
   {
    "id": "csoonline",
@@ -249,7 +248,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 161
+   "ms": 147
   },
   {
    "id": "infosecmag",
@@ -258,7 +257,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 269
+   "ms": 267
   },
   {
    "id": "helpnet",
@@ -267,7 +266,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 169
+   "ms": 34
   },
   {
    "id": "therecord",
@@ -276,7 +275,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 227
+   "ms": 278
   },
   {
    "id": "thehackernews",
@@ -285,7 +284,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 325
+   "ms": 236
   },
   {
    "id": "bleeping",
@@ -294,7 +293,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 135
+   "ms": 154
   },
   {
    "id": "darkreading",
@@ -303,7 +302,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 2044
+   "ms": 354
   },
   {
    "id": "schneier",
@@ -312,7 +311,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 98
+   "ms": 57
   },
   {
    "id": "google-security",
@@ -321,7 +320,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 407
+   "ms": 541
   },
   {
    "id": "msft-security",
@@ -330,7 +329,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3129
+   "ms": 2032
   },
   {
    "id": "aws-security",
@@ -339,7 +338,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 247
+   "ms": 99
   },
   {
    "id": "unit42",
@@ -348,7 +347,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 168
+   "ms": 98
   },
   {
    "id": "trailofbits",
@@ -357,7 +356,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 512
+   "ms": 164
   },
   {
    "id": "embracethered",
@@ -366,7 +365,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 157
+   "ms": 70
   },
   {
    "id": "owasp-genai",
@@ -375,7 +374,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 196
+   "ms": 73
   },
   {
    "id": "willison-pi",
@@ -384,7 +383,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 217
+   "ms": 87
   },
   {
    "id": "csa",
@@ -393,7 +392,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 490
+   "ms": 476
   },
   {
    "id": "openai",
@@ -402,7 +401,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 131
+   "ms": 87
   },
   {
    "id": "deepmind",
@@ -411,7 +410,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 136
+   "ms": 128
   },
   {
    "id": "huggingface",
@@ -420,10 +419,27 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 97
+   "ms": 116
   }
  ],
  "items": [
+  {
+   "id": "e1fec29cae3d",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-24T20:35:45.000Z",
+   "firstSeen": 1798147554819,
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
   {
    "id": "18cdd29f07be",
    "title": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
@@ -507,14 +523,26 @@
    "firstSeen": 1798129169002,
    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
    "topics": [
-    "security"
+    "security",
+    "incidents"
    ],
    "tags": [
     "Vulnerability"
    ],
-   "score": 16,
+   "score": 19,
    "action": true,
-   "also": []
+   "also": [
+    {
+     "id": "e839b766788c",
+     "source": "The Hacker News",
+     "sourceId": "thehackernews",
+     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "published": "2026-12-24T16:02:30.000Z",
+     "firstSeen": 1798147554819,
+     "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings…"
+    }
+   ]
   },
   {
    "id": "8f8527f9476d",
@@ -611,7 +639,7 @@
   },
   {
    "id": "df2e95b74958",
-   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
    "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
    "source": "Dark Reading",
    "sourceId": "darkreading",
@@ -696,6 +724,23 @@
      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October."
     }
    ]
+  },
+  {
+   "id": "b74091d6d591",
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-23T18:49:38.000Z",
+   "firstSeen": 1798147554819,
+   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
   },
   {
    "id": "e82f32faab49",
@@ -12628,112 +12673,6 @@
     "Vulnerability"
    ],
    "score": 2,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2fb29f29e3a5",
-   "title": "Delegate user access to AI agents with Amazon Cognito token exchange",
-   "url": "https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-24T20:01:08.000Z",
-   "firstSeen": 1795570320963,
-   "summary": "Suppose you use a restaurant review app to check reviews, book tables, and email invitations to your friends. With OAuth 2.0, the app sends you to the authorization server that your email provider trusts, where you sign in and approve only the access the app requested, such as the contacts.read and messages.send…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "26d00d810831",
-   "title": "AWS completed its second ISO/IEC 42001:2023 surveillance audit",
-   "url": "https://aws.amazon.com/blogs/security/aws-completed-its-second-iso-iec-420012023-surveillance-audit/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-24T18:32:21.000Z",
-   "firstSeen": 1795570320963,
-   "summary": "In November 2024, Amazon Web Services (AWS) was the first major cloud service provider to announce the ISO/IEC 42001 accredited certification for AI services, covering Amazon Bedrock, Amazon Q Business, Amazon Textract, and Amazon Transcribe. In November 2026, AWS successfully completed its second surveillance audit…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "ISO 42001"
-   ],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3ee73e4c0a12",
-   "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-   "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-24T18:02:59.000Z",
-   "firstSeen": 1795570320963,
-   "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "UK"
-   ],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4cb8f1d6192a",
-   "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-   "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-24T16:46:00.000Z",
-   "firstSeen": 1795541271096,
-   "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 11,
-   "action": false,
-   "also": [
-    {
-     "id": "a8c5cc5ccd00",
-     "source": "Ars Technica AI",
-     "sourceId": "ars-ai",
-     "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-     "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-     "published": "2026-11-24T17:34:34.000Z",
-     "firstSeen": 1795570320963,
-     "summary": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero."
-    }
-   ]
-  },
-  {
-   "id": "6216f6beb239",
-   "title": "Jensen Huang deepfakes are the hot new AI slop",
-   "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-24T16:30:00.000Z",
-   "firstSeen": 1795541271096,
-   "summary": "Jensen Huang is partying it up in Ibiza. In a video with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket. Suddenly, from behind him, Alice Huang - the Chinese technology executive and suspected spy he",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes",
-    "China"
-   ],
-   "score": 8,
    "action": false,
    "also": []
   },
