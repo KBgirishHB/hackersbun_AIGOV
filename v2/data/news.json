@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-24T01:45:41.931Z",
+ "generatedAt": "2026-12-24T08:39:36.775Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 42,
-  "fetched": 875,
-  "relevant": 766,
-  "stories": 660,
-  "duplicatesMerged": 106
+  "sourcesOk": 43,
+  "fetched": 915,
+  "relevant": 767,
+  "stories": 662,
+  "duplicatesMerged": 105
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1246
+   "ms": 1082
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 38
+   "ms": 99
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 516
+   "ms": 585
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1162
+   "ms": 1017
   },
   {
    "id": "lawfare",
@@ -53,15 +53,16 @@
    "ok": true,
    "items": 3,
    "kept": 3,
-   "ms": 398
+   "ms": 164
   },
   {
    "id": "euractiv",
    "name": "Euractiv",
    "url": "https://www.euractiv.com/feed/",
-   "ok": false,
-   "error": "The operation was aborted due to timeout",
-   "ms": 20002
+   "ok": true,
+   "items": 40,
+   "kept": 40,
+   "ms": 1020
   },
   {
    "id": "edpb",
@@ -70,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 8,
-   "ms": 1757
+   "ms": 1624
   },
   {
    "id": "europarl",
@@ -79,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 557
+   "ms": 668
   },
   {
    "id": "cnil",
@@ -88,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1123
+   "ms": 914
   },
   {
    "id": "nist",
@@ -97,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 230
+   "ms": 849
   },
   {
    "id": "ncsc-uk",
@@ -106,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 104
+   "ms": 114
   },
   {
    "id": "cisa",
@@ -115,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 589
+   "ms": 331
   },
   {
    "id": "fedscoop",
@@ -124,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 554
+   "ms": 349
   },
   {
    "id": "nextgov",
@@ -133,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 584
+   "ms": 374
   },
   {
    "id": "techcrunch-ai",
@@ -142,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 50
+   "ms": 133
   },
   {
    "id": "venturebeat-ai",
@@ -150,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 91
+   "ms": 211
   },
   {
    "id": "verge-ai",
@@ -159,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 135
+   "ms": 244
   },
   {
    "id": "ars-ai",
@@ -168,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 331
+   "ms": 538
   },
   {
    "id": "wired-ai",
@@ -177,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 289
+   "ms": 294
   },
   {
    "id": "guardian-ai",
@@ -185,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 318
+   "ms": 266
   },
   {
    "id": "mittr-ai",
@@ -194,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 321
+   "ms": 214
   },
   {
    "id": "register-ai",
@@ -203,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 703
+   "ms": 1448
   },
   {
    "id": "biometric",
@@ -212,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 601
+   "ms": 628
   },
   {
    "id": "krebs",
@@ -221,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 174
+   "ms": 137
   },
   {
    "id": "securityweek",
@@ -230,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 158
+   "ms": 216
   },
   {
    "id": "wired-security",
@@ -239,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 11
+   "ms": 8
   },
   {
    "id": "csoonline",
@@ -248,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 146
+   "ms": 170
   },
   {
    "id": "infosecmag",
@@ -257,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 251
+   "ms": 303
   },
   {
    "id": "helpnet",
@@ -266,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 77
+   "ms": 127
   },
   {
    "id": "therecord",
@@ -275,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 353
+   "ms": 209
   },
   {
    "id": "thehackernews",
@@ -284,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 140
+   "ms": 305
   },
   {
    "id": "bleeping",
@@ -293,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 136
+   "ms": 190
   },
   {
    "id": "darkreading",
@@ -302,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 467
+   "ms": 416
   },
   {
    "id": "schneier",
@@ -311,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 131
+   "ms": 178
   },
   {
    "id": "google-security",
@@ -320,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 530
+   "ms": 656
   },
   {
    "id": "msft-security",
@@ -329,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1110
+   "ms": 3325
   },
   {
    "id": "aws-security",
@@ -338,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 137
+   "ms": 239
   },
   {
    "id": "unit42",
@@ -347,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 109
+   "ms": 191
   },
   {
    "id": "trailofbits",
@@ -356,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 237
+   "ms": 403
   },
   {
    "id": "embracethered",
@@ -365,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 76
+   "ms": 189
   },
   {
    "id": "owasp-genai",
@@ -374,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 39
+   "ms": 108
   },
   {
    "id": "willison-pi",
@@ -383,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 433
+   "ms": 156
   },
   {
    "id": "csa",
@@ -392,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 19,
-   "ms": 388
+   "ms": 573
   },
   {
    "id": "openai",
@@ -401,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 239
+   "ms": 234
   },
   {
    "id": "deepmind",
@@ -410,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 81
+   "ms": 90
   },
   {
    "id": "huggingface",
@@ -419,10 +420,46 @@
    "ok": true,
    "items": 40,
    "kept": 34,
-   "ms": 55
+   "ms": 86
   }
  ],
  "items": [
+  {
+   "id": "a82cbcee5ede",
+   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-24T06:00:09.000Z",
+   "firstSeen": 1798101576775,
+   "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "1331234db868",
+   "title": "Healthcare has the worst record on identity recovery testing",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-24T05:30:29.000Z",
+   "firstSeen": 1798101576775,
+   "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
   {
    "id": "6807ca4cafac",
    "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
@@ -497,9 +534,20 @@
     "Vulnerability",
     "Anthropic"
    ],
-   "score": 8,
+   "score": 11,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "e89af79f7cf0",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+     "published": "2026-12-24T06:29:15.000Z",
+     "firstSeen": 1798101576775,
+     "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October."
+    }
+   ]
   },
   {
    "id": "e82f32faab49",
@@ -532,6 +580,23 @@
    ],
    "tags": [],
    "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "20e1e0a84408",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-23T18:12:10.000Z",
+   "firstSeen": 1798101576775,
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 23,
    "action": false,
    "also": []
   },
@@ -12301,6 +12366,26 @@
    "also": []
   },
   {
+   "id": "02db837f541e",
+   "title": "Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive",
+   "url": "https://www.csoonline.com/article/4252893/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive-2.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-11-25T04:04:12.000Z",
+   "firstSeen": 1795602101391,
+   "summary": "Autonomous AI agents are rapidly and dramatically transforming the cybersecurity landscape for both defenders and adversaries. In hopes of giving security teams a head start and pitting machine against machine, Cisco and OpenAI have released a new open source project, dubbed Shirudo (Japanese for “shield”). The…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "OpenAI"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "0b1d30a9efdf",
    "title": "After FBI Alert on ARTEX, CISOs Report What Worked Against AI-Run Attacks: Cloud Security Alliance CISO Community Releases “The Third Wave”",
    "url": "https://cloudsecurityalliance.org/articles/after-fbi-alert-on-artex-cloud-security-alliance-ciso-community-releases-the-third-wave",
@@ -12768,6 +12853,47 @@
    "also": []
   },
   {
+   "id": "fb53d93b2d01",
+   "title": "OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems",
+   "url": "https://www.infosecurity-magazine.com/news/openai-cisco-shirudo-linux-shields/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-11-24T12:00:00.000Z",
+   "firstSeen": 1795541271096,
+   "summary": "OpenAI and Cisco’s Shirudo helps Linux users block exploitation of known vulnerabilities on live systems, buying time for patching without requiring a restart",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "OpenAI"
+   ],
+   "score": 18,
+   "action": false,
+   "also": [
+    {
+     "id": "ed452dbe630b",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems",
+     "url": "https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/",
+     "published": "2026-11-24T12:20:41.000Z",
+     "firstSeen": 1795541271096,
+     "summary": "OpenAI and Cisco’s Shirudo uses AI-generated shields to block Linux exploits while patches are prepared, but it’s not yet production-ready."
+    },
+    {
+     "id": "c2fdc3ec5693",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
+     "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
+     "published": "2026-11-24T13:34:23.000Z",
+     "firstSeen": 1795541271096,
+     "summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services."
+    }
+   ]
+  },
+  {
    "id": "3aae2a6b61a4",
    "title": "Irish privacy regulator in talks with Meta over EU launch of Muse",
    "url": "https://www.rapporteur.com/news/irish-privacy-regulator-in-talks-with-meta-over-eu-launch-of-muse/",
@@ -12845,110 +12971,6 @@
    ],
    "score": 20,
    "action": false,
-   "also": []
-  },
-  {
-   "id": "4d90ec13314b",
-   "title": "Google Cloud CISO talks agentic AI security and the future of the SOC",
-   "url": "https://www.helpnetsecurity.com/2026/11/24/chris-betz-google-agentic-ai-security/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-24T07:00:16.000Z",
-   "firstSeen": 1795541271096,
-   "summary": "In this interview with Help Net Security, Chris Betz, CISO of Google Cloud, answers five questions about security as AI agents spread. He says the old belief that human-led workflows would stay the norm has aged badly, since attackers use automation to move through networks in minutes. Betz explains how agents could…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Google"
-   ],
-   "score": 19,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e4921f2c466b",
-   "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-   "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-24T06:02:57.000Z",
-   "firstSeen": 1795541271096,
-   "summary": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time to test and roll out…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "Vulnerability",
-    "AI agents"
-   ],
-   "score": 24,
-   "action": false,
-   "also": [
-    {
-     "id": "fb53d93b2d01",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems",
-     "url": "https://www.infosecurity-magazine.com/news/openai-cisco-shirudo-linux-shields/",
-     "published": "2026-11-24T12:00:00.000Z",
-     "firstSeen": 1795541271096,
-     "summary": "OpenAI and Cisco’s Shirudo helps Linux users block exploitation of known vulnerabilities on live systems, buying time for patching without requiring a restart"
-    },
-    {
-     "id": "ed452dbe630b",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems",
-     "url": "https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/",
-     "published": "2026-11-24T12:20:41.000Z",
-     "firstSeen": 1795541271096,
-     "summary": "OpenAI and Cisco’s Shirudo uses AI-generated shields to block Linux exploits while patches are prepared, but it’s not yet production-ready."
-    },
-    {
-     "id": "c2fdc3ec5693",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-     "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-     "published": "2026-11-24T13:34:23.000Z",
-     "firstSeen": 1795541271096,
-     "summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services."
-    },
-    {
-     "id": "02db837f541e",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive",
-     "url": "https://www.csoonline.com/article/4252893/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive-2.html",
-     "published": "2026-11-25T04:04:12.000Z",
-     "firstSeen": 1795602101391,
-     "summary": "Autonomous AI agents are rapidly and dramatically transforming the cybersecurity landscape for both defenders and adversaries. In hopes of giving security teams a head start and pitting machine against machine, Cisco and OpenAI have released a new open source project, dubbed Shirudo (Japanese for “shield”). The…"
-    }
-   ]
-  },
-  {
-   "id": "d878d7117558",
-   "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-24T06:02:45.000Z",
-   "firstSeen": 1795541271096,
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CVE-2026-134624 (CVSS score: 9.3) - A…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents",
-    "Vulnerability",
-    "USA"
-   ],
-   "score": 26,
-   "action": true,
    "also": []
   },
   {
