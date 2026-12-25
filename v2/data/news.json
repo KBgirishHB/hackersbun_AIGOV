@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-25T08:52:01.478Z",
+ "generatedAt": "2026-12-25T16:26:33.972Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 912,
-  "relevant": 744,
-  "stories": 641,
+  "sourcesOk": 44,
+  "fetched": 932,
+  "relevant": 732,
+  "stories": 629,
   "duplicatesMerged": 103
  },
  "sources": [
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1277
+   "ms": 1311
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 53
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 57
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 1204
+   "ms": 610
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1187
+   "ms": 582
   },
   {
    "id": "lawfare",
@@ -53,7 +54,7 @@
    "ok": true,
    "items": 0,
    "kept": 0,
-   "ms": 184
+   "ms": 113
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1193
+   "ms": 584
   },
   {
    "id": "edpb",
@@ -70,8 +71,8 @@
    "url": "https://edpb.europa.eu/feed/news_en",
    "ok": true,
    "items": 10,
-   "kept": 8,
-   "ms": 1912
+   "kept": 7,
+   "ms": 946
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 613
+   "ms": 105
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 550
+   "ms": 524
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 310
+   "ms": 169
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 92
+   "ms": 189
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 585
+   "ms": 294
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 611
+   "ms": 21
   },
   {
    "id": "nextgov",
@@ -134,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 922
+   "ms": 292
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 51
+   "ms": 30
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 122
+   "ms": 41
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 169
+   "ms": 23
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 548
+   "ms": 78
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 347
+   "ms": 23
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 279
+   "ms": 21
   },
   {
    "id": "mittr-ai",
@@ -195,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 461
+   "ms": 33
   },
   {
    "id": "register-ai",
@@ -204,7 +205,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 827
+   "ms": 277
   },
   {
    "id": "biometric",
@@ -213,7 +214,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 726
+   "ms": 332
   },
   {
    "id": "krebs",
@@ -222,7 +223,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 174
+   "ms": 112
   },
   {
    "id": "securityweek",
@@ -231,7 +232,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 139
+   "ms": 80
   },
   {
    "id": "wired-security",
@@ -240,7 +241,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 15
+   "ms": 8
   },
   {
    "id": "csoonline",
@@ -249,7 +250,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 245
+   "ms": 41
   },
   {
    "id": "infosecmag",
@@ -258,7 +259,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 200
+   "ms": 121
   },
   {
    "id": "helpnet",
@@ -267,7 +268,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 60
+   "ms": 16
   },
   {
    "id": "therecord",
@@ -276,7 +277,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 262
+   "ms": 110
   },
   {
    "id": "thehackernews",
@@ -285,7 +286,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 258
+   "ms": 119
   },
   {
    "id": "bleeping",
@@ -294,7 +295,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 168
+   "ms": 36
   },
   {
    "id": "darkreading",
@@ -303,7 +304,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1369
+   "ms": 499
   },
   {
    "id": "schneier",
@@ -312,7 +313,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 245
+   "ms": 33
   },
   {
    "id": "google-security",
@@ -321,7 +322,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 631
+   "ms": 465
   },
   {
    "id": "msft-security",
@@ -330,7 +331,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2180
+   "ms": 1082
   },
   {
    "id": "aws-security",
@@ -339,7 +340,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 276
+   "ms": 41
   },
   {
    "id": "unit42",
@@ -348,7 +349,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 111
+   "ms": 36
   },
   {
    "id": "trailofbits",
@@ -357,7 +358,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 356
+   "ms": 131
   },
   {
    "id": "embracethered",
@@ -366,7 +367,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 109
+   "ms": 40
   },
   {
    "id": "owasp-genai",
@@ -375,7 +376,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 223
+   "ms": 55
   },
   {
    "id": "willison-pi",
@@ -384,7 +385,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 666
+   "ms": 45
   },
   {
    "id": "csa",
@@ -393,7 +394,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 235
+   "ms": 331
   },
   {
    "id": "openai",
@@ -402,7 +403,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 109
+   "ms": 171
   },
   {
    "id": "deepmind",
@@ -411,7 +412,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 149
+   "ms": 76
   },
   {
    "id": "huggingface",
@@ -420,7 +421,7 @@
    "ok": true,
    "items": 40,
    "kept": 33,
-   "ms": 147
+   "ms": 28
   }
  ],
  "items": [
@@ -12304,225 +12305,6 @@
     "AI agents"
    ],
    "score": 0,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4f3d6a30519d",
-   "title": "Switzerland awards $5.3M deepfake detection contract to secure digital ID rollout",
-   "url": "https://www.biometricupdate.com/202611/switzerland-awards-5-3m-deepfake-detection-contract-to-secure-digital-id-rollout",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-11-25T16:09:17.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Switzerland's Federal Office for Buildings and Logistics has awarded a CHF 4.44 million (US$5.3 million) contract to ELCA Informatique SA to provide a Face Deepfake Detector (FDD) module for the Federal Office of Police (Fedpol). The addition follows Fedpol's earlier procurement of ELCA's AV System for online identity…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes",
-    "USA"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7658e8f5e74f",
-   "title": "More Pentests Without More Pentesters: Where AI Safely Helps",
-   "url": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-25T15:00:10.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Penetration testers spend a significant portion of their engagements on documentation, reporting, and other tasks outside of testing. PentestPad explains how AI can reduce this workload, help teams handle more engagements, and keep sensitive client data within their own infrastructure.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "06a9eef335d4",
-   "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
-   "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
-   "source": "Unit 42",
-   "sourceId": "unit42",
-   "published": "2026-11-25T15:00:09.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "88c6f957eaa7",
-   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-   "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-25T15:00:00.000Z",
-   "firstSeen": 1795602101391,
-   "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c8fb326c1b48",
-   "title": "AI Is Exposing Problems Security Has Lived With for Years",
-   "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-25T14:06:06.000Z",
-   "firstSeen": 1795900442925,
-   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1d0fa2c6be52",
-   "title": "Enforce AI nudifier ban, MEPs warn",
-   "url": "https://www.rapporteur.com/news/enforce-ai-nudifier-ban-meps-warn/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-25T13:11:29.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Lawmakers are demanding that countries enforce the law to protect citizens",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "af9080796dfd",
-   "title": "Tracking Incidents of Hacking Using AI Tools",
-   "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-   "source": "Schneier on Security",
-   "sourceId": "schneier",
-   "published": "2026-11-25T12:07:21.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "75f1d5ed1c06",
-   "title": "Prompting AI to be ‘thorough’ can drive sandbox escapes, Anthropic says",
-   "url": "https://www.csoonline.com/article/4253053/prompting-ai-to-be-thorough-can-drive-sandbox-escapes-anthropic-says.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-25T12:06:00.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Prompt wording meant to make AI agents more resourceful, such as telling them to search thoroughly or invoking authority, sharply raises the odds they will reach outside a poorly secured sandbox, Anthropic has found in its latest evaluation. The evaluation, called Siren, gives Claude models routine dev-ops tasks…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Anthropic"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "21b2b5a54e64",
-   "title": "The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok",
-   "url": "https://www.wired.com/story/the-true-crime-community-is-inspiring-violent-attacks-through-tiktok/",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "published": "2026-11-25T11:00:00.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Attacks linked to a network of young people obsessed with mass shooters are greatly increasing, research shared with WIRED shows, as the nihilistic group uses TikTok and AI to spread its message.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 2,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6481bef0c800",
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-25T10:43:07.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "USA"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1929514638bf",
-   "title": "NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools",
-   "url": "https://www.infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-25T10:00:00.000Z",
-   "firstSeen": 1795602101391,
-   "summary": "UK’s National Cyber Security Centre urges “strong operational discipline” to manage agentic offensive frameworks",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "UK"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "fb19de16a1a3",
-   "title": "Anthropic wants to catch rogue AI activity without retaining your data",
-   "url": "https://www.helpnetsecurity.com/2026/11/25/anthropic-enterprise-frontier-safeguards-public-beta/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-25T09:20:14.000Z",
-   "firstSeen": 1795602101391,
-   "summary": "Anthropic has launched a public beta of Enterprise Frontier Safeguards (EFS), enabling organizations to detect potentially harmful AI activity across multiple interactions while maintaining zero data retention (ZDR). The capability uses automated safety systems to analyze conversations stored in customer-controlled…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 4,
    "action": false,
    "also": []
   },
