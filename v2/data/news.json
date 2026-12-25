@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-25T16:26:33.972Z",
+ "generatedAt": "2026-12-25T21:29:40.177Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 44,
-  "fetched": 932,
-  "relevant": 732,
-  "stories": 629,
-  "duplicatesMerged": 103
+  "sourcesOk": 43,
+  "fetched": 912,
+  "relevant": 727,
+  "stories": 625,
+  "duplicatesMerged": 102
  },
  "sources": [
   {
@@ -18,16 +18,15 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1311
+   "ms": 1255
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "kept": 3,
-   "ms": 57
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 65
   },
   {
    "id": "fli",
@@ -36,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 610
+   "ms": 542
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 582
+   "ms": 1182
   },
   {
    "id": "lawfare",
@@ -54,7 +53,7 @@
    "ok": true,
    "items": 0,
    "kept": 0,
-   "ms": 113
+   "ms": 373
   },
   {
    "id": "euractiv",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 584
+   "ms": 1192
   },
   {
    "id": "edpb",
@@ -72,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 946
+   "ms": 2289
   },
   {
    "id": "europarl",
@@ -81,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 105
+   "ms": 605
   },
   {
    "id": "cnil",
@@ -90,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 524
+   "ms": 1396
   },
   {
    "id": "nist",
@@ -99,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 169
+   "ms": 300
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 189
+   "ms": 165
   },
   {
    "id": "cisa",
@@ -117,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 294
+   "ms": 563
   },
   {
    "id": "fedscoop",
@@ -126,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 21
+   "ms": 522
   },
   {
    "id": "nextgov",
@@ -135,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 292
+   "ms": 511
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 30
+   "ms": 72
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 41
+   "ms": 38
   },
   {
    "id": "verge-ai",
@@ -161,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 23
+   "ms": 47
   },
   {
    "id": "ars-ai",
@@ -170,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 78
+   "ms": 191
   },
   {
    "id": "wired-ai",
@@ -179,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 23
+   "ms": 116
   },
   {
    "id": "guardian-ai",
@@ -187,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 21
+   "ms": 107
   },
   {
    "id": "mittr-ai",
@@ -196,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 33
+   "ms": 149
   },
   {
    "id": "register-ai",
@@ -205,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 277
+   "ms": 660
   },
   {
    "id": "biometric",
@@ -214,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 332
+   "ms": 480
   },
   {
    "id": "krebs",
@@ -223,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 112
+   "ms": 204
   },
   {
    "id": "securityweek",
@@ -232,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 80
+   "ms": 228
   },
   {
    "id": "wired-security",
@@ -241,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 8
+   "ms": 9
   },
   {
    "id": "csoonline",
@@ -250,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 41
+   "ms": 183
   },
   {
    "id": "infosecmag",
@@ -259,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 121
+   "ms": 321
   },
   {
    "id": "helpnet",
@@ -268,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 16
+   "ms": 200
   },
   {
    "id": "therecord",
@@ -277,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 110
+   "ms": 369
   },
   {
    "id": "thehackernews",
@@ -286,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 119
+   "ms": 572
   },
   {
    "id": "bleeping",
@@ -295,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 36
+   "ms": 379
   },
   {
    "id": "darkreading",
@@ -304,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 499
+   "ms": 1474
   },
   {
    "id": "schneier",
@@ -313,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 33
+   "ms": 322
   },
   {
    "id": "google-security",
@@ -322,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 465
+   "ms": 688
   },
   {
    "id": "msft-security",
@@ -331,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1082
+   "ms": 3195
   },
   {
    "id": "aws-security",
@@ -340,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 41
+   "ms": 241
   },
   {
    "id": "unit42",
@@ -349,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 36
+   "ms": 157
   },
   {
    "id": "trailofbits",
@@ -358,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 131
+   "ms": 253
   },
   {
    "id": "embracethered",
@@ -367,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 40
+   "ms": 73
   },
   {
    "id": "owasp-genai",
@@ -376,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 55
+   "ms": 101
   },
   {
    "id": "willison-pi",
@@ -385,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 45
+   "ms": 77
   },
   {
    "id": "csa",
@@ -394,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 331
+   "ms": 560
   },
   {
    "id": "openai",
@@ -403,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 171
+   "ms": 104
   },
   {
    "id": "deepmind",
@@ -412,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 76
+   "ms": 144
   },
   {
    "id": "huggingface",
@@ -421,7 +420,7 @@
    "ok": true,
    "items": 40,
    "kept": 33,
-   "ms": 28
+   "ms": 70
   }
  ],
  "items": [
@@ -11906,6 +11905,27 @@
    "also": []
   },
   {
+   "id": "ea022ff16a52",
+   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-11-27T06:04:20.000Z",
+   "firstSeen": 1795786964205,
+   "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major…",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Critical infrastructure"
+   ],
+   "score": 19,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "e3ab297b8d26",
    "title": "Product showcase: Norton helps Claude users uncover the telltale signs of fraud",
    "url": "https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/",
@@ -12193,118 +12213,6 @@
    ],
    "tags": [],
    "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c4acd8d74830",
-   "title": "Microsoft: China’s Salt Typhoon hackers are using Artex",
-   "url": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-25T21:18:00.000Z",
-   "firstSeen": 1795661112697,
-   "summary": "An AI tool implicated in several high-profile breaches is rapidly being integrated into the hacking suites of groups from China and North Korea, Microsoft said.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Microsoft",
-    "China"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f0377b486046",
-   "title": "Secure agentic access to AWS with Enterprise-Managed Authorization",
-   "url": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-25T21:00:37.000Z",
-   "firstSeen": 1795661112697,
-   "summary": "AWS Sign-In is introducing support for Enterprise-Managed Authorization (EMA) using the Identity Assertion JWT Authorization Grant (ID-JAG), enabling organizations to securely authorize AI agents to access AWS MCP Server through their existing enterprise identity providers (IdPs), such as Okta. With this capability…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "MCP"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6c46c2ab921a",
-   "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-11-25T19:39:31.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Critical infrastructure"
-   ],
-   "score": 22,
-   "action": false,
-   "also": [
-    {
-     "id": "ea022ff16a52",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-     "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-     "published": "2026-11-27T06:04:20.000Z",
-     "firstSeen": 1795786964205,
-     "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major…"
-    }
-   ]
-  },
-  {
-   "id": "7072086ea0e0",
-   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-11-25T18:09:06.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 19,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b1d446a6659c",
-   "title": "Planning for 99.99 percent availability with the Amazon Cognito Plus feature plan",
-   "url": "https://aws.amazon.com/blogs/security/planning-for-99-99-percent-availability-with-the-amazon-cognito-plus-feature-plan/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-11-25T17:50:39.000Z",
-   "firstSeen": 1795637147411,
-   "summary": "Amazon Cognito handles sign-in and access control for users, AI agents, and microservices with managed user directories, social and enterprise federation, and passwordless sign-in with passkeys or one-time passwords. Sign-in is the front door to your application. If your customer identity and access management (CIAM)…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 0,
    "action": false,
    "also": []
   },
