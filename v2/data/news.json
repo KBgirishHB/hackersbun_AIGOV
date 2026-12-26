@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-26T07:45:55.654Z",
+ "generatedAt": "2026-12-26T14:50:02.492Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 42,
-  "fetched": 872,
-  "relevant": 725,
-  "stories": 623,
-  "duplicatesMerged": 102
+  "sourcesOk": 43,
+  "fetched": 893,
+  "relevant": 719,
+  "stories": 618,
+  "duplicatesMerged": 101
  },
  "sources": [
   {
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1384
+   "ms": 1264
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 39
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 67
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 466
+   "ms": 859
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +45,16 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 759
+   "ms": 992
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 0,
-   "kept": 0,
-   "ms": 311
+   "items": 1,
+   "kept": 1,
+   "ms": 84
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1300
+   "ms": 854
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1626
+   "ms": 1677
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 688
+   "ms": 429
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1252
+   "ms": 818
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 350
+   "ms": 435
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 260
+   "ms": 64
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 617
+   "ms": 349
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 598
+   "ms": 51
   },
   {
    "id": "nextgov",
@@ -134,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 604
+   "ms": 465
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 548
+   "ms": 47
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 86
+   "ms": 49
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 65
+   "ms": 31
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 224
+   "ms": 248
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 83
+   "ms": 40
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 77
+   "ms": 38
   },
   {
    "id": "mittr-ai",
@@ -195,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 111
+   "ms": 45
   },
   {
    "id": "register-ai",
@@ -203,7 +204,7 @@
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
    "ok": false,
    "error": "not an RSS/Atom feed",
-   "ms": 469
+   "ms": 619
   },
   {
    "id": "biometric",
@@ -212,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 410
+   "ms": 524
   },
   {
    "id": "krebs",
@@ -221,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 141
+   "ms": 92
   },
   {
    "id": "securityweek",
@@ -230,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 172
+   "ms": 55
   },
   {
    "id": "wired-security",
@@ -239,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 8
+   "ms": 13
   },
   {
    "id": "csoonline",
@@ -248,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 132
+   "ms": 86
   },
   {
    "id": "infosecmag",
@@ -257,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 276
+   "ms": 230
   },
   {
    "id": "helpnet",
@@ -266,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 84
+   "ms": 92
   },
   {
    "id": "therecord",
@@ -275,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 107
+   "ms": 129
   },
   {
    "id": "thehackernews",
@@ -284,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 193
+   "ms": 195
   },
   {
    "id": "bleeping",
@@ -293,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 93
+   "ms": 40
   },
   {
    "id": "darkreading",
@@ -302,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 583
+   "ms": 382
   },
   {
    "id": "schneier",
@@ -311,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 90
+   "ms": 34
   },
   {
    "id": "google-security",
@@ -320,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 369
+   "ms": 598
   },
   {
    "id": "msft-security",
@@ -329,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2073
+   "ms": 3114
   },
   {
    "id": "aws-security",
@@ -338,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 133
+   "ms": 95
   },
   {
    "id": "unit42",
@@ -347,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 150
+   "ms": 88
   },
   {
    "id": "trailofbits",
@@ -356,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 362
+   "ms": 303
   },
   {
    "id": "embracethered",
@@ -365,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 135
+   "ms": 61
   },
   {
    "id": "owasp-genai",
@@ -374,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 163
+   "ms": 61
   },
   {
    "id": "willison-pi",
@@ -383,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 342
+   "ms": 653
   },
   {
    "id": "csa",
@@ -392,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 407
+   "ms": 219
   },
   {
    "id": "openai",
@@ -401,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 157
+   "ms": 100
   },
   {
    "id": "deepmind",
@@ -410,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 137
+   "ms": 170
   },
   {
    "id": "huggingface",
@@ -418,11 +419,30 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 32,
-   "ms": 87
+   "kept": 31,
+   "ms": 121
   }
  ],
  "items": [
+  {
+   "id": "48e9a3f56771",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "published": "2026-12-26T10:00:00.000Z",
+   "firstSeen": 1798296602492,
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Google"
+   ],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
   {
    "id": "a1156e4169b1",
    "title": "2026 was the year AI pace-quitting became a thing",
@@ -11851,6 +11871,26 @@
    "also": []
   },
   {
+   "id": "c98ea32aa49a",
+   "title": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
+   "url": "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-11-27T11:06:57.000Z",
+   "firstSeen": 1795786964205,
+   "summary": "State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week. Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX is an LLM-driven open-source penetration testing framework that runs attacks…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Microsoft",
+    "China"
+   ],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "dc26eec607dd",
    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
    "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
@@ -12030,150 +12070,6 @@
    ],
    "tags": [],
    "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "428de28d0514",
-   "title": "Google Cloud Requires AI Agents to Access Workspace Through Approved Methods",
-   "url": "https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-26T13:15:00.000Z",
-   "firstSeen": 1795729879157,
-   "summary": "Google Cloud users will soon be required to use Workspace MCP servers or command line interface to connect AI agents to tools like Gmail, Google Drive or Docs",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "MCP",
-    "Google"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "be0abbad9ea0",
-   "title": "Phishers Abuse Hugging Face's AI Site Builder to Spoof Big Brands",
-   "url": "https://www.infosecurity-magazine.com/news/hugging-face-ai-builder-phishing/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-26T12:30:00.000Z",
-   "firstSeen": 1795729879157,
-   "summary": "Aikido found 42 phishing pages on Hugging Face Spaces, two-thirds made with its AI site builder",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Phishing"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6b35b02cd838",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "source": "Hugging Face",
-   "sourceId": "huggingface",
-   "published": "2026-11-26T11:37:17.000Z",
-   "firstSeen": 1795695148278,
-   "summary": "",
-   "topics": [
-    "research"
-   ],
-   "tags": [
-    "Meta"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f40b9a939f60",
-   "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-   "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-11-26T11:35:25.000Z",
-   "firstSeen": 1795695148278,
-   "summary": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 18,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "37fb00578d28",
-   "title": "Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework",
-   "url": "https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-26T11:05:00.000Z",
-   "firstSeen": 1795695148278,
-   "summary": "Microsoft has confirmed nation-state actors’ deployment of the ARTEX in their tooling, while the CSA described the emergence of the tool as part of a “third wave” of AI-driven threats",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Microsoft",
-    "China"
-   ],
-   "score": 16,
-   "action": false,
-   "also": [
-    {
-     "id": "c98ea32aa49a",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
-     "url": "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/",
-     "published": "2026-11-27T11:06:57.000Z",
-     "firstSeen": 1795786964205,
-     "summary": "State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week. Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX is an LLM-driven open-source penetration testing framework that runs attacks…"
-    }
-   ]
-  },
-  {
-   "id": "c3fdb0077e9e",
-   "title": "FIREPOWER: ECF governance to be key in trilogues",
-   "url": "https://www.rapporteur.com/news/firepower-ecf-governance-to-be-key-in-trilogues/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-26T08:41:33.000Z",
-   "firstSeen": 1795695148278,
-   "summary": "In today's edition: Black Sea, NATO AI, defence MFF",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9c42ac78ac70",
-   "title": "THE HACK: Large AI gigafactories delayed again",
-   "url": "https://www.rapporteur.com/news/the-hack-large-ai-gigafactories-delayed-again/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-26T08:30:07.000Z",
-   "firstSeen": 1795695148278,
-   "summary": "In today's edition: AI safety, US tech sanctions, child abuse law",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 10,
    "action": false,
    "also": []
   },
