@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-26T14:50:02.492Z",
+ "generatedAt": "2026-12-26T19:21:14.289Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 893,
-  "relevant": 719,
-  "stories": 618,
+  "fetched": 913,
+  "relevant": 720,
+  "stories": 619,
   "duplicatesMerged": 101
  },
  "sources": [
@@ -18,16 +18,15 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1264
+   "ms": 1238
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "kept": 3,
-   "ms": 67
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 64
   },
   {
    "id": "fli",
@@ -36,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 859
+   "ms": 625
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 992
+   "ms": 1173
   },
   {
    "id": "lawfare",
@@ -54,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 84
+   "ms": 199
   },
   {
    "id": "euractiv",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 854
+   "ms": 1175
   },
   {
    "id": "edpb",
@@ -72,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1677
+   "ms": 2147
   },
   {
    "id": "europarl",
@@ -81,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 429
+   "ms": 680
   },
   {
    "id": "cnil",
@@ -90,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 818
+   "ms": 1106
   },
   {
    "id": "nist",
@@ -99,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 435
+   "ms": 488
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 64
+   "ms": 571
   },
   {
    "id": "cisa",
@@ -117,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 349
+   "ms": 473
   },
   {
    "id": "fedscoop",
@@ -126,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 51
+   "ms": 511
   },
   {
    "id": "nextgov",
@@ -135,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 465
+   "ms": 352
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 47
+   "ms": 60
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 49
+   "ms": 119
   },
   {
    "id": "verge-ai",
@@ -161,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 31
+   "ms": 99
   },
   {
    "id": "ars-ai",
@@ -170,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 248
+   "ms": 379
   },
   {
    "id": "wired-ai",
@@ -179,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 40
+   "ms": 104
   },
   {
    "id": "guardian-ai",
@@ -187,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 38
+   "ms": 125
   },
   {
    "id": "mittr-ai",
@@ -196,15 +195,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 45
+   "ms": 146
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": false,
-   "error": "not an RSS/Atom feed",
-   "ms": 619
+   "ok": true,
+   "items": 40,
+   "kept": 3,
+   "ms": 1459
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 524
+   "ms": 625
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 92
+   "ms": 117
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 55
+   "ms": 173
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 13
+   "ms": 9
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 86
+   "ms": 149
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 230
+   "ms": 308
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 92
+   "ms": 101
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 129
+   "ms": 433
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 195
+   "ms": 451
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 40
+   "ms": 378
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 382
+   "ms": 754
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 34
+   "ms": 187
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 598
+   "ms": 568
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3114
+   "ms": 3075
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 95
+   "ms": 166
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 88
+   "ms": 102
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 303
+   "ms": 392
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 61
+   "ms": 93
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 61
+   "ms": 74
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 653
+   "ms": 710
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 219
+   "ms": 481
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 100
+   "ms": 166
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 170
+   "ms": 81
   },
   {
    "id": "huggingface",
@@ -420,10 +420,27 @@
    "ok": true,
    "items": 40,
    "kept": 31,
-   "ms": 121
+   "ms": 130
   }
  ],
  "items": [
+  {
+   "id": "ab2d79aaf13a",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-26T16:49:38.000Z",
+   "firstSeen": 1798312874289,
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
   {
    "id": "48e9a3f56771",
    "title": "You’ll Need to Update Your Phone More Often Now",
