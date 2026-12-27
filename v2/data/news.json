@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-27T09:19:06.947Z",
+ "generatedAt": "2026-12-27T16:31:01.432Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 913,
-  "relevant": 711,
-  "stories": 610,
-  "duplicatesMerged": 101
+  "fetched": 912,
+  "relevant": 707,
+  "stories": 607,
+  "duplicatesMerged": 100
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1268
+   "ms": 1177
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 77
+   "ms": 60
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 567
+   "ms": 562
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1186
+   "ms": 1116
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 1,
-   "kept": 1,
-   "ms": 202
+   "items": 0,
+   "kept": 0,
+   "ms": 218
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1188
+   "ms": 1110
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1659
+   "ms": 1980
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 618
+   "ms": 334
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1102
+   "ms": 1047
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 427
+   "ms": 386
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 635
+   "ms": 236
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 545
+   "ms": 535
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 566
+   "ms": 545
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 73
+   "ms": 556
   },
   {
    "id": "techcrunch-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 119
+   "ms": 161
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 111
+   "ms": 52
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 221
+   "ms": 254
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 170
+   "ms": 238
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 162
+   "ms": 207
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 188
+   "ms": 208
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 554
+   "ms": 775
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 457
+   "ms": 558
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 159
+   "ms": 270
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 148
+   "ms": 264
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 9
+   "ms": 12
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 89
+   "ms": 249
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 173
+   "ms": 382
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 90
+   "ms": 371
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 72
+   "ms": 218
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 295
+   "ms": 261
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 69
+   "ms": 186
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 366
+   "ms": 964
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 72
+   "ms": 100
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 378
+   "ms": 449
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1075
+   "ms": 2121
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 228
+   "ms": 179
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 154
+   "ms": 69
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 164
+   "ms": 268
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 106
+   "ms": 86
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 58
+   "ms": 113
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 126
+   "ms": 84
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 460
+   "ms": 576
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 163
+   "ms": 103
   },
   {
    "id": "deepmind",
@@ -410,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 13,
-   "ms": 98
+   "kept": 14,
+   "ms": 112
   },
   {
    "id": "huggingface",
@@ -420,7 +420,7 @@
    "ok": true,
    "items": 40,
    "kept": 30,
-   "ms": 79
+   "ms": 108
   }
  ],
  "items": [
@@ -11038,6 +11038,23 @@
    "also": []
   },
   {
+   "id": "cfab0a40b0ad",
+   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-11-30T22:09:52.000Z",
+   "firstSeen": 1796081832462,
+   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "0e5be7798eec",
    "title": "HHS tests AI in FOIA processing, launches ‘radical transparency’ website",
    "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/",
@@ -11626,20 +11643,9 @@
     "incidents"
    ],
    "tags": [],
-   "score": 18,
+   "score": 15,
    "action": false,
-   "also": [
-    {
-     "id": "cfab0a40b0ad",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-     "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-     "published": "2026-11-30T22:09:52.000Z",
-     "firstSeen": 1796081832462,
-     "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
-    }
-   ]
+   "also": []
   },
   {
    "id": "048e658fb01c",
@@ -11847,80 +11853,6 @@
     "Meta"
    ],
    "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "289a732e9368",
-   "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-   "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-27T15:27:20.000Z",
-   "firstSeen": 1795819015183,
-   "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c7dfddb399ba",
-   "title": "Commission asked to improve transparency of bloc’s standards-writing",
-   "url": "https://www.rapporteur.com/news/commission-asked-to-improve-transparency-of-blocs-standards-writing/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-27T11:37:35.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "Ombudswoman's request follows complaints about industry-led process for AI Act",
-   "topics": [
-    "governance",
-    "regulation"
-   ],
-   "tags": [
-    "EU AI Act"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c98ea32aa49a",
-   "title": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-27T11:06:57.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week. Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX is an LLM-driven open-source penetration testing framework that runs attacks…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Microsoft",
-    "China"
-   ],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "dc26eec607dd",
-   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-   "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-27T10:32:18.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 8,
    "action": false,
    "also": []
   },
