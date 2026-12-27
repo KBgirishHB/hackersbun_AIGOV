@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-27T02:24:51.976Z",
+ "generatedAt": "2026-12-27T09:19:06.947Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 913,
-  "relevant": 718,
-  "stories": 617,
+  "relevant": 711,
+  "stories": 610,
   "duplicatesMerged": 101
  },
  "sources": [
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1283
+   "ms": 1268
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 97
+   "ms": 77
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 535
+   "ms": 567
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1201
+   "ms": 1186
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 173
+   "ms": 202
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1206
+   "ms": 1188
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1886
+   "ms": 1659
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 571
+   "ms": 618
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1100
+   "ms": 1102
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 1023
+   "ms": 427
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 126
+   "ms": 635
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 609
+   "ms": 545
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 567
+   "ms": 566
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 97
+   "ms": 73
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 101
+   "ms": 57
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 187
+   "ms": 119
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 284
+   "ms": 111
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 417
+   "ms": 221
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 400
+   "ms": 170
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 433
+   "ms": 162
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 370
+   "ms": 188
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 1096
+   "ms": 554
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 621
+   "ms": 457
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 314
+   "ms": 159
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 197
+   "ms": 148
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 15
+   "ms": 9
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 202
+   "ms": 89
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 251
+   "ms": 173
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 221
+   "ms": 90
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 285
+   "ms": 72
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 316
+   "ms": 295
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 116
+   "ms": 69
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1184
+   "ms": 366
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 214
+   "ms": 72
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 471
+   "ms": 378
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1209
+   "ms": 1075
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 192
+   "ms": 228
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 197
+   "ms": 154
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 247
+   "ms": 164
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 111
+   "ms": 106
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 107
+   "ms": 58
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 135
+   "ms": 126
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 539
+   "ms": 460
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 136
+   "ms": 163
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 13,
-   "ms": 147
+   "ms": 98
   },
   {
    "id": "huggingface",
@@ -420,7 +420,7 @@
    "ok": true,
    "items": 40,
    "kept": 30,
-   "ms": 133
+   "ms": 79
   }
  ],
  "items": [
@@ -11921,136 +11921,6 @@
    ],
    "tags": [],
    "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a76872cb85af",
-   "title": "THE HACK: AI-hacker-agents take hold",
-   "url": "https://www.rapporteur.com/news/the-hack-ai-hacker-agents-take-hold/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-27T09:02:28.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "In today's edition: Black Friday, scale-up fund, digital tax",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5f12de2575af",
-   "title": "CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework",
-   "url": "https://www.infosecurity-magazine.com/news/cyberstrikeai-shut-down-threatbook/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-27T09:00:00.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "The open source version of CyberStrikeAI has been permanently removed from, but an enterprise version of the AI pentesting tool is still accessible",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c9ba1b0dab05",
-   "title": "In 2027, “the agent did it” stops being an excuse",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-27T06:30:14.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "Enterprises will come under growing pressure to establish accountability for autonomous AI agents in 2027, with regulators, corporate boards and insurers demanding evidence of how organizations govern automated decisions, manage access privileges and prevent operational disruption, according to SailPoint’s 2027…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ea022ff16a52",
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-27T06:04:20.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents",
-    "Critical infrastructure"
-   ],
-   "score": 19,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e3ab297b8d26",
-   "title": "Product showcase: Norton helps Claude users uncover the telltale signs of fraud",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-27T06:00:59.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "The Norton connector for Claude brings the company’s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection. The integration does not require a…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Privacy",
-    "Anthropic"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ee338c55dd7e",
-   "title": "AI raises new questions about what penetration testing proves",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-27T05:00:32.000Z",
-   "firstSeen": 1795786964205,
-   "summary": "AI is becoming an established part of threat-led penetration testing (TLPT), with 81% of surveyed providers using the technology beyond experimentation, according to research from CREST. The study, AI and the Future of Threat-Led Penetration Testing: Capability, Control and Credible Assurance, draws on responses from…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c26be5a8be68",
-   "title": "Open-source platform ARTEX adds to AI-boosted cyber threat",
-   "url": "https://www.rapporteur.com/news/open-source-platform-artex-adds-to-ai-boosted-cyber-threat/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-11-27T03:00:11.000Z",
-   "firstSeen": 1795752202276,
-   "summary": "The AI agent orchestration tool was reportedly used to hack into EU systems",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 10,
    "action": false,
    "also": []
   },
