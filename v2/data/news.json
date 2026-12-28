@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-28T00:52:23.399Z",
+ "generatedAt": "2026-12-28T07:56:02.061Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 912,
-  "relevant": 707,
-  "stories": 607,
-  "duplicatesMerged": 100
+  "relevant": 712,
+  "stories": 610,
+  "duplicatesMerged": 102
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1209
+   "ms": 832
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 77
+   "ms": 56
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 524
+   "ms": 761
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 1000
+   "ms": 752
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 0,
    "kept": 0,
-   "ms": 403
+   "ms": 158
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1002
+   "ms": 755
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1840
+   "ms": 1364
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 1029
+   "ms": 763
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 920
+   "ms": 695
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 147
+   "ms": 182
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 108
+   "ms": 70
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 435
+   "ms": 330
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 367
+   "ms": 69
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 246
+   "ms": 111
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 114
+   "ms": 137
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 177
+   "ms": 222
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 208
+   "ms": 239
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 377
+   "ms": 418
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 253
+   "ms": 363
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 273
+   "ms": 297
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 254
+   "ms": 287
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 692
+   "ms": 789
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 676
+   "ms": 529
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 528
+   "ms": 295
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 284
+   "ms": 202
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 20
+   "ms": 138
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 265
+   "ms": 172
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 390
+   "ms": 265
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 236
+   "ms": 98
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 151
+   "ms": 189
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 305
+   "ms": 216
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 93
+   "ms": 162
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 405
+   "ms": 420
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 101
+   "ms": 190
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 560
+   "ms": 551
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 2167
+   "ms": 2114
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 316
+   "ms": 198
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 285
+   "ms": 196
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 557
+   "ms": 317
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 219
+   "ms": 180
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 450
+   "ms": 106
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 71
+   "ms": 116
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 519
+   "ms": 463
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 172
+   "ms": 132
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 202
+   "ms": 120
   },
   {
    "id": "huggingface",
@@ -420,10 +420,83 @@
    "ok": true,
    "items": 40,
    "kept": 29,
-   "ms": 209
+   "ms": 124
   }
  ],
  "items": [
+  {
+   "id": "e38d6dfaeee9",
+   "title": "Companies give AI agents human-level access, often without a key security control",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-28T06:00:46.000Z",
+   "firstSeen": 1798444562061,
+   "summary": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "4b3c48761d2f",
+   "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-28T05:30:31.000Z",
+   "firstSeen": 1798444562061,
+   "summary": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the…",
+   "topics": [
+    "governance",
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 16,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "f0537c1ced23",
+   "title": "The old data you delete today could be what AI needs tomorrow",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-28T05:00:31.000Z",
+   "firstSeen": 1798444562061,
+   "summary": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill far bigger than…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6dfd79b9e496",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-28T04:34:56.000Z",
+   "firstSeen": 1798444562061,
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 10,
+   "action": false,
+   "also": []
+  },
   {
    "id": "76d5eb134712",
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -639,7 +712,7 @@
    "tags": [
     "Vulnerability"
    ],
-   "score": 19,
+   "score": 22,
    "action": true,
    "also": [
     {
@@ -651,6 +724,16 @@
      "published": "2026-12-24T16:02:30.000Z",
      "firstSeen": 1798147554819,
      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings…"
+    },
+    {
+     "id": "7ffbfeff6166",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+     "published": "2026-12-28T07:27:09.000Z",
+     "firstSeen": 1798444562061,
+     "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28."
     }
    ]
   },
@@ -11094,23 +11177,6 @@
    "also": []
   },
   {
-   "id": "cfab0a40b0ad",
-   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-30T22:09:52.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "0e5be7798eec",
    "title": "HHS tests AI in FOIA processing, launches ‘radical transparency’ website",
    "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/",
@@ -11699,9 +11765,20 @@
     "incidents"
    ],
    "tags": [],
-   "score": 15,
+   "score": 18,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "cfab0a40b0ad",
+     "source": "Dark Reading",
+     "sourceId": "darkreading",
+     "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+     "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+     "published": "2026-11-30T22:09:52.000Z",
+     "firstSeen": 1796081832462,
+     "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
+    }
+   ]
   },
   {
    "id": "048e658fb01c",
