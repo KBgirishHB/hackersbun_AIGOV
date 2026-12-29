@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-29T09:56:15.673Z",
+ "generatedAt": "2026-12-29T17:51:04.201Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 914,
-  "relevant": 730,
-  "stories": 627,
-  "duplicatesMerged": 103
+  "relevant": 742,
+  "stories": 636,
+  "duplicatesMerged": 106
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1261
+   "ms": 1210
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 54
+   "ms": 60
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 509
+   "ms": 562
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 1188
+   "ms": 1214
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 2,
    "kept": 2,
-   "ms": 223
+   "ms": 645
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1180
+   "ms": 1145
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1672
+   "ms": 1590
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 491
+   "ms": 548
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1123
+   "ms": 547
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 384
+   "ms": 64
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 109
+   "ms": 135
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 657
+   "ms": 532
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 603
+   "ms": 566
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 625
+   "ms": 506
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 71
+   "ms": 481
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 87
+   "ms": 105
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 134
+   "ms": 101
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 292
+   "ms": 398
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 203
+   "ms": 136
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 207
+   "ms": 108
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 225
+   "ms": 278
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 622
+   "ms": 719
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 535
+   "ms": 608
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 225
+   "ms": 213
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 160
+   "ms": 145
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 14
+   "ms": 16
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 159
+   "ms": 273
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 267
+   "ms": 214
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 141
+   "ms": 87
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 125
+   "ms": 286
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 194
+   "ms": 452
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 112
+   "ms": 151
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1519
+   "ms": 602
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 90
+   "ms": 225
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 510
+   "ms": 809
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1118
+   "ms": 1241
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 237
+   "ms": 210
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 97
+   "ms": 92
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 353
+   "ms": 292
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 130
+   "ms": 110
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 147
+   "ms": 214
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 134
+   "ms": 643
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 696
+   "ms": 263
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 120
+   "ms": 100
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 163
+   "ms": 139
   },
   {
    "id": "huggingface",
@@ -420,10 +420,194 @@
    "ok": true,
    "items": 40,
    "kept": 29,
-   "ms": 85
+   "ms": 152
   }
  ],
  "items": [
+  {
+   "id": "32775c7a9e86",
+   "title": "What Ships, Corporations, and Rivers Can Teach Us About How the Law Could Treat AI Agents",
+   "url": "https://www.lawfaremedia.org/article/what-ships--corporations--and-rivers-can-teach-us-about-how-the-law-could-treat-ai-agents",
+   "source": "Lawfare",
+   "sourceId": "lawfare",
+   "published": "2026-12-29T17:48:49.000Z",
+   "firstSeen": 1798566664201,
+   "summary": "The growing role of AI agents raises a question for the law: what to do when nonhuman entities cause harm, do business, or are treated in ways that matter to others?",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9ea94e1c8e33",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-29T15:00:16.000Z",
+   "firstSeen": 1798566664201,
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "Google",
+    "Vulnerability"
+   ],
+   "score": 31,
+   "action": true,
+   "also": [
+    {
+     "id": "dda6e02e6396",
+     "source": "The Record",
+     "sourceId": "therecord",
+     "title": "Testing environment for two AI models penetrated by attacker, Google says",
+     "url": "https://therecord.media/google-gemini-cyberattack-ai",
+     "published": "2026-12-29T15:45:00.000Z",
+     "firstSeen": 1798566664201,
+     "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said."
+    },
+    {
+     "id": "c63645557738",
+     "source": "The Hacker News",
+     "sourceId": "thehackernews",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "published": "2026-12-29T16:11:48.000Z",
+     "firstSeen": 1798566664201,
+     "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini…"
+    }
+   ]
+  },
+  {
+   "id": "48cdacfc1eb9",
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-29T14:43:10.000Z",
+   "firstSeen": 1798566664201,
+   "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Anthropic"
+   ],
+   "score": 4,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "13c41c4cebf0",
+   "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-29T14:30:00.000Z",
+   "firstSeen": 1798566664201,
+   "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "MCP"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "5fb06d154db5",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2026-12-29T13:00:00.000Z",
+   "firstSeen": 1798566664201,
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy…",
+   "topics": [
+    "regulation"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "45838a32ada3",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-29T12:15:11.000Z",
+   "firstSeen": 1798566664201,
+   "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9c80e8ee5d3e",
+   "title": "On the AI Cryptography “Crisis”",
+   "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2026-12-29T12:04:28.000Z",
+   "firstSeen": 1798566664201,
+   "summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "dc9ebd23ba5d",
+   "title": "The Worst Hacks of 2026",
+   "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+   "source": "WIRED AI",
+   "sourceId": "wired-ai",
+   "published": "2026-12-29T10:00:00.000Z",
+   "firstSeen": 1798566664201,
+   "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": [
+    {
+     "id": "dc9ebd23ba5d",
+     "source": "WIRED Security",
+     "sourceId": "wired-security",
+     "title": "The Worst Hacks of 2026",
+     "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+     "published": "2026-12-29T10:00:00.000Z",
+     "firstSeen": 1798566664201,
+     "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year."
+    }
+   ]
+  },
   {
    "id": "884bbb93e691",
    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -607,9 +791,20 @@
     "Privacy",
     "Anthropic"
    ],
-   "score": 8,
+   "score": 11,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "870f5a6a6557",
+     "source": "The Hacker News",
+     "sourceId": "thehackernews",
+     "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+     "published": "2026-12-29T16:11:45.000Z",
+     "firstSeen": 1798566664201,
+     "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud…"
+    }
+   ]
   },
   {
    "id": "571c33d37ae6",
@@ -11498,6 +11693,23 @@
    "also": []
   },
   {
+   "id": "cfab0a40b0ad",
+   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-11-30T22:09:52.000Z",
+   "firstSeen": 1796081832462,
+   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "0e5be7798eec",
    "title": "HHS tests AI in FOIA processing, launches ‘radical transparency’ website",
    "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/",
@@ -12086,20 +12298,9 @@
     "incidents"
    ],
    "tags": [],
-   "score": 18,
+   "score": 15,
    "action": false,
-   "also": [
-    {
-     "id": "cfab0a40b0ad",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-     "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-     "published": "2026-11-30T22:09:52.000Z",
-     "firstSeen": 1796081832462,
-     "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
-    }
-   ]
+   "also": []
   },
   {
    "id": "048e658fb01c",
