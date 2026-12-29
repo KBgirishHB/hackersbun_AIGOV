@@ -1,13 +1,13 @@
 {
  "version": 2,
- "generatedAt": "2026-12-28T18:52:19.158Z",
+ "generatedAt": "2026-12-29T02:17:29.149Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 914,
-  "relevant": 724,
-  "stories": 620,
+  "relevant": 727,
+  "stories": 623,
   "duplicatesMerged": 104
  },
  "sources": [
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1302
+   "ms": 1233
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 49
+   "ms": 78
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 558
+   "ms": 575
   },
   {
    "id": "algorithmwatch",
@@ -43,8 +43,8 @@
    "url": "https://algorithmwatch.org/en/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6,
-   "ms": 1210
+   "kept": 3,
+   "ms": 1172
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 2,
    "kept": 2,
-   "ms": 157
+   "ms": 252
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1214
+   "ms": 1165
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 2535
+   "ms": 1825
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 424
+   "ms": 625
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1157
+   "ms": 1085
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 407
+   "ms": 427
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 157
+   "ms": 123
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 634
+   "ms": 523
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 642
+   "ms": 548
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 637
+   "ms": 516
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 59
+   "ms": 95
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 71
+   "ms": 151
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 84
+   "ms": 197
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 426
+   "ms": 302
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 71
+   "ms": 301
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 65
+   "ms": 271
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 111
+   "ms": 272
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 956
+   "ms": 674
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 557
+   "ms": 613
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 108
+   "ms": 360
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 90
+   "ms": 224
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 8
+   "ms": 171
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 139
+   "ms": 207
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 223
+   "ms": 313
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 75
+   "ms": 89
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 132
+   "ms": 79
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 202
+   "ms": 146
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 85
+   "ms": 69
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 378
+   "ms": 196
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 85
+   "ms": 58
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 547
+   "ms": 455
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1056
+   "ms": 1085
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 108
+   "ms": 135
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 96
+   "ms": 101
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 221
+   "ms": 346
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 117
+   "ms": 82
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 67
+   "ms": 114
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 200
+   "ms": 128
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 490
+   "ms": 633
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 142
+   "ms": 192
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 174
+   "ms": 166
   },
   {
    "id": "huggingface",
@@ -420,10 +420,27 @@
    "ok": true,
    "items": 40,
    "kept": 29,
-   "ms": 106
+   "ms": 123
   }
  ],
  "items": [
+  {
+   "id": "579fd14a4ff2",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "published": "2026-12-28T22:30:28.000Z",
+   "firstSeen": 1798510649149,
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
   {
    "id": "33991f03fc67",
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
@@ -12388,6 +12405,25 @@
    "also": []
   },
   {
+   "id": "20878d01b0e2",
+   "title": "AI and Elections",
+   "url": "https://algorithmwatch.org/en/ai-and-elections/",
+   "source": "AlgorithmWatch",
+   "sourceId": "algorithmwatch",
+   "published": "2026-11-17T14:42:29.000Z",
+   "firstSeen": 1798510649149,
+   "summary": "More and more people are using chatbots and AI-powered search engines to inform themselves about politics. Since 2023, AlgorithmWatch has been investigating how reliably these systems respond ahead of regional elections and what that means for democratic opinion-forming. In three studies, we examined Microsoft Copilot…",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "Microsoft"
+   ],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "4486a39b3875",
    "title": "Paul Kelly pleads for Albanese to ‘show some backbone’ over AI as creatives campaign for copyright protections",
    "url": "https://www.theguardian.com/technology/2026/nov/18/paul-kelly-albanese-ai-copyright-protections-creatives-campaign",
@@ -12403,6 +12439,25 @@
     "Copyright"
    ],
    "score": 10,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "75249246f5f7",
+   "title": "Developing Political Views with AI: What Election-Related Information Do Google’s AI Overviews Provide?",
+   "url": "https://algorithmwatch.org/en/google-ai-overviews-state-elections/",
+   "source": "AlgorithmWatch",
+   "sourceId": "algorithmwatch",
+   "published": "2026-11-17T09:42:03.000Z",
+   "firstSeen": 1798510649149,
+   "summary": "In July 2026, AlgorithmWatch investigated how Google's AI Overviews handle questions about election-related content. The result: It's unclear when AI Overviews are displayed, the diversity of sources used is limited, and the Overviews are not phrased neutrally. Google does not disclose by which criteria the AI…",
+   "topics": [
+    "governance"
+   ],
+   "tags": [
+    "Google"
+   ],
+   "score": 4,
    "action": false,
    "also": []
   },
