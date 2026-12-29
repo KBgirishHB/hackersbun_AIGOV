@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-29T02:17:29.149Z",
+ "generatedAt": "2026-12-29T09:56:15.673Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 914,
-  "relevant": 727,
-  "stories": 623,
-  "duplicatesMerged": 104
+  "relevant": 730,
+  "stories": 627,
+  "duplicatesMerged": 103
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1233
+   "ms": 1261
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 78
+   "ms": 54
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 575
+   "ms": 509
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 1172
+   "ms": 1188
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 2,
    "kept": 2,
-   "ms": 252
+   "ms": 223
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1165
+   "ms": 1180
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1825
+   "ms": 1672
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 625
+   "ms": 491
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1085
+   "ms": 1123
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 427
+   "ms": 384
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 123
+   "ms": 109
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 523
+   "ms": 657
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 548
+   "ms": 603
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 516
+   "ms": 625
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 95
+   "ms": 71
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 151
+   "ms": 87
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 197
+   "ms": 134
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 302
+   "ms": 292
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 301
+   "ms": 203
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 271
+   "ms": 207
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 272
+   "ms": 225
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 674
+   "ms": 622
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 613
+   "ms": 535
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 360
+   "ms": 225
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 224
+   "ms": 160
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 171
+   "ms": 14
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 207
+   "ms": 159
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 313
+   "ms": 267
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 89
+   "ms": 141
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 79
+   "ms": 125
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 146
+   "ms": 194
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 69
+   "ms": 112
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 196
+   "ms": 1519
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 58
+   "ms": 90
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 455
+   "ms": 510
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1085
+   "ms": 1118
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 135
+   "ms": 237
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 101
+   "ms": 97
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 346
+   "ms": 353
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 82
+   "ms": 130
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 114
+   "ms": 147
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 128
+   "ms": 134
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 633
+   "ms": 696
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 192
+   "ms": 120
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 166
+   "ms": 163
   },
   {
    "id": "huggingface",
@@ -420,10 +420,104 @@
    "ok": true,
    "items": 40,
    "kept": 29,
-   "ms": 123
+   "ms": 85
   }
  ],
  "items": [
+  {
+   "id": "884bbb93e691",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-29T07:50:25.000Z",
+   "firstSeen": 1798538175673,
+   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 15,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "9a3e28a164e7",
+   "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-29T07:00:55.000Z",
+   "firstSeen": 1798538175673,
+   "summary": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Kohonen describes…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "82042f213443",
+   "title": "AI is changing cybersecurity from the codebase to the factory floor",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-29T06:30:18.000Z",
+   "firstSeen": 1798538175673,
+   "summary": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 15,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "f31ff38b617c",
+   "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+   "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+   "source": "Embrace The Red",
+   "sourceId": "embracethered",
+   "published": "2026-12-29T06:17:26.000Z",
+   "firstSeen": 1798538175673,
+   "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Anthropic"
+   ],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "f407ae422693",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-29T03:18:00.000Z",
+   "firstSeen": 1798538175673,
+   "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
   {
    "id": "579fd14a4ff2",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -443,7 +537,7 @@
   },
   {
    "id": "33991f03fc67",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "source": "The Hacker News",
    "sourceId": "thehackernews",
@@ -451,10 +545,11 @@
    "firstSeen": 1798483939158,
    "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool…",
    "topics": [
-    "incidents"
+    "incidents",
+    "security"
    ],
    "tags": [],
-   "score": 11,
+   "score": 15,
    "action": false,
    "also": []
   },
@@ -466,13 +561,12 @@
    "sourceId": "thehackernews",
    "published": "2026-12-28T16:27:40.000Z",
    "firstSeen": 1798483939158,
-   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division…",
+   "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but…",
    "topics": [
-    "incidents",
     "security"
    ],
    "tags": [],
-   "score": 11,
+   "score": 7,
    "action": false,
    "also": []
   },
@@ -12139,26 +12233,6 @@
    "also": []
   },
   {
-   "id": "f31a53243723",
-   "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
-   "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-29T09:00:10.000Z",
-   "firstSeen": 1795949676492,
-   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 15,
-   "action": true,
-   "also": []
-  },
-  {
    "id": "33b206bdd5da",
    "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
    "url": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
@@ -13154,14 +13228,14 @@
    "also": []
   },
   {
-   "id": "ee18a10148b7",
+   "id": "224a387b95c8",
    "title": "Breaking Claude Code Opus 5 Auto Mode",
-   "url": "https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/",
-   "source": "Embrace The Red",
-   "sourceId": "embracethered",
-   "published": "2026-08-27T04:00:00.000Z",
+   "url": "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+   "source": "Simon Willison (prompt injection)",
+   "sourceId": "willison-pi",
+   "published": "2026-08-27T22:50:25.000Z",
    "firstSeen": 1792728528890,
-   "summary": "In this post, we explore how a simple website summary request hijacks Claude Code Opus 5 in Auto Mode and achieves code execution with 60-80% attack success rate using a small sample size. This is interesting because a third-party evaluation commissioned by Anthropic showed a 0.00% prompt injection attack success rate…",
+   "summary": "Breaking Claude Code Opus 5 Auto Mode Anthropic are putting a great deal of faith in Claude Code's auto mode for protecting their coding agent users against prompt injection attacks. They recently made that the default and have made bold claims about its effectiveness. Johann Rehberger is one of the most credible…",
    "topics": [
     "security"
    ],
@@ -13169,20 +13243,9 @@
     "Prompt injection",
     "Anthropic"
    ],
-   "score": 15,
+   "score": 11,
    "action": false,
-   "also": [
-    {
-     "id": "224a387b95c8",
-     "source": "Simon Willison (prompt injection)",
-     "sourceId": "willison-pi",
-     "title": "Breaking Claude Code Opus 5 Auto Mode",
-     "url": "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
-     "published": "2026-08-27T22:50:25.000Z",
-     "firstSeen": 1792728528890,
-     "summary": "Breaking Claude Code Opus 5 Auto Mode Anthropic are putting a great deal of faith in Claude Code's auto mode for protecting their coding agent users against prompt injection attacks. They recently made that the default and have made bold claims about its effectiveness. Johann Rehberger is one of the most credible…"
-    }
-   ]
+   "also": []
   },
   {
    "id": "ab766b036b47",
