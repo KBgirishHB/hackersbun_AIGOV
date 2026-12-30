@@ -1,11 +1,11 @@
 {
  "version": 2,
- "generatedAt": "2026-12-30T03:41:17.255Z",
+ "generatedAt": "2026-12-30T11:43:37.766Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 915,
+  "fetched": 914,
   "relevant": 745,
   "stories": 637,
   "duplicatesMerged": 108
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1091
+   "ms": 1110
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 54
+   "ms": 46
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 573
+   "ms": 1050
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 986
+   "ms": 1539
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 3,
-   "kept": 3,
-   "ms": 291
+   "items": 2,
+   "kept": 2,
+   "ms": 252
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 990
+   "ms": 1045
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1630
+   "ms": 1666
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 566
+   "ms": 527
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 931
+   "ms": 996
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 304
+   "ms": 284
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 425
+   "ms": 527
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 403
+   "ms": 491
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 401
+   "ms": 149
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 89
+   "ms": 492
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 108
+   "ms": 165
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 206
+   "ms": 270
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 229
+   "ms": 235
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 428
+   "ms": 566
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 421
+   "ms": 218
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 327
+   "ms": 170
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 365
+   "ms": 259
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 850
+   "ms": 568
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 639
+   "ms": 653
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 342
+   "ms": 167
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 227
+   "ms": 106
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 9
+   "ms": 17
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 173
+   "ms": 1076
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 274
+   "ms": 253
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 200
+   "ms": 137
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 171
+   "ms": 207
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 292
+   "ms": 286
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 89
+   "ms": 134
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 238
+   "ms": 968
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 111
+   "ms": 114
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 539
+   "ms": 536
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3217
+   "ms": 3099
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 196
+   "ms": 190
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 259
+   "ms": 84
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 275
+   "ms": 324
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 127
+   "ms": 100
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 124
+   "ms": 166
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 108
+   "ms": 626
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 477
+   "ms": 286
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 88
+   "ms": 97
   },
   {
    "id": "deepmind",
@@ -419,11 +419,125 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 29,
-   "ms": 121
+   "kept": 28,
+   "ms": 163
   }
  ],
  "items": [
+  {
+   "id": "4c8deec50166",
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "source": "WIRED Security",
+   "sourceId": "wired-security",
+   "published": "2026-12-30T11:00:00.000Z",
+   "firstSeen": 1798631017766,
+   "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Privacy"
+   ],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "6c18938265f3",
+   "title": "Google says hacker accessed code from two AI models",
+   "url": "https://www.rapporteur.com/news/google-says-hacker-accessed-code-from-two-ai-models/",
+   "source": "Euractiv",
+   "sourceId": "euractiv",
+   "published": "2026-12-30T09:51:28.000Z",
+   "firstSeen": 1798631017766,
+   "summary": "The breach has raised fears that hackers could exploit advanced AI capabilities by stripping away safety safeguards",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "Google"
+   ],
+   "score": 13,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "8429fa14419c",
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-30T09:03:21.000Z",
+   "firstSeen": 1798631017766,
+   "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "5baa6e38a6d7",
+   "title": "2026: The year AI stacked the deck against cyber defenders",
+   "url": "https://www.csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-30T08:26:42.000Z",
+   "firstSeen": 1798631017766,
+   "summary": "“Defenders must be right every time, but attackers need only be right once.” This old cybersecurity saying captures why defending complex systems is much harder than breaching them: All it often takes is one unpatched security bug, one missed misconfiguration, or a single weak password. This year, when increasingly…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "c09d97a0486b",
+   "title": "Companies gave AI agents power they’re struggling to take back",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-30T06:30:40.000Z",
+   "firstSeen": 1798631017766,
+   "summary": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "34b6d1e7e5b6",
+   "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+   "source": "Help Net Security",
+   "sourceId": "helpnet",
+   "published": "2026-12-30T05:00:04.000Z",
+   "firstSeen": 1798631017766,
+   "summary": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "OpenAI"
+   ],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
   {
    "id": "3d15dcaae104",
    "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -688,7 +802,7 @@
     "Vulnerability",
     "AI agents"
    ],
-   "score": 25,
+   "score": 28,
    "action": true,
    "also": [
     {
@@ -700,6 +814,16 @@
      "published": "2026-12-29T19:17:32.000Z",
      "firstSeen": 1798586676060,
      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication."
+    },
+    {
+     "id": "a2cc093b82c2",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+     "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+     "published": "2026-12-30T08:22:42.000Z",
+     "firstSeen": 1798631017766,
+     "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM."
     }
    ]
   },
@@ -11975,6 +12099,45 @@
    "also": []
   },
   {
+   "id": "fed6d5b58b3d",
+   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "url": "https://therecord.media/cyberattack-college-board-ai",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-11-30T16:45:00.000Z",
+   "firstSeen": 1796081832462,
+   "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 22,
+   "action": false,
+   "also": [
+    {
+     "id": "7e260b40a7d9",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+     "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+     "published": "2026-11-30T18:27:07.000Z",
+     "firstSeen": 1796081832462,
+     "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases."
+    },
+    {
+     "id": "e01965dd9b1f",
+     "source": "The Verge AI",
+     "sourceId": "verge-ai",
+     "title": "The College Board says SAT test taker data was breached with help from AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+     "published": "2026-11-30T20:32:52.000Z",
+     "firstSeen": 1796081832462,
+     "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems…"
+    }
+   ]
+  },
+  {
    "id": "f12570ae2f64",
    "title": "Google backtracks on controversial AI training policy",
    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
@@ -12292,166 +12455,6 @@
    ],
    "score": 10,
    "action": false,
-   "also": []
-  },
-  {
-   "id": "e0f49bf2f748",
-   "title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
-   "url": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-11-30T11:00:00.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 25,
-   "action": false,
-   "also": [
-    {
-     "id": "fed6d5b58b3d",
-     "source": "The Record",
-     "sourceId": "therecord",
-     "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
-     "url": "https://therecord.media/cyberattack-college-board-ai",
-     "published": "2026-11-30T16:45:00.000Z",
-     "firstSeen": 1796081832462,
-     "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”"
-    },
-    {
-     "id": "7e260b40a7d9",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-     "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-     "published": "2026-11-30T18:27:07.000Z",
-     "firstSeen": 1796081832462,
-     "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases."
-    },
-    {
-     "id": "e01965dd9b1f",
-     "source": "The Verge AI",
-     "sourceId": "verge-ai",
-     "title": "The College Board says SAT test taker data was breached with help from AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-     "published": "2026-11-30T20:32:52.000Z",
-     "firstSeen": 1796081832462,
-     "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems…"
-    }
-   ]
-  },
-  {
-   "id": "cf43e5b63b53",
-   "title": "Linux kernel rewrites its security bug reporting rules",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-30T10:57:11.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "Linus Torvalds merged an update to the Linux kernel’s security bug reporting guide ahead of Linux 7.4-rc5. The update explains where to send reports, when to follow up, and why fixes for bugs found with AI tools are handled publicly. Willy Tarreau, who prepared the update, wrote that earlier revisions had left…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 2,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "0d029d4294af",
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-11-30T08:51:11.000Z",
-   "firstSeen": 1796034593217,
-   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 15,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "048e658fb01c",
-   "title": "AI agents are finding deception technology hard to resist",
-   "url": "https://www.csoonline.com/article/4250541/ai-agents-are-finding-deception-technology-hard-to-resist.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-11-30T08:25:00.000Z",
-   "firstSeen": 1796034593217,
-   "summary": "Deception technology is undergoing a radical transformation in the AI era, giving defenders new tools and techniques to detect and ensnare internal and external AI threat agents. Prior to the AI era, deception technology, or the practice of tricking cyber adversaries into digital traps using fabricated IT assets…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "580526b664cd",
-   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-   "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "published": "2026-11-30T08:00:00.000Z",
-   "firstSeen": 1796034593217,
-   "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b3582a57ec30",
-   "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-30T07:31:22.000Z",
-   "firstSeen": 1796034593217,
-   "summary": "In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, and how…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "af89ecf57655",
-   "title": "Why the current security turmoil is CISOs’ best opportunity in years",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-11-30T06:00:43.000Z",
-   "firstSeen": 1796034593217,
-   "summary": "Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the following options open…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Supply chain",
-    "Vulnerability"
-   ],
-   "score": 10,
-   "action": true,
    "also": []
   },
   {
