@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-30T19:22:11.406Z",
+ "generatedAt": "2026-12-31T00:36:35.225Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 913,
-  "relevant": 728,
-  "stories": 624,
-  "duplicatesMerged": 104
+  "fetched": 914,
+  "relevant": 722,
+  "stories": 620,
+  "duplicatesMerged": 102
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1011
+   "ms": 1042
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 65
+   "ms": 67
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 965
+   "ms": 581
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +44,16 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 961
+   "ms": 1129
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 1,
-   "kept": 1,
-   "ms": 223
+   "items": 2,
+   "kept": 2,
+   "ms": 990
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1047
+   "ms": 987
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1644
+   "ms": 1731
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 539
+   "ms": 430
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 895
+   "ms": 920
   },
   {
    "id": "nist",
@@ -97,8 +97,8 @@
    "url": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 5,
-   "ms": 389
+   "kept": 6,
+   "ms": 213
   },
   {
    "id": "ncsc-uk",
@@ -106,8 +106,8 @@
    "url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
    "ok": true,
    "items": 20,
-   "kept": 3,
-   "ms": 108
+   "kept": 4,
+   "ms": 115
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 338
+   "ms": 333
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 328
+   "ms": 334
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 105
+   "ms": 212
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 125
+   "ms": 86
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 201
+   "ms": 157
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 276
+   "ms": 164
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 418
+   "ms": 279
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 394
+   "ms": 175
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 415
+   "ms": 96
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 344
+   "ms": 90
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 731
+   "ms": 519
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 673
+   "ms": 528
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 338
+   "ms": 326
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 220
+   "ms": 277
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 13
+   "ms": 19
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 212
+   "ms": 273
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 337
+   "ms": 403
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 186
+   "ms": 219
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 136
+   "ms": 378
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 214
+   "ms": 247
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 169
+   "ms": 204
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 177
+   "ms": 683
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 134
+   "ms": 158
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 327
+   "ms": 628
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3114
+   "ms": 1247
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 100
+   "ms": 212
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 92
+   "ms": 239
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 359
+   "ms": 401
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 107
+   "ms": 303
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 142
+   "ms": 177
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 158
+   "ms": 541
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 449
+   "ms": 671
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 137
+   "ms": 152
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 153
+   "ms": 195
   },
   {
    "id": "huggingface",
@@ -419,11 +419,48 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 27,
-   "ms": 101
+   "kept": 26,
+   "ms": 110
   }
  ],
  "items": [
+  {
+   "id": "2a931125f36e",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-30T22:47:28.000Z",
+   "firstSeen": 1798677395225,
+   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "9fee8a4d2b21",
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "source": "Microsoft Security Blog",
+   "sourceId": "msft-security",
+   "published": "2026-12-30T21:00:00.000Z",
+   "firstSeen": 1798677395225,
+   "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Microsoft"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
   {
    "id": "8d7a7c11b13d",
    "title": "Cyber experts saw AI threats coming in 2026 — here’s what they expect in the new year",
@@ -11606,6 +11643,26 @@
    "also": []
   },
   {
+   "id": "a630c087db77",
+   "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
+   "url": "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-01T12:38:10.000Z",
+   "firstSeen": 1796140141467,
+   "summary": "Nearly a year after the disclosure of the critical React2Shell vulnerability, attackers are still abusing exposed Next.js servers in large-scale credential harvesting operations. A campaign dubbed React2Keys has stolen more than 50,000 credentials spanning AI services, cloud infrastructure, databases, payment…",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "Vulnerability"
+   ],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "eccf19335ba1",
    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
@@ -11941,6 +11998,37 @@
    ]
   },
   {
+   "id": "7d175d74bf74",
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-01T05:27:31.000Z",
+   "firstSeen": 1796140141467,
+   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "Google",
+    "Privacy"
+   ],
+   "score": 8,
+   "action": false,
+   "also": [
+    {
+     "id": "1d0ec5dcf309",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+     "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+     "published": "2026-12-01T16:10:33.000Z",
+     "firstSeen": 1796219150763,
+     "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely."
+    }
+   ]
+  },
+  {
    "id": "96d4eb0d3a04",
    "title": "Trojanized AI coding skills steal credentials and propagate malware",
    "url": "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html",
@@ -11984,187 +12072,6 @@
      "published": "2026-12-01T13:17:08.000Z",
      "firstSeen": 1796140141467,
      "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign."
-    }
-   ]
-  },
-  {
-   "id": "956f596b190e",
-   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-   "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-30T23:02:20.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e48c0ae79123",
-   "title": "How the midterms could change the federal market",
-   "url": "https://www.nextgov.com/policy/2026/11/how-midterms-could-change-federal-market/417467/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-11-30T22:54:00.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "COMMENTARY | Democrats' sweeping victories in the recent midterm elections might lead to greater scrutiny of federal contractors, a stronger focus on AI security and shifting defense spending priorities during the 120th Congress.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "cfab0a40b0ad",
-   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-30T22:09:52.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "0e5be7798eec",
-   "title": "HHS tests AI in FOIA processing, launches ‘radical transparency’ website",
-   "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-11-30T21:37:00.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "The department says its efforts are meant to create a more efficient and responsive FOIA program.",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "65fab8e002cb",
-   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-   "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-11-30T21:30:00.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Google",
-    "Privacy"
-   ],
-   "score": 11,
-   "action": false,
-   "also": [
-    {
-     "id": "7d175d74bf74",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-     "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-     "published": "2026-12-01T05:27:31.000Z",
-     "firstSeen": 1796140141467,
-     "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt…"
-    },
-    {
-     "id": "1d0ec5dcf309",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-     "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-     "published": "2026-12-01T16:10:33.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely."
-    }
-   ]
-  },
-  {
-   "id": "e05fed1e64bc",
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-11-30T21:17:40.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "e01965dd9b1f",
-   "title": "The College Board says SAT test taker data was breached with help from AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-11-30T20:32:52.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "297d91c04e01",
-   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-   "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-11-30T19:36:32.000Z",
-   "firstSeen": 1796081832462,
-   "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 11,
-   "action": false,
-   "also": [
-    {
-     "id": "a630c087db77",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
-     "url": "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
-     "published": "2026-12-01T12:38:10.000Z",
-     "firstSeen": 1796140141467,
-     "summary": "Nearly a year after the disclosure of the critical React2Shell vulnerability, attackers are still abusing exposed Next.js servers in large-scale credential harvesting operations. A campaign dubbed React2Keys has stolen more than 50,000 credentials spanning AI services, cloud infrastructure, databases, payment…"
     }
    ]
   },
