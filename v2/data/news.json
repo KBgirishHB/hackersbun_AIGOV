@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-31T15:38:56.159Z",
+ "generatedAt": "2026-12-31T21:48:12.282Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 914,
-  "relevant": 701,
-  "stories": 605,
-  "duplicatesMerged": 96
+  "fetched": 893,
+  "relevant": 687,
+  "stories": 590,
+  "duplicatesMerged": 97
  },
  "sources": [
   {
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1045
+   "ms": 887
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 49
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 75
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 517
+   "ms": 964
   },
   {
    "id": "algorithmwatch",
@@ -44,16 +45,16 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 993
+   "ms": 970
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 2,
-   "kept": 2,
-   "ms": 211
+   "items": 1,
+   "kept": 1,
+   "ms": 113
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 686
+   "ms": 675
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1546
+   "ms": 1608
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 433
+   "ms": 220
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 939
+   "ms": 609
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 6,
-   "ms": 267
+   "ms": 159
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 203
+   "ms": 80
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 499
+   "ms": 395
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 142
+   "ms": 376
   },
   {
    "id": "nextgov",
@@ -134,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 378
+   "ms": 473
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 358
+   "ms": 45
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 317
+   "ms": 72
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 78
+   "ms": 41
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 193
+   "ms": 261
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 197
+   "ms": 42
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 191
+   "ms": 42
   },
   {
    "id": "mittr-ai",
@@ -195,16 +196,15 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 240
+   "ms": 82
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": true,
-   "items": 40,
-   "kept": 3,
-   "ms": 769
+   "ok": false,
+   "error": "not an RSS/Atom feed",
+   "ms": 397
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 613
+   "ms": 616
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 307
+   "ms": 148
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 287
+   "ms": 58
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 9
+   "ms": 15
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 233
+   "ms": 52
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 405
+   "ms": 186
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 245
+   "ms": 45
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 178
+   "ms": 129
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 401
+   "ms": 151
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 112
+   "ms": 49
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 403
+   "ms": 432
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 179
+   "ms": 48
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 633
+   "ms": 689
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1236
+   "ms": 1172
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 254
+   "ms": 98
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 325
+   "ms": 55
   },
   {
    "id": "trailofbits",
@@ -356,8 +356,8 @@
    "url": "https://blog.trailofbits.com/feed/",
    "ok": true,
    "items": 20,
-   "kept": 5,
-   "ms": 392
+   "kept": 4,
+   "ms": 194
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 198
+   "ms": 165
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 220
+   "ms": 46
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 187
+   "ms": 67
   },
   {
    "id": "csa",
@@ -392,8 +392,8 @@
    "url": "https://cloudsecurityalliance.org/blog/feed/",
    "ok": true,
    "items": 20,
-   "kept": 18,
-   "ms": 399
+   "kept": 17,
+   "ms": 199
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 128
+   "ms": 114
   },
   {
    "id": "deepmind",
@@ -410,8 +410,8 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 14,
-   "ms": 154
+   "kept": 12,
+   "ms": 308
   },
   {
    "id": "huggingface",
@@ -419,11 +419,46 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 26,
-   "ms": 77
+   "kept": 27,
+   "ms": 106
   }
  ],
  "items": [
+  {
+   "id": "bdd2f43b4d76",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-31T20:56:54.000Z",
+   "firstSeen": 1798753692282,
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 13,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "4c6bae5d0853",
+   "title": "AI slop won’t win contracts",
+   "url": "https://fedscoop.com/ai-slop-wont-win-contracts/",
+   "source": "FedScoop",
+   "sourceId": "fedscoop",
+   "published": "2026-12-31T15:45:39.000Z",
+   "firstSeen": 1798753692282,
+   "summary": "Why AI literacy is now a core competency for government contractors.",
+   "topics": [
+    "governance"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": []
+  },
   {
    "id": "b7dc987f750d",
    "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
@@ -735,26 +770,6 @@
    "also": []
   },
   {
-   "id": "6c18938265f3",
-   "title": "Google says hacker accessed code from two AI models",
-   "url": "https://www.rapporteur.com/news/google-says-hacker-accessed-code-from-two-ai-models/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-12-30T09:51:28.000Z",
-   "firstSeen": 1798631017766,
-   "summary": "The breach has raised fears that hackers could exploit advanced AI capabilities by stripping away safety safeguards",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Google"
-   ],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
    "id": "8429fa14419c",
    "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
    "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
@@ -918,7 +933,7 @@
     "Vulnerability",
     "Anthropic"
    ],
-   "score": 40,
+   "score": 46,
    "action": true,
    "also": [
     {
@@ -952,6 +967,16 @@
      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models."
     },
     {
+     "id": "6c18938265f3",
+     "source": "Euractiv",
+     "sourceId": "euractiv",
+     "title": "Google says hacker accessed code from two AI models",
+     "url": "https://www.rapporteur.com/news/google-says-hacker-accessed-code-from-two-ai-models/",
+     "published": "2026-12-30T09:51:28.000Z",
+     "firstSeen": 1798631017766,
+     "summary": "The breach has raised fears that hackers could exploit advanced AI capabilities by stripping away safety safeguards"
+    },
+    {
      "id": "5f116fccf570",
      "source": "The Verge AI",
      "sourceId": "verge-ai",
@@ -970,6 +995,16 @@
      "published": "2026-12-31T08:51:31.000Z",
      "firstSeen": 1798731536159,
      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence…"
+    },
+    {
+     "id": "fe1bab3783a8",
+     "source": "BleepingComputer",
+     "sourceId": "bleeping",
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+     "published": "2026-12-31T16:14:11.000Z",
+     "firstSeen": 1798753692282,
+     "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models."
     }
    ]
   },
@@ -11385,338 +11420,27 @@
    "also": []
   },
   {
-   "id": "e87383beac2b",
-   "title": "A Tipping Point: Incident Response and This Moment in Cybersecurity",
-   "url": "https://unit42.paloaltonetworks.com/black-october/",
-   "source": "Unit 42",
-   "sourceId": "unit42",
-   "published": "2026-12-01T21:45:59.000Z",
+   "id": "01f666a048f7",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-01T21:59:05.000Z",
    "firstSeen": 1796219150763,
-   "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "195980d1b486",
-   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-   "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-   "source": "Unit 42",
-   "sourceId": "unit42",
-   "published": "2026-12-01T21:45:59.000Z",
-   "firstSeen": 1796374740245,
-   "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment.",
+   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits.",
    "topics": [
     "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "fbb718f2f407",
-   "title": "Canada Spots AI Threats to Government Networks",
-   "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-12-01T21:33:10.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f8cf4d05d334",
-   "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
-   "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-12-01T21:09:18.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "8018fdff7f34",
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-01T20:35:25.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6d7aefa3fe5f",
-   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-12-01T20:16:23.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1e5e4bb7c826",
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-01T19:59:41.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "UK"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6219aea750ce",
-   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "source": "Ars Technica AI",
-   "sourceId": "ars-ai",
-   "published": "2026-12-01T19:17:08.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-   "topics": [
-    "research"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "bdfcc228f32f",
-   "title": "Announcing the general availability of AWS Assurance",
-   "url": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
-   "source": "AWS Security Blog",
-   "sourceId": "aws-security",
-   "published": "2026-12-01T18:33:39.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Compliance teams are being asked to do more than ever. The number of regulatory frameworks they must satisfy keeps growing: SOC 2, PCI DSS, NIST 800-53, and increasingly AI-specific custom frameworks. Meanwhile, the infrastructure they must assess changes by the minute. Cloud environments are dynamic. Resources spin…",
-   "topics": [
-    "governance",
-    "regulation"
-   ],
-   "tags": [
-    "NIST"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ab16a71e8b16",
-   "title": "Answering your questions about Anthropic's lattice cryptography results",
-   "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
-   "source": "Trail of Bits",
-   "sourceId": "trailofbits",
-   "published": "2026-12-01T18:30:00.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5df7f32e21af",
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-01T18:07:57.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "65f0f1bcad04",
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-01T17:50:15.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3c50843e0ae2",
-   "title": "UK performers seek right to challenge unauthorized deepfakes of their likeness",
-   "url": "https://www.biometricupdate.com/202612/uk-performers-seek-right-to-challenge-unauthorized-deepfakes-of-their-likeness",
-   "source": "Biometric Update",
-   "sourceId": "biometric",
-   "published": "2026-12-01T17:25:52.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "More than 5,000 members of UK performing arts union Equity have signed an open letter urging the government to give people legal control over AI-generated replicas of their face or voice. Celebrities including Cate Blanchett, Kate Winslet, Judi Dench, and Ian McKellen have signed the letter to Culture Secretary Lisa…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes",
-    "UK"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "303cedc76955",
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-01T16:31:45.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network…",
-   "topics": [
     "security"
    ],
    "tags": [
     "Vulnerability",
-    "Anthropic",
-    "Google"
-   ],
-   "score": 8,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "2b919f0aa623",
-   "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
-   "url": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-12-01T16:15:00.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "For 90 days, the FBI will provide security actions organizations can take to defend against the moist advanced AI-driven cyber-attacks",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1d0ec5dcf309",
-   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-01T16:10:33.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Privacy",
-    "Google"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "691ed6a9f0cd",
-   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-01T15:40:23.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
     "AI agents",
     "OpenAI",
-    "Anthropic",
-    "Vulnerability"
+    "Anthropic"
    ],
-   "score": 17,
+   "score": 14,
    "action": false,
    "also": [
-    {
-     "id": "01f666a048f7",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-     "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-     "published": "2026-12-01T21:59:05.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits."
-    },
     {
      "id": "a87d6f9c3929",
      "source": "CSO Online",
