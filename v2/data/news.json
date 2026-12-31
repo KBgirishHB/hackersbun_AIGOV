@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-31T07:14:20.001Z",
+ "generatedAt": "2026-12-31T15:38:56.159Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 914,
-  "relevant": 722,
-  "stories": 623,
-  "duplicatesMerged": 99
+  "relevant": 701,
+  "stories": 605,
+  "duplicatesMerged": 96
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1012
+   "ms": 1045
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 63
+   "ms": 49
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 938
+   "ms": 517
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 1249
+   "ms": 993
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 2,
    "kept": 2,
-   "ms": 163
+   "ms": 211
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 929
+   "ms": 686
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1705
+   "ms": 1546
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 319
+   "ms": 433
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 860
+   "ms": 939
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 6,
-   "ms": 187
+   "ms": 267
   },
   {
    "id": "ncsc-uk",
@@ -106,8 +106,8 @@
    "url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
    "ok": true,
    "items": 20,
-   "kept": 4,
-   "ms": 622
+   "kept": 3,
+   "ms": 203
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 553
+   "ms": 499
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 116
+   "ms": 142
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 155
+   "ms": 378
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 169
+   "ms": 358
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 241
+   "ms": 317
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 261
+   "ms": 78
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 435
+   "ms": 193
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 339
+   "ms": 197
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 283
+   "ms": 191
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 281
+   "ms": 240
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 671
+   "ms": 769
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 616
+   "ms": 613
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 278
+   "ms": 307
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 195
+   "ms": 287
   },
   {
    "id": "wired-security",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 194
+   "ms": 233
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 337
+   "ms": 405
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 225
+   "ms": 245
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 116
+   "ms": 178
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 172
+   "ms": 401
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 119
+   "ms": 112
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 471
+   "ms": 403
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 119
+   "ms": 179
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 313
+   "ms": 633
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3077
+   "ms": 1236
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 89
+   "ms": 254
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 164
+   "ms": 325
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 5,
-   "ms": 315
+   "ms": 392
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 102
+   "ms": 198
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 91
+   "ms": 220
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 124
+   "ms": 187
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 18,
-   "ms": 386
+   "ms": 399
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 142
+   "ms": 128
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 14,
-   "ms": 199
+   "ms": 154
   },
   {
    "id": "huggingface",
@@ -420,10 +420,86 @@
    "ok": true,
    "items": 40,
    "kept": 26,
-   "ms": 108
+   "ms": 77
   }
  ],
  "items": [
+  {
+   "id": "b7dc987f750d",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-31T14:30:54.000Z",
+   "firstSeen": 1798731536159,
+   "summary": "analytics-andreypopov-getty-2264719422.jpg",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 18,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "152042fb9131",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-31T14:00:00.000Z",
+   "firstSeen": 1798731536159,
+   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 3,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "34fb93dc8331",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "sourceId": "therecord",
+   "published": "2026-12-31T11:00:00.000Z",
+   "firstSeen": 1798731536159,
+   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "34a30f687e59",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-31T10:47:21.000Z",
+   "firstSeen": 1798731536159,
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Anthropic",
+    "Google"
+   ],
+   "score": 23,
+   "action": true,
+   "also": []
+  },
   {
    "id": "5600b43067d8",
    "title": "Chicane: Open-source deception proxy for AI attackers",
@@ -531,9 +607,20 @@
     "security"
    ],
    "tags": [],
-   "score": 0,
+   "score": 7,
    "action": false,
-   "also": []
+   "also": [
+    {
+     "id": "ab7b02185f98",
+     "source": "SecurityWeek",
+     "sourceId": "securityweek",
+     "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+     "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+     "published": "2026-12-31T08:33:19.000Z",
+     "firstSeen": 1798731536159,
+     "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next."
+    }
+   ]
   },
   {
    "id": "9fee8a4d2b21",
@@ -587,26 +674,6 @@
    ],
    "tags": [],
    "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "5f116fccf570",
-   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-12-30T14:28:47.000Z",
-   "firstSeen": 1798658531406,
-   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Google"
-   ],
-   "score": 20,
    "action": false,
    "also": []
   },
@@ -848,9 +915,10 @@
    ],
    "tags": [
     "Google",
-    "Vulnerability"
+    "Vulnerability",
+    "Anthropic"
    ],
-   "score": 34,
+   "score": 40,
    "action": true,
    "also": [
     {
@@ -882,6 +950,26 @@
      "published": "2026-12-29T17:58:28.000Z",
      "firstSeen": 1798586676060,
      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models."
+    },
+    {
+     "id": "5f116fccf570",
+     "source": "The Verge AI",
+     "sourceId": "verge-ai",
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "published": "2026-12-30T14:28:47.000Z",
+     "firstSeen": 1798658531406,
+     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen…"
+    },
+    {
+     "id": "d2ebdb7b772f",
+     "source": "The Hacker News",
+     "sourceId": "thehackernews",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "published": "2026-12-31T08:51:31.000Z",
+     "firstSeen": 1798731536159,
+     "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence…"
     }
    ]
   },
@@ -10540,6 +10628,23 @@
    ]
   },
   {
+   "id": "762c9c906fad",
+   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+   "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-02T21:57:23.000Z",
+   "firstSeen": 1796315220653,
+   "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "9e541c0a40db",
    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
    "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
@@ -10999,6 +11104,25 @@
    "also": []
   },
   {
+   "id": "5333bee280fe",
+   "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-02T10:55:11.000Z",
+   "firstSeen": 1796219150763,
+   "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "989a3beae480",
    "title": "AI agents in penetration tests keep stumbling at the same spot",
    "url": "https://www.helpnetsecurity.com/2026/12/02/ai-agents-penetration-testing-review/",
@@ -11298,6 +11422,23 @@
    "also": []
   },
   {
+   "id": "fbb718f2f407",
+   "title": "Canada Spots AI Threats to Government Networks",
+   "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-01T21:33:10.000Z",
+   "firstSeen": 1796219150763,
+   "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "f8cf4d05d334",
    "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
    "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
@@ -11347,6 +11488,25 @@
    ],
    "tags": [],
    "score": 6,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "1e5e4bb7c826",
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-01T19:59:41.000Z",
+   "firstSeen": 1796219150763,
+   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools.",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "UK"
+   ],
+   "score": 14,
    "action": false,
    "also": []
   },
@@ -11405,6 +11565,26 @@
     "Anthropic"
    ],
    "score": 7,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "5df7f32e21af",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-01T18:07:57.000Z",
+   "firstSeen": 1796219150763,
+   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "USA"
+   ],
+   "score": 14,
    "action": false,
    "also": []
   },
@@ -11546,558 +11726,6 @@
      "published": "2026-12-02T11:51:46.000Z",
      "firstSeen": 1796219150763,
      "summary": "Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers’ API credentials through seemingly routine software updates. Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker Sandboxes remembers and enforces user…"
-    }
-   ]
-  },
-  {
-   "id": "cc89f6940107",
-   "title": "NVIDIA and Microsoft Develop New AI Risk Controls for Open-Weight Models",
-   "url": "https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-12-01T15:30:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "NVIDIA has launched a new open-source toolkit for assessing and managing risks in open-weight AI models",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "6a654abba4ea",
-   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-   "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-12-01T15:21:28.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "USA",
-    "China"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2c48bf8393fd",
-   "title": "Council eyes clarifying if EU copyright rules cover AI models trained abroad",
-   "url": "https://www.rapporteur.com/news/council-eyes-clarifying-if-eu-copyright-rules-cover-ai-models-trained-abroad/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-12-01T15:19:49.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Document lays out options for upcoming copyright reform",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "Copyright"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9520787ff5b0",
-   "title": "Anthropic research raises questions about security of post-quantum encryption",
-   "url": "https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/",
-   "source": "Nextgov/FCW",
-   "sourceId": "nextgov",
-   "published": "2026-12-01T15:13:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3e35ab866778",
-   "title": "Why the Service Desk Must Rethink Identity Verification",
-   "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-01T15:01:11.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Deepfakes"
-   ],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "caf620ab2f52",
-   "title": "Scaling Laws: Covering AI: How Journalists Contribute to Accountability",
-   "url": "https://www.lawfaremedia.org/article/scaling-laws--covering-ai--how-journalists-contribute-to-accountability",
-   "source": "Lawfare",
-   "sourceId": "lawfare",
-   "published": "2026-12-01T15:00:05.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Jared Perlo of NBC News and Rocket Drew of The Information join Kevin Frazier, Director of the AI Innovation and Law Program, for a conversation on covering frontier AI. The two have been on the AI beat for years and have served up more scoops than a Baskin-Robbins employee. Their work plays a pivotal role in making…",
-   "topics": [
-    "governance",
-    "regulation"
-   ],
-   "tags": [],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "aa9abf6ff548",
-   "title": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
-   "url": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-12-01T15:00:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Canada detects weeks of suspected AI-enabled intrusions, confirms export controls system breach",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 20,
-   "action": false,
-   "also": [
-    {
-     "id": "5df7f32e21af",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "Canada says AI-driven attack breached its export permit system",
-     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-     "published": "2026-12-01T18:07:57.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools."
-    },
-    {
-     "id": "fbb718f2f407",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "Canada Spots AI Threats to Government Networks",
-     "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-     "published": "2026-12-01T21:33:10.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries."
-    }
-   ]
-  },
-  {
-   "id": "8b7d2d08a543",
-   "title": "Huntress Managed ESPM discovers remote access tools across Windows endpoints",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-01T14:32:49.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Huntress has announced the availability of Managed Endpoint Security Posture Management (ESPM), expanding its Agentic Security Platform with end-to-end protection for endpoints. Built from the ground up, Managed ESPM empowers customers to proactively stop attacks like remote monitoring and management (RMM) abuse and…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 3,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "df1af1b0545f",
-   "title": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-01T13:43:57.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Traefik Labs introduced Distributed Intelligent Inference (DII), a reference architecture that governs the AI grid: the growing fleet of inference sites that agencies and enterprises build wherever they can secure power. DII gives every person and AI agent one endpoint and applies one policy to every request at every…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "0554407b817d",
-   "title": "Salesforce lets agencies train AI models within their own security boundaries",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-01T13:36:50.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Salesforce has launched Missionforce Foundry, a new sovereign platform from Missionforce that enables government, national security, and regulated organizations to build mission-ready applications and autonomous agents and to train and customize their own specialized models, including secure open weight models, using…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b66506c727bf",
-   "title": "Cobalt pairs AI scanning with expert validation between scheduled pentests",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-01T13:29:12.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Cobalt has launched Cobalt Continuous Pentest, available now in early access, with general availability planned for Q1 2027. The new offering delivers continuous offensive security testing for an organization’s most critical and frequently updated applications, with ongoing coverage between scheduled tests. It…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "0cb3784fee8e",
-   "title": "Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-01T13:20:03.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Spectro Cloud has announced PaletteAI Agent Launchpad for running and governing AI agents, including disconnected, air-gapped and sovereign environments. Agent Launchpad is available now in early preview. Agents are reaching production faster than the controls to govern them. An agent that calls tools, spends tokens…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "2854955ffd43",
-   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-   "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-12-01T13:17:08.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a630c087db77",
-   "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
-   "url": "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-12-01T12:38:10.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Nearly a year after the disclosure of the critical React2Shell vulnerability, attackers are still abusing exposed Next.js servers in large-scale credential harvesting operations. A campaign dubbed React2Keys has stolen more than 50,000 credentials spanning AI services, cloud infrastructure, databases, payment…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "eccf19335ba1",
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-01T12:36:27.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Supply chain"
-   ],
-   "score": 19,
-   "action": false,
-   "also": [
-    {
-     "id": "762c9c906fad",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-     "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-     "published": "2026-12-02T21:57:23.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games."
-    }
-   ]
-  },
-  {
-   "id": "cd516a2aa641",
-   "title": "A Three-Point Plan for AI Regulation",
-   "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-   "source": "Schneier on Security",
-   "sourceId": "schneier",
-   "published": "2026-12-01T12:02:04.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian. This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t presented a compelling plan around AI. This is important…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 11,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "03ccfe992410",
-   "title": "Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
-   "url": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
-   "source": "CSO Online",
-   "sourceId": "csoonline",
-   "published": "2026-12-01T11:38:08.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Anthropic has disclosed a quantum algorithm that challenges theoretical security assumptions behind two US post-quantum cryptography standards, though a newly formed group of cryptographers said the findings do not compromise either standard. Before Anthropic released its research, speculation had centered on whether…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "958fc33e2574",
-   "title": "AI ‘encryption-breaking’ discovery is not a threat, cryptographers say",
-   "url": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-12-01T11:32:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Despite speculation that widely used cryptographic standards had secretly been broken by an artificial intelligence model, papers published Monday showed a mathematical discovery that poses no immediate threat to existing cryptography.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "275af7585f4b",
-   "title": "Boomi Autopilot gives AI agents a live map of enterprise data flows",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-01T11:15:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Boomi has announced Boomi Autopilot, which uses AI agents to build, test, deploy, monitor, and secure integrations and automations. The agents work with the expanded Boomi Data Control Plane, which governs what data automated actions can use and supports human oversight. Boomi Autopilot automatically discovers…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4708be7f3b04",
-   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-   "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-12-01T11:11:46.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a37df82aeb8f",
-   "title": "GitHub Copilot brings multiple AI reviewers to the same code change",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-01T11:03:12.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "GitHub Copilot now gives the same code change to several AI reviewers, then combines their findings into one review. Each reviewer works independently, so one might catch a bug another misses. The company has updated its Lite and Balanced code review tiers and added a more thorough tier called Max. Separate runs of…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f2fe27791fd5",
-   "title": "CISA warns of hackers using AI tools to target federal agencies",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-01T10:47:28.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "USA",
-    "AI agents"
-   ],
-   "score": 17,
-   "action": false,
-   "also": [
-    {
-     "id": "dcad98de8420",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks",
-     "url": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
-     "published": "2026-12-01T13:51:20.000Z",
-     "firstSeen": 1796140141467,
-     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has joined other national cybersecurity agencies in advising organizations on how to defend themselves against attackers using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. “As of November 2026, CISA has observed…"
-    },
-    {
-     "id": "5333bee280fe",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-     "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-     "published": "2026-12-02T10:55:11.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement."
-    }
-   ]
-  },
-  {
-   "id": "db9049e00ca5",
-   "title": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
-   "url": "https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-12-01T10:30:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "The newly formed Cryptography Incident Review Group suggests existing post-quantum standards are safe for now",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 7,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "bec45395827c",
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "source": "MIT Technology Review AI",
-   "sourceId": "mittr-ai",
-   "published": "2026-12-01T10:25:16.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will…",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "Anthropic"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9ef23b51a288",
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-01T10:23:27.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "78efba995a03",
-   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
-   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-12-01T10:10:00.000Z",
-   "firstSeen": 1796140141467,
-   "summary": "British Prime Minister Andy Burnham told a parliamentary committee Monday that a cyberattack which hit the Department for Work and Pensions last week was enabled by artificial intelligence.",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "UK"
-   ],
-   "score": 17,
-   "action": false,
-   "also": [
-    {
-     "id": "1e5e4bb7c826",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "UK probes suspected AI-powered cyberattack on pensions department",
-     "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-     "published": "2026-12-01T19:59:41.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools."
     }
    ]
   },
