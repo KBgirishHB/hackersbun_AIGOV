@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2026-12-31T21:48:12.282Z",
+ "generatedAt": "2027-01-01T02:36:05.180Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
-  "fetched": 893,
-  "relevant": 687,
-  "stories": 590,
-  "duplicatesMerged": 97
+  "fetched": 913,
+  "relevant": 682,
+  "stories": 586,
+  "duplicatesMerged": 96
  },
  "sources": [
   {
@@ -18,16 +18,15 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 887
+   "ms": 1149
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": true,
-   "items": 20,
-   "kept": 3,
-   "ms": 75
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 61
   },
   {
    "id": "fli",
@@ -36,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 964
+   "ms": 563
   },
   {
    "id": "algorithmwatch",
@@ -45,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 970
+   "ms": 1098
   },
   {
    "id": "lawfare",
@@ -54,7 +53,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 113
+   "ms": 231
   },
   {
    "id": "euractiv",
@@ -63,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 675
+   "ms": 1093
   },
   {
    "id": "edpb",
@@ -72,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1608
+   "ms": 1719
   },
   {
    "id": "europarl",
@@ -81,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 220
+   "ms": 517
   },
   {
    "id": "cnil",
@@ -90,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 609
+   "ms": 1032
   },
   {
    "id": "nist",
@@ -99,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 6,
-   "ms": 159
+   "ms": 479
   },
   {
    "id": "ncsc-uk",
@@ -108,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 80
+   "ms": 220
   },
   {
    "id": "cisa",
@@ -117,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 395
+   "ms": 522
   },
   {
    "id": "fedscoop",
@@ -126,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 376
+   "ms": 125
   },
   {
    "id": "nextgov",
@@ -135,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 473
+   "ms": 362
   },
   {
    "id": "techcrunch-ai",
@@ -144,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 45
+   "ms": 315
   },
   {
    "id": "venturebeat-ai",
@@ -152,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 72
+   "ms": 103
   },
   {
    "id": "verge-ai",
@@ -161,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 41
+   "ms": 122
   },
   {
    "id": "ars-ai",
@@ -170,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 261
+   "ms": 222
   },
   {
    "id": "wired-ai",
@@ -179,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 42
+   "ms": 239
   },
   {
    "id": "guardian-ai",
@@ -187,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 42
+   "ms": 258
   },
   {
    "id": "mittr-ai",
@@ -196,15 +195,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 82
+   "ms": 293
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": false,
-   "error": "not an RSS/Atom feed",
-   "ms": 397
+   "ok": true,
+   "items": 40,
+   "kept": 4,
+   "ms": 686
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 616
+   "ms": 615
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 148
+   "ms": 380
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 58
+   "ms": 216
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 15
+   "ms": 18
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 52
+   "ms": 230
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 186
+   "ms": 352
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 45
+   "ms": 185
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 129
+   "ms": 395
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 151
+   "ms": 283
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 49
+   "ms": 183
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 432
+   "ms": 559
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 48
+   "ms": 131
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 689
+   "ms": 529
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1172
+   "ms": 3105
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 98
+   "ms": 139
   },
   {
    "id": "unit42",
@@ -348,7 +348,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 55
+   "ms": 214
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 194
+   "ms": 296
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 165
+   "ms": 181
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 46
+   "ms": 125
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 67
+   "ms": 166
   },
   {
    "id": "csa",
@@ -392,8 +392,8 @@
    "url": "https://cloudsecurityalliance.org/blog/feed/",
    "ok": true,
    "items": 20,
-   "kept": 17,
-   "ms": 199
+   "kept": 13,
+   "ms": 925
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 114
+   "ms": 128
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 12,
-   "ms": 308
+   "ms": 165
   },
   {
    "id": "huggingface",
@@ -419,11 +419,30 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 40,
-   "kept": 27,
-   "ms": 106
+   "kept": 26,
+   "ms": 123
   }
  ],
  "items": [
+  {
+   "id": "229a0b20ffc3",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2027-01-01T02:03:26.000Z",
+   "firstSeen": 1798770965180,
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things…",
+   "topics": [
+    "incidents"
+   ],
+   "tags": [
+    "Ransomware"
+   ],
+   "score": 18,
+   "action": false,
+   "also": []
+  },
   {
    "id": "bdd2f43b4d76",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -440,6 +459,26 @@
    "tags": [],
    "score": 13,
    "action": true,
+   "also": []
+  },
+  {
+   "id": "dc4b4a899ee7",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "source": "Microsoft Security Blog",
+   "sourceId": "msft-security",
+   "published": "2026-12-31T20:00:00.000Z",
+   "firstSeen": 1798770965180,
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs.",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability"
+   ],
+   "score": 9,
+   "action": false,
    "also": []
   },
   {
@@ -11066,6 +11105,28 @@
    "also": []
   },
   {
+   "id": "a87d6f9c3929",
+   "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
+   "url": "https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html",
+   "source": "CSO Online",
+   "sourceId": "csoonline",
+   "published": "2026-12-02T11:51:46.000Z",
+   "firstSeen": 1796219150763,
+   "summary": "Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers’ API credentials through seemingly routine software updates. Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker Sandboxes remembers and enforces user…",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "score": 11,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "2804ffc2b45f",
    "title": "AWS Greenlight uses math to stop AI agents from breaking company rules",
    "url": "https://www.helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service/",
@@ -11304,154 +11365,6 @@
    "score": 10,
    "action": false,
    "also": []
-  },
-  {
-   "id": "30fc46c73672",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-12-02T00:00:00.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "OpenAI"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a15873d92566",
-   "title": "Financial regulators defend cyber practices as AI attacks escalate",
-   "url": "https://fedscoop.com/federal-financial-regulators-cybersecurity-ai-threats/",
-   "source": "FedScoop",
-   "sourceId": "fedscoop",
-   "published": "2026-12-01T23:08:41.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Leaders from the OCC, Fed, NCUA and FDIC told House Financial Services lawmakers that they are being “vigilant” against cyber threats following the breach of a Treasury system.",
-   "topics": [
-    "regulation",
-    "security",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 18,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "dec236adab4a",
-   "title": "Securing AI: Analysis of the Complete Security Stack with Governance and Controls",
-   "url": "https://cloudsecurityalliance.org/articles/securing-ai-analysis-of-the-complete-security-stack-with-governance-and-controls",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-12-01T22:35:39.000Z",
-   "firstSeen": 1797397890798,
-   "summary": "As organizations accelerate AI adoption, securing AI requires more than governance policies or model guardrails. This guide explores how security leaders can build a defense-in-depth strategy that addresses AI across governance, identity, data security, secure development, runtime monitoring, and incident response…",
-   "topics": [
-    "security",
-    "governance"
-   ],
-   "tags": [],
-   "score": 25,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "56aa91529d57",
-   "title": "Scanning AI Assets: Catching What SCA and SAST Might Miss",
-   "url": "https://cloudsecurityalliance.org/articles/scanning-ai-assets-catching-what-sca-and-sast-might-miss",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-12-01T22:35:17.000Z",
-   "firstSeen": 1797541512649,
-   "summary": "Your standard application security tools are designed to protect your software pipeline by checking third-party components for known vulnerabilities (via SCA), analyzing source code for security flaws (via SAST), and scanning for accidentally exposed credentials (using secret scanners).But if a developer drops a…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "0ed610fdf7ec",
-   "title": "Threat actors use AI-assisted framework to target Linux systems",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-   "source": "Microsoft Security Blog",
-   "sourceId": "msft-security",
-   "published": "2026-12-01T22:34:57.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [],
-   "score": 15,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "189612af98c5",
-   "title": "Defending at Machine Speed Against AI-Driven Cyberattacks",
-   "url": "https://cloudsecurityalliance.org/articles/defending-at-machine-speed-against-ai-driven-cyberattacks",
-   "source": "Cloud Security Alliance",
-   "sourceId": "csa",
-   "published": "2026-12-01T22:16:05.000Z",
-   "firstSeen": 1796406699979,
-   "summary": "The third wave of AI-driven security threats has arrived with the rise of Agentic Offensive Frameworks (AOFs). These systems allow attackers to carry out entire cyberattack campaigns at machine speed. They require little human involvement and are relatively inexpensive to use. Detecting attacks faster is no longer…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 16,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "01f666a048f7",
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-01T21:59:05.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "AI agents",
-    "OpenAI",
-    "Anthropic"
-   ],
-   "score": 14,
-   "action": false,
-   "also": [
-    {
-     "id": "a87d6f9c3929",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
-     "url": "https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html",
-     "published": "2026-12-02T11:51:46.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers’ API credentials through seemingly routine software updates. Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker Sandboxes remembers and enforces user…"
-    }
-   ]
   },
   {
    "id": "642d62af5cd7",
