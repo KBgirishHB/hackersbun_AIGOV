@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2027-01-01T02:36:05.180Z",
+ "generatedAt": "2027-01-01T10:09:30.655Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 913,
-  "relevant": 682,
-  "stories": 586,
-  "duplicatesMerged": 96
+  "sourcesOk": 44,
+  "fetched": 933,
+  "relevant": 678,
+  "stories": 584,
+  "duplicatesMerged": 94
  },
  "sources": [
   {
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1149
+   "ms": 955
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 61
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 74
   },
   {
    "id": "fli",
@@ -35,7 +36,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 563
+   "ms": 599
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +45,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 1098
+   "ms": 1307
   },
   {
    "id": "lawfare",
@@ -53,7 +54,7 @@
    "ok": true,
    "items": 1,
    "kept": 1,
-   "ms": 231
+   "ms": 207
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1093
+   "ms": 1308
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 1719
+   "ms": 2297
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 517
+   "ms": 928
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1032
+   "ms": 1310
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 6,
-   "ms": 479
+   "ms": 764
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 220
+   "ms": 354
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 522
+   "ms": 382
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 125
+   "ms": 373
   },
   {
    "id": "nextgov",
@@ -134,7 +135,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 362
+   "ms": 814
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 315
+   "ms": 43
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 103
+   "ms": 314
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 122
+   "ms": 30
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 222
+   "ms": 252
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 239
+   "ms": 40
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 258
+   "ms": 38
   },
   {
    "id": "mittr-ai",
@@ -195,7 +196,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 293
+   "ms": 64
   },
   {
    "id": "register-ai",
@@ -204,7 +205,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 686
+   "ms": 429
   },
   {
    "id": "biometric",
@@ -213,7 +214,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 615
+   "ms": 701
   },
   {
    "id": "krebs",
@@ -222,7 +223,7 @@
    "ok": true,
    "items": 10,
    "kept": 6,
-   "ms": 380
+   "ms": 98
   },
   {
    "id": "securityweek",
@@ -231,7 +232,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 216
+   "ms": 58
   },
   {
    "id": "wired-security",
@@ -240,7 +241,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 18
+   "ms": 11
   },
   {
    "id": "csoonline",
@@ -249,7 +250,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 230
+   "ms": 68
   },
   {
    "id": "infosecmag",
@@ -258,7 +259,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 352
+   "ms": 199
   },
   {
    "id": "helpnet",
@@ -267,7 +268,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 185
+   "ms": 58
   },
   {
    "id": "therecord",
@@ -276,7 +277,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 395
+   "ms": 140
   },
   {
    "id": "thehackernews",
@@ -285,7 +286,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 283
+   "ms": 438
   },
   {
    "id": "bleeping",
@@ -294,7 +295,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 183
+   "ms": 49
   },
   {
    "id": "darkreading",
@@ -303,7 +304,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 559
+   "ms": 472
   },
   {
    "id": "schneier",
@@ -312,7 +313,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 131
+   "ms": 49
   },
   {
    "id": "google-security",
@@ -321,7 +322,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 529
+   "ms": 484
   },
   {
    "id": "msft-security",
@@ -330,7 +331,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3105
+   "ms": 1113
   },
   {
    "id": "aws-security",
@@ -339,7 +340,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 139
+   "ms": 84
   },
   {
    "id": "unit42",
@@ -348,7 +349,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 214
+   "ms": 101
   },
   {
    "id": "trailofbits",
@@ -357,7 +358,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 296
+   "ms": 229
   },
   {
    "id": "embracethered",
@@ -366,7 +367,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 181
+   "ms": 56
   },
   {
    "id": "owasp-genai",
@@ -375,7 +376,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 125
+   "ms": 59
   },
   {
    "id": "willison-pi",
@@ -384,7 +385,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 166
+   "ms": 80
   },
   {
    "id": "csa",
@@ -393,7 +394,7 @@
    "ok": true,
    "items": 20,
    "kept": 13,
-   "ms": 925
+   "ms": 200
   },
   {
    "id": "openai",
@@ -402,7 +403,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 128
+   "ms": 84
   },
   {
    "id": "deepmind",
@@ -411,7 +412,7 @@
    "ok": true,
    "items": 40,
    "kept": 12,
-   "ms": 165
+   "ms": 132
   },
   {
    "id": "huggingface",
@@ -420,10 +421,27 @@
    "ok": true,
    "items": 40,
    "kept": 26,
-   "ms": 123
+   "ms": 141
   }
  ],
  "items": [
+  {
+   "id": "47c895d2ac4d",
+   "title": "Becoming an AI Hacker and Breaking the Frontier",
+   "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/",
+   "source": "Embrace The Red",
+   "sourceId": "embracethered",
+   "published": "2027-01-01T02:22:22.000Z",
+   "firstSeen": 1798798170655,
+   "summary": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at Prompt2Pwn in Oakland on November 20 and 21, 2026, alongside the live hacking and…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 9,
+   "action": false,
+   "also": []
+  },
   {
    "id": "229a0b20ffc3",
    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
@@ -10808,6 +10826,24 @@
    "also": []
   },
   {
+   "id": "b1f32f763bd9",
+   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2026-12-02T19:30:57.000Z",
+   "firstSeen": 1796315220653,
+   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells.",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [],
+   "score": 14,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "f908999d1dfd",
    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
@@ -11219,6 +11255,37 @@
    "also": []
   },
   {
+   "id": "fb20dc88b35c",
+   "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+   "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-02T10:47:13.000Z",
+   "firstSeen": 1796219150763,
+   "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI).",
+   "topics": [
+    "security"
+   ],
+   "tags": [
+    "OpenAI",
+    "UK"
+   ],
+   "score": 19,
+   "action": false,
+   "also": [
+    {
+     "id": "b2797a496fda",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
+     "url": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
+     "published": "2026-12-02T12:31:17.000Z",
+     "firstSeen": 1796219150763,
+     "summary": "Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra – two general-purpose large language models – solved the range in every completed run, while the older…"
+    }
+   ]
+  },
+  {
    "id": "989a3beae480",
    "title": "AI agents in penetration tests keep stumbling at the same spot",
    "url": "https://www.helpnetsecurity.com/2026/12/02/ai-agents-penetration-testing-review/",
@@ -11253,116 +11320,6 @@
     "UK"
    ],
    "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "c8bc267be867",
-   "title": "UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities",
-   "url": "https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-12-02T09:45:00.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "AI Security Institute test results for GPT-6 Astra should be a wake-up call for security teams, says NCSC",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "UK",
-    "OpenAI"
-   ],
-   "score": 22,
-   "action": false,
-   "also": [
-    {
-     "id": "fb20dc88b35c",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-     "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-     "published": "2026-12-02T10:47:13.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI)."
-    },
-    {
-     "id": "b2797a496fda",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
-     "url": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
-     "published": "2026-12-02T12:31:17.000Z",
-     "firstSeen": 1796219150763,
-     "summary": "Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra – two general-purpose large language models – solved the range in every completed run, while the older…"
-    }
-   ]
-  },
-  {
-   "id": "35b4d9e496cc",
-   "title": "If you can’t patch a medical device, change everything around it",
-   "url": "https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-02T06:30:11.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records. He looks back at his 2008…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Phishing"
-   ],
-   "score": 3,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "76e39d256109",
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-02T06:22:12.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer…",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 17,
-   "action": false,
-   "also": [
-    {
-     "id": "b1f32f763bd9",
-     "source": "BleepingComputer",
-     "sourceId": "bleeping",
-     "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-     "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-     "published": "2026-12-02T19:30:57.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells."
-    }
-   ]
-  },
-  {
-   "id": "a80eb845b4bc",
-   "title": "AI ‘nudifier’ ban tests EU enforcers",
-   "url": "https://www.rapporteur.com/news/ai-nudifier-ban-puts-eu-enforcers-to-test/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-12-02T03:00:15.000Z",
-   "firstSeen": 1796219150763,
-   "summary": "The ban follows a year of outrage over AI-generated sexualised deepfakes",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "Deepfakes"
-   ],
-   "score": 10,
    "action": false,
    "also": []
   },
@@ -12316,26 +12273,6 @@
     "AI agents"
    ],
    "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "ceb72517342c",
-   "title": "From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)",
-   "url": "https://embracethered.com/blog/posts/2026/from-select-to-sysadmin-sql-copilot-bluehat-asia/",
-   "source": "Embrace The Red",
-   "sourceId": "embracethered",
-   "published": "2026-09-30T21:00:40.000Z",
-   "firstSeen": 1792728350456,
-   "summary": "Two weeks back I presented at BlueHat Asia 2026 about my research on Microsoft’s Copilot in SSMS, the SQL Server Management Studio. This post is a write up about the talk, which covered CVE-2026-65669, a SQL Server Elevation of Privilege Vulnerability rated critical by Microsoft. So, make sure your installations are…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Vulnerability",
-    "Microsoft"
-   ],
-   "score": 12,
    "action": false,
    "also": []
   },
