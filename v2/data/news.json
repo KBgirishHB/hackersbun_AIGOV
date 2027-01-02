@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2027-01-02T05:51:05.362Z",
+ "generatedAt": "2027-01-02T13:28:26.926Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 43,
-  "fetched": 912,
-  "relevant": 652,
-  "stories": 560,
-  "duplicatesMerged": 92
+  "sourcesOk": 42,
+  "fetched": 882,
+  "relevant": 640,
+  "stories": 552,
+  "duplicatesMerged": 88
  },
  "sources": [
   {
@@ -18,15 +18,16 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1312
+   "ms": 913
   },
   {
    "id": "aiact-newsletter",
    "name": "EU AI Act Newsletter",
    "url": "https://artificialintelligenceact.substack.com/feed",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 104
+   "ok": true,
+   "items": 20,
+   "kept": 3,
+   "ms": 70
   },
   {
    "id": "fli",
@@ -35,16 +36,15 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 623
+   "ms": 464
   },
   {
    "id": "algorithmwatch",
    "name": "AlgorithmWatch",
    "url": "https://algorithmwatch.org/en/feed/",
-   "ok": true,
-   "items": 10,
-   "kept": 3,
-   "ms": 1235
+   "ok": false,
+   "error": "ETIMEDOUT",
+   "ms": 445
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 0,
    "kept": 0,
-   "ms": 189
+   "ms": 93
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1374
+   "ms": 459
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 2303
+   "ms": 835
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 544
+   "ms": 86
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1126
+   "ms": 385
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 487
+   "ms": 367
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 678
+   "ms": 46
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 594
+   "ms": 303
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 583
+   "ms": 29
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 381
+   "ms": 64
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 97
+   "ms": 29
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 169
+   "ms": 29
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 117
+   "ms": 21
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 439
+   "ms": 88
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 87
+   "ms": 17
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 218
+   "ms": 18
   },
   {
    "id": "mittr-ai",
@@ -195,16 +195,15 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 148
+   "ms": 23
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": true,
-   "items": 40,
-   "kept": 3,
-   "ms": 1138
+   "ok": false,
+   "error": "HTTP 403",
+   "ms": 130
   },
   {
    "id": "biometric",
@@ -213,7 +212,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 777
+   "ms": 373
   },
   {
    "id": "krebs",
@@ -222,7 +221,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 191
+   "ms": 29
   },
   {
    "id": "securityweek",
@@ -231,7 +230,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 243
+   "ms": 34
   },
   {
    "id": "wired-security",
@@ -240,7 +239,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 8
+   "ms": 11
   },
   {
    "id": "csoonline",
@@ -249,7 +248,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 110
+   "ms": 28
   },
   {
    "id": "infosecmag",
@@ -258,7 +257,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 231
+   "ms": 103
   },
   {
    "id": "helpnet",
@@ -267,7 +266,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 108
+   "ms": 23
   },
   {
    "id": "therecord",
@@ -276,7 +275,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 263
+   "ms": 43
   },
   {
    "id": "thehackernews",
@@ -285,7 +284,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 317
+   "ms": 94
   },
   {
    "id": "bleeping",
@@ -294,7 +293,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 295
+   "ms": 31
   },
   {
    "id": "darkreading",
@@ -303,7 +302,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 891
+   "ms": 663
   },
   {
    "id": "schneier",
@@ -312,7 +311,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 231
+   "ms": 15
   },
   {
    "id": "google-security",
@@ -321,7 +320,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 561
+   "ms": 372
   },
   {
    "id": "msft-security",
@@ -330,7 +329,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1110
+   "ms": 3050
   },
   {
    "id": "aws-security",
@@ -339,7 +338,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 165
+   "ms": 30
   },
   {
    "id": "unit42",
@@ -348,7 +347,7 @@
    "ok": true,
    "items": 15,
    "kept": 14,
-   "ms": 84
+   "ms": 29
   },
   {
    "id": "trailofbits",
@@ -357,7 +356,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 334
+   "ms": 147
   },
   {
    "id": "embracethered",
@@ -366,7 +365,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 194
+   "ms": 86
   },
   {
    "id": "owasp-genai",
@@ -375,7 +374,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 98
+   "ms": 18
   },
   {
    "id": "willison-pi",
@@ -384,7 +383,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 677
+   "ms": 67
   },
   {
    "id": "csa",
@@ -393,7 +392,7 @@
    "ok": true,
    "items": 20,
    "kept": 13,
-   "ms": 364
+   "ms": 295
   },
   {
    "id": "openai",
@@ -402,7 +401,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 188
+   "ms": 95
   },
   {
    "id": "deepmind",
@@ -411,7 +410,7 @@
    "ok": true,
    "items": 40,
    "kept": 12,
-   "ms": 127
+   "ms": 91
   },
   {
    "id": "huggingface",
@@ -420,7 +419,7 @@
    "ok": true,
    "items": 40,
    "kept": 25,
-   "ms": 160
+   "ms": 30
   }
  ],
  "items": [
@@ -10605,6 +10604,34 @@
    "also": []
   },
   {
+   "id": "a75d68594d79",
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "source": "SecurityWeek",
+   "sourceId": "securityweek",
+   "published": "2026-12-03T13:51:00.000Z",
+   "firstSeen": 1796315220653,
+   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 8,
+   "action": false,
+   "also": [
+    {
+     "id": "1fa0becf170a",
+     "source": "Dark Reading",
+     "sourceId": "darkreading",
+     "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+     "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+     "published": "2026-12-04T14:14:58.000Z",
+     "firstSeen": 1796406699979,
+     "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
+    }
+   ]
+  },
+  {
    "id": "9ce4871c9495",
    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
@@ -10634,223 +10661,6 @@
      "published": "2026-12-04T14:10:00.000Z",
      "firstSeen": 1796406699979,
      "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’"
-    }
-   ]
-  },
-  {
-   "id": "0e1b7ba2a4f6",
-   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-03T12:34:55.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Phishing"
-   ],
-   "score": 12,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "7e2404496cbc",
-   "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-   "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-   "source": "WIRED Security",
-   "sourceId": "wired-security",
-   "published": "2026-12-03T12:00:00.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "Microsoft"
-   ],
-   "score": 9,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "8a1f833885c3",
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "published": "2026-12-03T12:00:00.000Z",
-   "firstSeen": 1796374740245,
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "315a3e1905fc",
-   "title": "Meta faces EU scrutiny over scam ads on Facebook and Instagram",
-   "url": "https://www.rapporteur.com/news/meta-faces-eu-scrutiny-over-scam-ads-on-facebook-and-instagram/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-12-03T11:00:08.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Commission also warns tech giant is failing to tackle AI-driven fakes",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [
-    "Meta"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "1b6ed58a3210",
-   "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
-   "url": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/",
-   "source": "Infosecurity Magazine",
-   "sourceId": "infosecmag",
-   "published": "2026-12-03T10:45:00.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f4fb2f3d2dce",
-   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-12-03T09:00:00.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "906b2dfb05b9",
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-03T08:56:46.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our…",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 21,
-   "action": false,
-   "also": [
-    {
-     "id": "388fdddf7e82",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "Perplexity caught an AI attacker casing its cloud",
-     "url": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
-     "published": "2026-12-03T09:48:38.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "Perplexity says it has contained an autonomous AI-powered attacker that spent nearly two weeks probing its infrastructure for cloud and AI service credentials, including access to Amazon Bedrock. The campaign, which reportedly ran from October 24 to November 8, peaked on November 2, when the attacker fired…"
-    },
-    {
-     "id": "6323f7bf3a1a",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "AI agent that failed to breach Perplexity compromised two other companies",
-     "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
-     "published": "2026-12-03T10:42:54.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "An autonomous AI agent spent two weeks trying to pull cloud credentials out of Perplexity’s infrastructure to reach Amazon Bedrock models, and got much further at two other companies it went after. The attacker wanted access to Amazon Bedrock, the AWS service that offers frontier AI models from several providers…"
-    }
-   ]
-  },
-  {
-   "id": "1e609ff69e57",
-   "title": "Akeyless traces exposed credentials to the systems they put at risk",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
-   "source": "Help Net Security",
-   "sourceId": "helpnet",
-   "published": "2026-12-03T08:35:28.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Akeyless has announced the general availability of Akeyless Identity & Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data, while AI-powered…",
-   "topics": [
-    "incidents"
-   ],
-   "tags": [],
-   "score": 5,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "b755837947d3",
-   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-03T07:03:36.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 14,
-   "action": false,
-   "also": [
-    {
-     "id": "fbf8a706e396",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
-     "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
-     "published": "2026-12-03T10:55:49.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "The US National Security Agency has told owners, operators and vendors of national security systems to “immediately accelerate” their move to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies that affect some cryptographic systems in use today. The agency said delaying…"
-    },
-    {
-     "id": "a75d68594d79",
-     "source": "SecurityWeek",
-     "sourceId": "securityweek",
-     "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-     "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-     "published": "2026-12-03T13:51:00.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption."
-    },
-    {
-     "id": "1fa0becf170a",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-     "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-     "published": "2026-12-04T14:14:58.000Z",
-     "firstSeen": 1796406699979,
-     "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
     }
    ]
   },
