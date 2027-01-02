@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2027-01-01T18:26:59.943Z",
+ "generatedAt": "2027-01-02T00:00:18.714Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
   "sourcesOk": 43,
   "fetched": 912,
-  "relevant": 657,
-  "stories": 564,
-  "duplicatesMerged": 93
+  "relevant": 652,
+  "stories": 560,
+  "duplicatesMerged": 92
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 1291
+   "ms": 1294
   },
   {
    "id": "aiact-newsletter",
@@ -26,7 +26,7 @@
    "url": "https://artificialintelligenceact.substack.com/feed",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 119
+   "ms": 87
   },
   {
    "id": "fli",
@@ -35,7 +35,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 594
+   "ms": 549
   },
   {
    "id": "algorithmwatch",
@@ -44,7 +44,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 1233
+   "ms": 1219
   },
   {
    "id": "lawfare",
@@ -53,7 +53,7 @@
    "ok": true,
    "items": 0,
    "kept": 0,
-   "ms": 315
+   "ms": 346
   },
   {
    "id": "euractiv",
@@ -62,7 +62,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 1228
+   "ms": 1210
   },
   {
    "id": "edpb",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 2043
+   "ms": 1942
   },
   {
    "id": "europarl",
@@ -80,7 +80,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 648
+   "ms": 565
   },
   {
    "id": "cnil",
@@ -89,7 +89,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 1106
+   "ms": 1120
   },
   {
    "id": "nist",
@@ -98,7 +98,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 444
+   "ms": 290
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +107,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 173
+   "ms": 150
   },
   {
    "id": "cisa",
@@ -116,7 +116,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 564
+   "ms": 625
   },
   {
    "id": "fedscoop",
@@ -125,7 +125,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 102
+   "ms": 589
   },
   {
    "id": "nextgov",
@@ -134,7 +134,7 @@
    "ok": true,
    "items": 24,
    "kept": 24,
-   "ms": 472
+   "ms": 582
   },
   {
    "id": "techcrunch-ai",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 364
+   "ms": 81
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +151,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 294
+   "ms": 82
   },
   {
    "id": "verge-ai",
@@ -160,7 +160,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 146
+   "ms": 105
   },
   {
    "id": "ars-ai",
@@ -169,7 +169,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 254
+   "ms": 238
   },
   {
    "id": "wired-ai",
@@ -178,7 +178,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 226
+   "ms": 189
   },
   {
    "id": "guardian-ai",
@@ -186,7 +186,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 238
+   "ms": 210
   },
   {
    "id": "mittr-ai",
@@ -195,7 +195,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 309
+   "ms": 211
   },
   {
    "id": "register-ai",
@@ -204,7 +204,7 @@
    "ok": true,
    "items": 40,
    "kept": 4,
-   "ms": 765
+   "ms": 670
   },
   {
    "id": "biometric",
@@ -213,7 +213,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 622
+   "ms": 656
   },
   {
    "id": "krebs",
@@ -222,7 +222,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 321
+   "ms": 346
   },
   {
    "id": "securityweek",
@@ -231,7 +231,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 307
+   "ms": 270
   },
   {
    "id": "wired-security",
@@ -240,7 +240,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 18
+   "ms": 15
   },
   {
    "id": "csoonline",
@@ -249,7 +249,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 330
+   "ms": 258
   },
   {
    "id": "infosecmag",
@@ -258,7 +258,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 404
+   "ms": 382
   },
   {
    "id": "helpnet",
@@ -267,7 +267,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 284
+   "ms": 249
   },
   {
    "id": "therecord",
@@ -276,7 +276,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 168
+   "ms": 184
   },
   {
    "id": "thehackernews",
@@ -285,7 +285,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 261
+   "ms": 237
   },
   {
    "id": "bleeping",
@@ -294,7 +294,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 68
+   "ms": 139
   },
   {
    "id": "darkreading",
@@ -303,7 +303,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 432
+   "ms": 184
   },
   {
    "id": "schneier",
@@ -312,7 +312,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 68
+   "ms": 67
   },
   {
    "id": "google-security",
@@ -321,7 +321,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 518
+   "ms": 329
   },
   {
    "id": "msft-security",
@@ -330,7 +330,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3114
+   "ms": 3168
   },
   {
    "id": "aws-security",
@@ -339,7 +339,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 205
+   "ms": 84
   },
   {
    "id": "unit42",
@@ -347,8 +347,8 @@
    "url": "https://unit42.paloaltonetworks.com/feed/",
    "ok": true,
    "items": 15,
-   "kept": 15,
-   "ms": 147
+   "kept": 14,
+   "ms": 80
   },
   {
    "id": "trailofbits",
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 299
+   "ms": 300
   },
   {
    "id": "embracethered",
@@ -366,7 +366,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 193
+   "ms": 255
   },
   {
    "id": "owasp-genai",
@@ -375,7 +375,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 172
+   "ms": 118
   },
   {
    "id": "willison-pi",
@@ -384,7 +384,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 542
+   "ms": 127
   },
   {
    "id": "csa",
@@ -393,7 +393,7 @@
    "ok": true,
    "items": 20,
    "kept": 13,
-   "ms": 529
+   "ms": 504
   },
   {
    "id": "openai",
@@ -402,7 +402,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 159
+   "ms": 155
   },
   {
    "id": "deepmind",
@@ -411,7 +411,7 @@
    "ok": true,
    "items": 40,
    "kept": 12,
-   "ms": 183
+   "ms": 228
   },
   {
    "id": "huggingface",
@@ -420,10 +420,28 @@
    "ok": true,
    "items": 40,
    "kept": 25,
-   "ms": 118
+   "ms": 148
   }
  ],
  "items": [
+  {
+   "id": "9c239c73971f",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge AI",
+   "sourceId": "verge-ai",
+   "published": "2027-01-01T21:08:31.000Z",
+   "firstSeen": 1798848018714,
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [],
+   "score": 7,
+   "action": false,
+   "also": []
+  },
   {
    "id": "f6d5ac52f80e",
    "title": "Meet the new tech laws of 2027",
@@ -10731,6 +10749,47 @@
    "also": []
   },
   {
+   "id": "906b2dfb05b9",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2026-12-03T08:56:46.000Z",
+   "firstSeen": 1796315220653,
+   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our…",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "AI agents"
+   ],
+   "score": 21,
+   "action": false,
+   "also": [
+    {
+     "id": "388fdddf7e82",
+     "source": "CSO Online",
+     "sourceId": "csoonline",
+     "title": "Perplexity caught an AI attacker casing its cloud",
+     "url": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
+     "published": "2026-12-03T09:48:38.000Z",
+     "firstSeen": 1796315220653,
+     "summary": "Perplexity says it has contained an autonomous AI-powered attacker that spent nearly two weeks probing its infrastructure for cloud and AI service credentials, including access to Amazon Bedrock. The campaign, which reportedly ran from October 24 to November 8, peaked on November 2, when the attacker fired…"
+    },
+    {
+     "id": "6323f7bf3a1a",
+     "source": "Help Net Security",
+     "sourceId": "helpnet",
+     "title": "AI agent that failed to breach Perplexity compromised two other companies",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+     "published": "2026-12-03T10:42:54.000Z",
+     "firstSeen": 1796315220653,
+     "summary": "An autonomous AI agent spent two weeks trying to pull cloud credentials out of Perplexity’s infrastructure to reach Amazon Bedrock models, and got much further at two other companies it went after. The attacker wanted access to Amazon Bedrock, the AWS service that offers frontier AI models from several providers…"
+    }
+   ]
+  },
+  {
    "id": "1e609ff69e57",
    "title": "Akeyless traces exposed credentials to the systems they put at risk",
    "url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
@@ -10794,148 +10853,6 @@
      "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
     }
    ]
-  },
-  {
-   "id": "762c9c906fad",
-   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-   "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-12-02T21:57:23.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9e541c0a40db",
-   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-02T21:06:22.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 24,
-   "action": false,
-   "also": [
-    {
-     "id": "906b2dfb05b9",
-     "source": "The Hacker News",
-     "sourceId": "thehackernews",
-     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-     "published": "2026-12-03T08:56:46.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our…"
-    },
-    {
-     "id": "388fdddf7e82",
-     "source": "CSO Online",
-     "sourceId": "csoonline",
-     "title": "Perplexity caught an AI attacker casing its cloud",
-     "url": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
-     "published": "2026-12-03T09:48:38.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "Perplexity says it has contained an autonomous AI-powered attacker that spent nearly two weeks probing its infrastructure for cloud and AI service credentials, including access to Amazon Bedrock. The campaign, which reportedly ran from October 24 to November 8, peaked on November 2, when the attacker fired…"
-    },
-    {
-     "id": "6323f7bf3a1a",
-     "source": "Help Net Security",
-     "sourceId": "helpnet",
-     "title": "AI agent that failed to breach Perplexity compromised two other companies",
-     "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
-     "published": "2026-12-03T10:42:54.000Z",
-     "firstSeen": 1796315220653,
-     "summary": "An autonomous AI agent spent two weeks trying to pull cloud credentials out of Perplexity’s infrastructure to reach Amazon Bedrock models, and got much further at two other companies it went after. The attacker wanted access to Amazon Bedrock, the AWS service that offers frontier AI models from several providers…"
-    }
-   ]
-  },
-  {
-   "id": "f70494bd7b04",
-   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-   "source": "Dark Reading",
-   "sourceId": "darkreading",
-   "published": "2026-12-02T20:53:15.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "AI agents"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "40d0fd9e823a",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-12-02T20:46:53.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "USA"
-   ],
-   "score": 13,
-   "action": true,
-   "also": []
-  },
-  {
-   "id": "b1f32f763bd9",
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-02T19:30:57.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells.",
-   "topics": [
-    "incidents",
-    "security"
-   ],
-   "tags": [],
-   "score": 14,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "f908999d1dfd",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-12-02T19:29:16.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "topics": [
-    "security",
-    "incidents"
-   ],
-   "tags": [],
-   "score": 13,
-   "action": false,
-   "also": []
   },
   {
    "id": "642d62af5cd7",
