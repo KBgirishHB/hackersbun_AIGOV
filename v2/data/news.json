@@ -1,14 +1,14 @@
 {
  "version": 2,
- "generatedAt": "2027-01-02T13:28:26.926Z",
+ "generatedAt": "2027-01-02T19:04:02.155Z",
  "retainDays": 30,
  "stats": {
   "sources": 46,
-  "sourcesOk": 42,
-  "fetched": 882,
-  "relevant": 640,
-  "stories": 552,
-  "duplicatesMerged": 88
+  "sourcesOk": 44,
+  "fetched": 933,
+  "relevant": 632,
+  "stories": 546,
+  "duplicatesMerged": 86
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "items": 28,
    "kept": 3,
-   "ms": 913
+   "ms": 1115
   },
   {
    "id": "aiact-newsletter",
@@ -27,7 +27,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 70
+   "ms": 62
   },
   {
    "id": "fli",
@@ -36,24 +36,25 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 464
+   "ms": 646
   },
   {
    "id": "algorithmwatch",
    "name": "AlgorithmWatch",
    "url": "https://algorithmwatch.org/en/feed/",
-   "ok": false,
-   "error": "ETIMEDOUT",
-   "ms": 445
+   "ok": true,
+   "items": 10,
+   "kept": 3,
+   "ms": 1002
   },
   {
    "id": "lawfare",
    "name": "Lawfare",
    "url": "https://www.lawfaremedia.org/feeds/articles",
    "ok": true,
-   "items": 0,
-   "kept": 0,
-   "ms": 93
+   "items": 1,
+   "kept": 1,
+   "ms": 243
   },
   {
    "id": "euractiv",
@@ -62,7 +63,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 459
+   "ms": 640
   },
   {
    "id": "edpb",
@@ -71,7 +72,7 @@
    "ok": true,
    "items": 10,
    "kept": 7,
-   "ms": 835
+   "ms": 1290
   },
   {
    "id": "europarl",
@@ -80,7 +81,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 86
+   "ms": 293
   },
   {
    "id": "cnil",
@@ -89,7 +90,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 385
+   "ms": 576
   },
   {
    "id": "nist",
@@ -98,7 +99,7 @@
    "ok": true,
    "items": 40,
    "kept": 5,
-   "ms": 367
+   "ms": 78
   },
   {
    "id": "ncsc-uk",
@@ -107,7 +108,7 @@
    "ok": true,
    "items": 20,
    "kept": 3,
-   "ms": 46
+   "ms": 53
   },
   {
    "id": "cisa",
@@ -116,7 +117,7 @@
    "ok": true,
    "items": 30,
    "kept": 30,
-   "ms": 303
+   "ms": 306
   },
   {
    "id": "fedscoop",
@@ -125,7 +126,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 29
+   "ms": 300
   },
   {
    "id": "nextgov",
@@ -143,7 +144,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 29
+   "ms": 28
   },
   {
    "id": "venturebeat-ai",
@@ -151,7 +152,7 @@
    "url": "https://venturebeat.com/category/ai/feed/",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 29
+   "ms": 26
   },
   {
    "id": "verge-ai",
@@ -160,7 +161,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 21
+   "ms": 15
   },
   {
    "id": "ars-ai",
@@ -169,7 +170,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 88
+   "ms": 85
   },
   {
    "id": "wired-ai",
@@ -178,7 +179,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 17
+   "ms": 30
   },
   {
    "id": "guardian-ai",
@@ -186,7 +187,7 @@
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 18
+   "ms": 14
   },
   {
    "id": "mittr-ai",
@@ -195,15 +196,16 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 23
+   "ms": 31
   },
   {
    "id": "register-ai",
    "name": "The Register AI/ML",
    "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 130
+   "ok": true,
+   "items": 40,
+   "kept": 3,
+   "ms": 274
   },
   {
    "id": "biometric",
@@ -212,7 +214,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 373
+   "ms": 365
   },
   {
    "id": "krebs",
@@ -221,7 +223,7 @@
    "ok": true,
    "items": 10,
    "kept": 5,
-   "ms": 29
+   "ms": 27
   },
   {
    "id": "securityweek",
@@ -230,7 +232,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 34
+   "ms": 53
   },
   {
    "id": "wired-security",
@@ -239,7 +241,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 11
+   "ms": 9
   },
   {
    "id": "csoonline",
@@ -248,7 +250,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 28
+   "ms": 30
   },
   {
    "id": "infosecmag",
@@ -257,7 +259,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 103
+   "ms": 109
   },
   {
    "id": "helpnet",
@@ -266,7 +268,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 23
+   "ms": 15
   },
   {
    "id": "therecord",
@@ -275,7 +277,7 @@
    "ok": true,
    "items": 5,
    "kept": 5,
-   "ms": 43
+   "ms": 45
   },
   {
    "id": "thehackernews",
@@ -284,7 +286,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 94
+   "ms": 268
   },
   {
    "id": "bleeping",
@@ -293,7 +295,7 @@
    "ok": true,
    "items": 15,
    "kept": 15,
-   "ms": 31
+   "ms": 45
   },
   {
    "id": "darkreading",
@@ -302,7 +304,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 663
+   "ms": 1682
   },
   {
    "id": "schneier",
@@ -320,7 +322,7 @@
    "ok": true,
    "items": 25,
    "kept": 0,
-   "ms": 372
+   "ms": 353
   },
   {
    "id": "msft-security",
@@ -329,7 +331,7 @@
    "ok": true,
    "items": 10,
    "kept": 10,
-   "ms": 3050
+   "ms": 3069
   },
   {
    "id": "aws-security",
@@ -338,7 +340,7 @@
    "ok": true,
    "items": 20,
    "kept": 20,
-   "ms": 30
+   "ms": 62
   },
   {
    "id": "unit42",
@@ -347,7 +349,7 @@
    "ok": true,
    "items": 15,
    "kept": 14,
-   "ms": 29
+   "ms": 51
   },
   {
    "id": "trailofbits",
@@ -356,7 +358,7 @@
    "ok": true,
    "items": 20,
    "kept": 4,
-   "ms": 147
+   "ms": 191
   },
   {
    "id": "embracethered",
@@ -365,7 +367,7 @@
    "ok": true,
    "items": 40,
    "kept": 3,
-   "ms": 86
+   "ms": 41
   },
   {
    "id": "owasp-genai",
@@ -374,7 +376,7 @@
    "ok": true,
    "items": 10,
    "kept": 3,
-   "ms": 18
+   "ms": 20
   },
   {
    "id": "willison-pi",
@@ -383,7 +385,7 @@
    "ok": true,
    "items": 30,
    "kept": 3,
-   "ms": 67
+   "ms": 68
   },
   {
    "id": "csa",
@@ -392,7 +394,7 @@
    "ok": true,
    "items": 20,
    "kept": 13,
-   "ms": 295
+   "ms": 302
   },
   {
    "id": "openai",
@@ -401,7 +403,7 @@
    "ok": true,
    "items": 40,
    "kept": 40,
-   "ms": 95
+   "ms": 87
   },
   {
    "id": "deepmind",
@@ -410,7 +412,7 @@
    "ok": true,
    "items": 40,
    "kept": 12,
-   "ms": 91
+   "ms": 65
   },
   {
    "id": "huggingface",
@@ -419,10 +421,69 @@
    "ok": true,
    "items": 40,
    "kept": 25,
-   "ms": 30
+   "ms": 56
   }
  ],
  "items": [
+  {
+   "id": "4c5385c76f1c",
+   "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+   "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+   "source": "The Hacker News",
+   "sourceId": "thehackernews",
+   "published": "2027-01-02T17:10:18.000Z",
+   "firstSeen": 1798916642155,
+   "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malicious code into \"nuclei-templates.\" In a post-mortem report published on January 1, 2027…",
+   "topics": [
+    "security",
+    "incidents"
+   ],
+   "tags": [
+    "AI agents",
+    "Vulnerability"
+   ],
+   "score": 18,
+   "action": true,
+   "also": []
+  },
+  {
+   "id": "d5257d97ca65",
+   "title": "I Was on Lex Fridman’s Podcast",
+   "url": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+   "source": "Schneier on Security",
+   "sourceId": "schneier",
+   "published": "2027-01-02T15:56:14.000Z",
+   "firstSeen": 1798916642155,
+   "summary": "Late last year I sat down with Lex Fridman for a 3+ hour interview. It’s been published (transcript here ). We talked about cryptography, AI, hacking…many of the topics I have written about over the decades. I enjoyed the interview. I was worried that it would be way too long, but the time flew by and it was all…",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 0,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "df4d0e1bdade",
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "source": "BleepingComputer",
+   "sourceId": "bleeping",
+   "published": "2027-01-02T15:11:21.000Z",
+   "firstSeen": 1798916642155,
+   "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful…",
+   "topics": [
+    "incidents",
+    "security"
+   ],
+   "tags": [
+    "Supply chain",
+    "Vulnerability"
+   ],
+   "score": 18,
+   "action": false,
+   "also": []
+  },
   {
    "id": "9c239c73971f",
    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -10028,6 +10089,44 @@
    "also": []
   },
   {
+   "id": "1fa0becf170a",
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "source": "Dark Reading",
+   "sourceId": "darkreading",
+   "published": "2026-12-04T14:14:58.000Z",
+   "firstSeen": 1796406699979,
+   "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
+   "topics": [
+    "security"
+   ],
+   "tags": [],
+   "score": 5,
+   "action": false,
+   "also": []
+  },
+  {
+   "id": "442ed03ca546",
+   "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+   "url": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/",
+   "source": "Infosecurity Magazine",
+   "sourceId": "infosecmag",
+   "published": "2026-12-04T14:10:00.000Z",
+   "firstSeen": 1796406699979,
+   "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’",
+   "topics": [
+    "security",
+    "research"
+   ],
+   "tags": [
+    "Vulnerability",
+    "Microsoft"
+   ],
+   "score": 12,
+   "action": false,
+   "also": []
+  },
+  {
    "id": "d88755fbcb2b",
    "title": "Commission plans to monitor European citizens’ AI literacy",
    "url": "https://www.rapporteur.com/news/commission-plans-to-monitor-european-citizens-ai-literacy/",
@@ -10431,236 +10530,6 @@
      "published": "2026-12-04T13:18:36.000Z",
      "firstSeen": 1796406699979,
      "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility."
-    }
-   ]
-  },
-  {
-   "id": "1d23ddaee531",
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-   "source": "Ars Technica AI",
-   "sourceId": "ars-ai",
-   "published": "2026-12-03T18:39:06.000Z",
-   "firstSeen": 1796374740245,
-   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "Microsoft"
-   ],
-   "score": 6,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "118ee2e07a9a",
-   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-03T17:45:35.000Z",
-   "firstSeen": 1796374740245,
-   "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in…",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 18,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "9d1d725c516f",
-   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "source": "The Hacker News",
-   "sourceId": "thehackernews",
-   "published": "2026-12-03T17:04:49.000Z",
-   "firstSeen": 1796374740245,
-   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "MCP",
-    "Anthropic"
-   ],
-   "score": 9,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "d127d8fa7649",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "source": "TechCrunch AI",
-   "sourceId": "techcrunch-ai",
-   "published": "2026-12-03T16:40:08.000Z",
-   "firstSeen": 1796374740245,
-   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [
-    "China"
-   ],
-   "score": 4,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3ee7eb497f36",
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-12-03T16:24:27.000Z",
-   "firstSeen": 1796374740245,
-   "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education…",
-   "topics": [
-    "regulation",
-    "security"
-   ],
-   "tags": [],
-   "score": 13,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "38be6afb96c3",
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "source": "The Verge AI",
-   "sourceId": "verge-ai",
-   "published": "2026-12-03T15:16:24.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since…",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "Google",
-    "Microsoft"
-   ],
-   "score": 11,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "59398e0571cc",
-   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-   "source": "The Record",
-   "sourceId": "therecord",
-   "published": "2026-12-03T15:15:00.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
-   "topics": [
-    "security"
-   ],
-   "tags": [
-    "Anthropic",
-    "UK"
-   ],
-   "score": 10,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "4c80b66d5afb",
-   "title": "Parliament on collision course with Council over AI chip plant",
-   "url": "https://www.rapporteur.com/news/parliament-on-collision-course-with-council-over-ai-chip-plant/",
-   "source": "Euractiv",
-   "sourceId": "euractiv",
-   "published": "2026-12-03T14:27:42.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Germany backs the €20–40 billion project, but other EU countries stripped it of priority status",
-   "topics": [
-    "regulation"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "3ed74b216b1b",
-   "title": "Rethinking governance for AI at scale",
-   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-   "source": "MIT Technology Review AI",
-   "sourceId": "mittr-ai",
-   "published": "2026-12-03T14:00:00.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That…",
-   "topics": [
-    "governance"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": []
-  },
-  {
-   "id": "a75d68594d79",
-   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-   "source": "SecurityWeek",
-   "sourceId": "securityweek",
-   "published": "2026-12-03T13:51:00.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption.",
-   "topics": [
-    "security"
-   ],
-   "tags": [],
-   "score": 8,
-   "action": false,
-   "also": [
-    {
-     "id": "1fa0becf170a",
-     "source": "Dark Reading",
-     "sourceId": "darkreading",
-     "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-     "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-     "published": "2026-12-04T14:14:58.000Z",
-     "firstSeen": 1796406699979,
-     "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
-    }
-   ]
-  },
-  {
-   "id": "9ce4871c9495",
-   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-   "source": "BleepingComputer",
-   "sourceId": "bleeping",
-   "published": "2026-12-03T13:30:00.000Z",
-   "firstSeen": 1796315220653,
-   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target.",
-   "topics": [
-    "security",
-    "research"
-   ],
-   "tags": [
-    "Prompt injection",
-    "Microsoft",
-    "Vulnerability"
-   ],
-   "score": 15,
-   "action": false,
-   "also": [
-    {
-     "id": "442ed03ca546",
-     "source": "Infosecurity Magazine",
-     "sourceId": "infosecmag",
-     "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
-     "url": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/",
-     "published": "2026-12-04T14:10:00.000Z",
-     "firstSeen": 1796406699979,
-     "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’"
     }
    ]
   },
